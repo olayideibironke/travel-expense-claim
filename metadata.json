@@ -1,0 +1,55 @@
+{
+  "cli_version": "0.13.5",
+  "checkpoint_id": "01M8MB4X0H0N8AG05M6H34QAK3",
+  "strategy": "manual-commit",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "README.md",
+    "SKILL.md",
+    "outputs/01-batch-01-initial-claims.json",
+    "outputs/02-batch-02-claim-updates.json",
+    "outputs/03-batch-03-receipts.json",
+    "outputs/04-batch-04-registers.json",
+    "outputs/audit-evidence.json",
+    "outputs/claim-register.csv",
+    "outputs/exception-report.json",
+    "outputs/review-decisions.json",
+    "outputs/source-manifest.json",
+    "requirements.txt",
+    "src/__init__.py",
+    "src/process_claims.py",
+    "tests/__init__.py",
+    "tests/test_workflow.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/0/metadata.json",
+      "transcript": "/0/full.jsonl",
+      "compact_transcript": "/0/transcript.jsonl",
+      "content_hash": "/0/content_hash.txt",
+      "prompt": "/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 69723,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 1556608,
+    "output_tokens": 7088,
+    "api_call_count": 23
+  },
+  "redaction": {
+    "replacements": 49,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 9,
+      "credentialed_uri": 0,
+      "entropy": 40,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}

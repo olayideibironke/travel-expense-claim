@@ -1,0 +1,27 @@
+We are completing Just Ventures AI Fellowship Challenge D — Travel Expense Claim.
+
+This is the actual Challenge D repository, not a test. The submission deadline is today, November 29, 2026.
+
+First inspect the repository, its sealed snapshot schema, the original stakeholder interview in `interviews/`, the official reimbursement policy PDF in `source-inputs/`, and any existing project instructions.
+
+**Implementation goals**
+
+1. Build a reproducible, deterministic travel-expense claim processing workflow that follows the repository schema and Alderbridge policy POL-2026.2.
+2. Process the four chronological source-arrival batches separately, preserving historical decisions and later corrections.
+3. Generate the required claim register, exception reporting, supporting audit evidence, review decisions, source manifest and four sealed snapshots with predecessor SHA-256 linkage.
+4. Create `README.md`, `SKILL.md`, executable processing code and meaningful automated tests.
+5. Record missing evidence, unresolved FX rates, lodging caps, merchant payments, and cancellations accurately. Never invent policy rules, receipt values, approvals, payments or source records.
+6. Preserve the original interview and policy files unchanged.
+7. Use the existing Entire integration. Never bypass or disable its hooks.
+
+**Source data**
+
+The project uses five business sources: the policy in Notion, initial claims, claim updates, receipt packets, and the ten-tab travel registers workbook in Google Drive. Determine which sources are actually accessible from this environment.
+
+If a source is unavailable, explicitly identify it, preserve provenance, and implement the strongest truthful result supported by accessible evidence. Do not pretend missing records were processed.
+
+**Workflow**
+
+Inspect first, implement, run tests, and verify the outputs against the assignment's exact schema. Do not push to GitHub or submit to Classroom. Do not create a Git commit; I will handle commits and checkpoint verification.
+
+Prioritize a functioning, evidence-grounded deliverable over additional planning documents.
