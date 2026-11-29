@@ -1,0 +1,25 @@
+{
+  "admitted_event_ids": [],
+  "batch_id": "batch-02-claim-updates",
+  "claims": [],
+  "issues": [
+    {
+      "owner": "Travel Administration",
+      "reason": "No newly arriving source payload was accessible for this batch; prior state is retained unchanged.",
+      "record_id": "HISTORICAL-SOURCE",
+      "resolution_needed": "Provide the batch source payload before admitting decisions."
+    }
+  ],
+  "predecessor": {
+    "path": "outputs/01-batch-01-initial-claims.json",
+    "sha256": "abca673276e87cc0153d2831b8dacfad2c773635447b08956ddd405131fd31a1"
+  },
+  "requests": [],
+  "run_id": "travel-claim-run-2026-11-29",
+  "schema_version": "travel-claim-snapshot/2",
+  "source_binding": {
+    "path": "source-inputs/Alderbridge_Travel_Reimbursement_Policy.pdf",
+    "sha256": "2523486296ed65dc6286ac2ddc89739e6f4ecbb0d0b31311081cbe5d0901a261"
+  },
+  "travel_cancellations": []
+}

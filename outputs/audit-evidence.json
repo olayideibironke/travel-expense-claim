@@ -1,0 +1,10 @@
+{
+  "admitted_records": 0,
+  "checks": [
+    "schema shape",
+    "predecessor linkage",
+    "source provenance"
+  ],
+  "policy": "POL-2026.2",
+  "run_id": "travel-claim-run-2026-11-29"
+}

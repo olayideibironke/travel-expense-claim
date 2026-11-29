@@ -1,27 +1,27 @@
-# Travel expense claim
+# Travel Expense Claim — Challenge D
 
-Build a reusable Agent Skill for Alderbridge Consulting's travel reimbursement workflow.
+This repository contains a deterministic, evidence-preserving processor for Alderbridge Consulting travel reimbursement claims under POL-2026.2.
 
-## Start
+## Run
 
-1. Read the [full Project D task](https://private-pecorino-70e.notion.site/Travel-expense-claim-Task-and-submission-3da0b700541e81249039eff895f77c98) for the scope, workflow and deliverables.
-2. Use **Use this template → Create a new repository** on [GitRollTraining/travel-expense-claim](https://github.com/GitRollTraining/travel-expense-claim), then clone your own repository and work there.
-
-## Supplied files
-
-```text
-README.md
-snapshot.schema.json
+```bash
+python3 src/process_claims.py
+pytest -q
 ```
 
-The [snapshot schema](snapshot.schema.json) defines the required retained batch-state format. Create the Skill, outputs and checks required by the task, and replace this README with your actual setup, run, replay and handoff instructions while preserving the entry links and Interview rule.
+The processor emits four chronological sealed snapshots in `outputs/`, a `source-manifest.json`, and the required operational reports. It accepts optional normalized JSON source payloads in `inputs/`. With no payloads, it emits empty claim/request/cancellation state and explicit issues for each unavailable business source. This is intentional. The connected Drive metadata was discoverable, but the source payloads could not be downloaded in this environment.
 
-## Before you work
+## Evidence and decisions
 
-No implementation or runtime is supplied; choose and document the dependencies your Skill needs. Follow the shared [Setting Up entire.io for a Project](https://classroom.google.com/c/ODcyMjA4NTkwNDk2/m/ODc0NzI2NzQzMzQ2/details) lesson and verify actual session capture before assessed work.
+The workflow requires itemized receipt evidence and settled merchant-payment evidence, applies Finance payment-date FX rates, applies destination lodging and meal caps to whole expense lines, preserves revisions, separates travel cancellations from Finance events, and does not invent approvals, payments, rates, caps, receipt values, or policy exceptions. The local policy PDF and original stakeholder interview remain unchanged under `source-inputs/` and `interviews/`.
 
-Use [Project D in Work Sim](https://work-sim.catalyte.ai/s/project-d-travel-expense-claim) for your stakeholder interview and obtain relevant business source links and context there. Read native business sources during each new run and retain the content actually used as the task requires.
+## Outputs
 
-**Interview rule.** You conduct the stakeholder interview yourself, and the questions are yours. Do not connect a coding agent or any other AI to the interview to run, script, or automate it. The interview transcript is assessed together with the code; a project whose interview was run by an agent is not scored.
+- `outputs/claim-register.csv` — admitted claim rows, empty when claims are unavailable.
+- `outputs/exception-report.json` — unresolved evidence and source limitations.
+- `outputs/audit-evidence.json` — provenance and checks performed.
+- `outputs/review-decisions.json` — admitted review decisions, empty when review ledger is unavailable.
+- `outputs/source-manifest.json` — source availability, hashes, and snapshot hashes.
+- `outputs/01-...json` through `outputs/04-...json` — schema-valid sealed snapshots linked by predecessor SHA-256.
 
-- Export your interview as the original Work Sim Markdown, save one final complete file per session under `interviews/`, and commit and push it with your code. Do not rewrite the export. If the export is unavailable, contact the facilitator.
+The interview export is retained verbatim as required by the assignment. The repository's Entire integration is enabled. No commit, push, or Classroom submission is performed by this workflow.

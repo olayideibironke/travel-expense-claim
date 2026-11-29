@@ -1,0 +1,47 @@
+{
+  "issues": [
+    {
+      "owner": "Travel Administration",
+      "reason": "Initial claims payload unavailable; no claim rows admitted.",
+      "record_id": "SRC-CLAIMS",
+      "resolution_needed": "Provide the original claims source payload."
+    },
+    {
+      "owner": "Travel Administration",
+      "reason": "Claim updates payload unavailable; historical corrections cannot be applied.",
+      "record_id": "SRC-UPDATES",
+      "resolution_needed": "Provide the original updates source payload."
+    },
+    {
+      "owner": "Employee / Travel Administration",
+      "reason": "Receipt packet payload unavailable; receipt and settled-payment matching cannot be performed.",
+      "record_id": "SRC-RECEIPTS",
+      "resolution_needed": "Provide itemized receipts and settled merchant payment evidence."
+    },
+    {
+      "owner": "Finance / Travel Administration",
+      "reason": "Travel Registers workbook payload unavailable; trips, caps, FX, approvals, Finance activity and cancellations cannot be admitted.",
+      "record_id": "SRC-REGISTERS",
+      "resolution_needed": "Provide an export of all ten workbook tabs."
+    },
+    {
+      "owner": "Finance",
+      "reason": "Finance payment-date FX rates are not present in the local policy artifact.",
+      "record_id": "POLICY-FX",
+      "resolution_needed": "Supply the exact Finance rate for each non-EUR expense."
+    },
+    {
+      "owner": "Finance",
+      "reason": "Destination lodging and meal cap tables are not present in the local policy artifact.",
+      "record_id": "POLICY-CAPS",
+      "resolution_needed": "Supply the applicable destination cap table."
+    },
+    {
+      "owner": "Finance",
+      "reason": "No local Finance activity or merchant-payment records are available.",
+      "record_id": "POLICY-PAYMENTS",
+      "resolution_needed": "Supply settled, failed, pending, refund and merchant-payment activity."
+    }
+  ],
+  "run_id": "travel-claim-run-2026-11-29"
+}

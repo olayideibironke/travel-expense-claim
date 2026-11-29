@@ -1,0 +1,79 @@
+{
+  "batches": [
+    {
+      "batch_id": "batch-01-initial-claims",
+      "path": "outputs/01-batch-01-initial-claims.json",
+      "sha256": "abca673276e87cc0153d2831b8dacfad2c773635447b08956ddd405131fd31a1"
+    },
+    {
+      "batch_id": "batch-02-claim-updates",
+      "path": "outputs/02-batch-02-claim-updates.json",
+      "sha256": "b746c7edec76662e1a2bd600e594ce5d2a51abea306f5d078efce27f4d135e7f"
+    },
+    {
+      "batch_id": "batch-03-receipts",
+      "path": "outputs/03-batch-03-receipts.json",
+      "sha256": "1057a3efb4b1944e2792b518b5288ff3f845aafa22d9164519c61b832b9c7bf3"
+    },
+    {
+      "batch_id": "batch-04-registers",
+      "path": "outputs/04-batch-04-registers.json",
+      "sha256": "a3ac5d509bb0e3747dc63bae5ad88d8b1aa7369dbcf5e09f2664a12ba4d5903c"
+    }
+  ],
+  "generated_by": "src/process_claims.py",
+  "limitations": [
+    "Connected Drive source metadata was accessible, but payload download was unavailable in this environment.",
+    "No business records were invented or admitted."
+  ],
+  "run_id": "travel-claim-run-2026-11-29",
+  "source_policy": "POL-2026.2 (local PDF retained)",
+  "sources": [
+    {
+      "availability": "local",
+      "kind": "policy",
+      "path": "source-inputs/Alderbridge_Travel_Reimbursement_Policy.pdf",
+      "sha256": "2523486296ed65dc6286ac2ddc89739e6f4ecbb0d0b31311081cbe5d0901a261",
+      "source_id": "policy"
+    },
+    {
+      "availability": "local",
+      "kind": "interview",
+      "path": "interviews/project-d-travel-expense-claim-20261125-2207.md",
+      "sha256": "428f87b8547861cf0d17cd9b6c429a0de9fbc495537b4aec0f5a1f20644670c1",
+      "source_id": "interview"
+    },
+    {
+      "availability": "metadata-only",
+      "drive_id": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "kind": "claims",
+      "reason": "Connected Drive search found the file, but its payload could not be downloaded in this environment.",
+      "source_id": "initial-claims",
+      "title": "Project D \u2014 Initial Claims.pdf"
+    },
+    {
+      "availability": "metadata-only",
+      "drive_id": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
+      "kind": "updates",
+      "reason": "Connected Drive search found the file, but its payload could not be downloaded in this environment.",
+      "source_id": "claim-updates",
+      "title": "Project D \u2014 Claim Updates.pdf"
+    },
+    {
+      "availability": "metadata-only",
+      "drive_id": "1Ynn1VLH-faRIy91xy95rOWwCBhy5mjjM",
+      "kind": "receipts",
+      "reason": "Connected Drive search found the file, but its payload could not be downloaded in this environment.",
+      "source_id": "receipts",
+      "title": "Project D \u2014 Receipts.pdf"
+    },
+    {
+      "availability": "metadata-only",
+      "drive_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "kind": "registers",
+      "reason": "Connected Drive search found the ten-tab workbook, but its payload could not be downloaded in this environment.",
+      "source_id": "registers",
+      "title": "Project D \u2014 Travel Registers"
+    }
+  ]
+}
