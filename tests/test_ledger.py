@@ -41,9 +41,11 @@ class ClaimSimulationTests(unittest.TestCase):
                 {"event_id": "MERCHANT-1", "type": "merchant", "claim_id": "C1",
                  "cost_id": "COST-1", "status": "settled",
                  "employee_id": "EMP-1", "trip_id": "T1",
-                 "gross_cents": 30000, "currency": "USD"},
+                 "gross_cents": 30000, "currency": "USD", "paid_at": "2026-09-01"},
             ],
             "registers": [
+                {"event_id": "APP-0", "type": "review", "claim_id": "C1",
+                 "revision": 1, "trip_revision": 1, "role": "administration", "decision": "approved"},
                 {"event_id": "CAP-1", "type": "cap", "destination": "Dublin",
                  "category": "lodging", "cap_cents": 10000, "currency": "USD"},
                 {"event_id": "FX-1", "type": "fx", "currency": "USD",
@@ -65,7 +67,7 @@ class ClaimSimulationTests(unittest.TestCase):
             self.assertTrue(validate(out))
             stage1 = json.loads((out / "01-batch-01-initial-claims.json").read_text())
             self.assertEqual(stage1["claims"][0]["status"], "held")
-            final = json.loads((out / "04-batch-04-registers.json").read_text())
+            final = json.loads((out / "04-batch-04-final-resolutions.json").read_text())
             claim = final["claims"][0]
             self.assertEqual(claim["allowed_cents"], 18000)
             self.assertEqual(claim["paid_cents"], 0)
