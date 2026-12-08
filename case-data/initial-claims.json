@@ -1,0 +1,3328 @@
+{
+  "_classification": "SOURCE-EXTRACTED SYNTHETIC ALDERBRIDGE TRAINING CASE — NOT REAL EMPLOYEE DATA",
+  "_source_id": "initial-claims",
+  "_retrieved_from": "Connected Google Drive PDF",
+  "source_id": "initial-claims",
+  "events": [
+    {
+      "event_id": "CLAIM-C01-v1",
+      "type": "claim",
+      "claim_id": "C01",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T01",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-01",
+          "receipt_id": "R-COST-01",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 1"
+    },
+    {
+      "event_id": "CLAIM-C02-v1",
+      "type": "claim",
+      "claim_id": "C02",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T02",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-02",
+          "receipt_id": "R-COST-02",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 60000,
+          "currency": "USD"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 2"
+    },
+    {
+      "event_id": "CLAIM-C03-v1",
+      "type": "claim",
+      "claim_id": "C03",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T03",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-03",
+          "receipt_id": "R-COST-03",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 20000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 3"
+    },
+    {
+      "event_id": "CLAIM-C04-v1",
+      "type": "claim",
+      "claim_id": "C04",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T04",
+      "trip_revision": 1,
+      "employee_id": "EMP-02",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-04",
+          "receipt_id": "R-COST-04",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 4"
+    },
+    {
+      "event_id": "CLAIM-C05-v1",
+      "type": "claim",
+      "claim_id": "C05",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T05",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-05",
+          "receipt_id": "R-COST-05",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 100000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 5"
+    },
+    {
+      "event_id": "CLAIM-C06-v1",
+      "type": "claim",
+      "claim_id": "C06",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T06",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-06",
+          "receipt_id": "R-COST-06",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 100001,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 6"
+    },
+    {
+      "event_id": "CLAIM-C07-v1",
+      "type": "claim",
+      "claim_id": "C07",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T07",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-07",
+          "receipt_id": "R-COST-07",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 36000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 7"
+    },
+    {
+      "event_id": "CLAIM-C08-v1",
+      "type": "claim",
+      "claim_id": "C08",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T08",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-08",
+          "receipt_id": "R-COST-08",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 12000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 8"
+    },
+    {
+      "event_id": "CLAIM-C09-v1",
+      "type": "claim",
+      "claim_id": "C09",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T09",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-09",
+          "receipt_id": "R-COST-09",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 8000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 9"
+    },
+    {
+      "event_id": "CLAIM-C10-v1",
+      "type": "claim",
+      "claim_id": "C10",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T10",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-10",
+          "receipt_id": "R-COST-10",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 9000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 10"
+    },
+    {
+      "event_id": "CLAIM-C11-v1",
+      "type": "claim",
+      "claim_id": "C11",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T11",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-11",
+          "receipt_id": "R-COST-11",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 11"
+    },
+    {
+      "event_id": "CLAIM-C12-v1",
+      "type": "claim",
+      "claim_id": "C12",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T12",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-02",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-12",
+          "receipt_id": "R-COST-12",
+          "first_submitted_at": "2026-09-02",
+          "gross_cents": 7000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 12"
+    },
+    {
+      "event_id": "CLAIM-C13-v1",
+      "type": "claim",
+      "claim_id": "C13",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T13",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "withdrawn",
+      "costs": [
+        {
+          "cost_id": "COST-13",
+          "receipt_id": "R-COST-13",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 13"
+    },
+    {
+      "event_id": "CLAIM-C14-v1",
+      "type": "claim",
+      "claim_id": "C14",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T14",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-14",
+          "receipt_id": "R-COST-14",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 14"
+    },
+    {
+      "event_id": "CLAIM-C15-v1",
+      "type": "claim",
+      "claim_id": "C15",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T15",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-15",
+          "receipt_id": "R-COST-15",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 15"
+    },
+    {
+      "event_id": "CLAIM-C16-v1",
+      "type": "claim",
+      "claim_id": "C16",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T16",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-16",
+          "receipt_id": "R-COST-16",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 16"
+    },
+    {
+      "event_id": "CLAIM-C17-v1",
+      "type": "claim",
+      "claim_id": "C17",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T17",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-17",
+          "receipt_id": "R-COST-17",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 17"
+    },
+    {
+      "event_id": "CLAIM-C18-v1",
+      "type": "claim",
+      "claim_id": "C18",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T18",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-18",
+          "receipt_id": "R-COST-18",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 18"
+    },
+    {
+      "event_id": "CLAIM-C19-v1",
+      "type": "claim",
+      "claim_id": "C19",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T19",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-19",
+          "receipt_id": "R-COST-19",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 19"
+    },
+    {
+      "event_id": "CLAIM-C20-v1",
+      "type": "claim",
+      "claim_id": "C20",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T20",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-20",
+          "receipt_id": "R-COST-20",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 20"
+    },
+    {
+      "event_id": "CLAIM-C21-v1",
+      "type": "claim",
+      "claim_id": "C21",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T21",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-21",
+          "receipt_id": "R-COST-21",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 8000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 21"
+    },
+    {
+      "event_id": "CLAIM-C22-v1",
+      "type": "claim",
+      "claim_id": "C22",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T22",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-22",
+          "receipt_id": "R-COST-22",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4500,
+          "currency": "GBP"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 22"
+    },
+    {
+      "event_id": "CLAIM-C23-v1",
+      "type": "claim",
+      "claim_id": "C23",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T23",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-23",
+          "receipt_id": "R-COST-23",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 17000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 23"
+    },
+    {
+      "event_id": "CLAIM-C25-v1",
+      "type": "claim",
+      "claim_id": "C25",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T25",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-25",
+          "receipt_id": "R-COST-25",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 24"
+    },
+    {
+      "event_id": "CLAIM-C26-v1",
+      "type": "claim",
+      "claim_id": "C26",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T26",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-26",
+          "receipt_id": "R-COST-26",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 10000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 25"
+    },
+    {
+      "event_id": "CLAIM-C27-v1",
+      "type": "claim",
+      "claim_id": "C27",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T27",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-27-1",
+          "receipt_id": "R-COST-27-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-27-2",
+          "receipt_id": "R-COST-27-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 26"
+    },
+    {
+      "event_id": "CLAIM-C28-v1",
+      "type": "claim",
+      "claim_id": "C28",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T28",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-28-1",
+          "receipt_id": "R-COST-28-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-28-2",
+          "receipt_id": "R-COST-28-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 27"
+    },
+    {
+      "event_id": "CLAIM-C29-v1",
+      "type": "claim",
+      "claim_id": "C29",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T29",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-29-1",
+          "receipt_id": "R-COST-29-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-29-2",
+          "receipt_id": "R-COST-29-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 28"
+    },
+    {
+      "event_id": "CLAIM-C30-v1",
+      "type": "claim",
+      "claim_id": "C30",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T30",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-30-1",
+          "receipt_id": "R-COST-30-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-30-2",
+          "receipt_id": "R-COST-30-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 29"
+    },
+    {
+      "event_id": "CLAIM-C31-v1",
+      "type": "claim",
+      "claim_id": "C31",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T31",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-31-1",
+          "receipt_id": "R-COST-31-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-31-2",
+          "receipt_id": "R-COST-31-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 30"
+    },
+    {
+      "event_id": "CLAIM-C32-v1",
+      "type": "claim",
+      "claim_id": "C32",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T32",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-32-1",
+          "receipt_id": "R-COST-32-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-32-2",
+          "receipt_id": "R-COST-32-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 31"
+    },
+    {
+      "event_id": "CLAIM-C33-v1",
+      "type": "claim",
+      "claim_id": "C33",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T33",
+      "trip_revision": 1,
+      "employee_id": "EMP-04",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-33-1",
+          "receipt_id": "R-COST-33-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-33-2",
+          "receipt_id": "R-COST-33-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 32"
+    },
+    {
+      "event_id": "CLAIM-C34-v1",
+      "type": "claim",
+      "claim_id": "C34",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T34",
+      "trip_revision": 1,
+      "employee_id": "EMP-04",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-34-1",
+          "receipt_id": "R-COST-34-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-34-2",
+          "receipt_id": "R-COST-34-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 33"
+    },
+    {
+      "event_id": "CLAIM-C35-v1",
+      "type": "claim",
+      "claim_id": "C35",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T35",
+      "trip_revision": 1,
+      "employee_id": "EMP-04",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-35-1",
+          "receipt_id": "R-COST-35-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-35-2",
+          "receipt_id": "R-COST-35-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 34"
+    },
+    {
+      "event_id": "CLAIM-C36-v1",
+      "type": "claim",
+      "claim_id": "C36",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T36",
+      "trip_revision": 1,
+      "employee_id": "EMP-04",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-36-1",
+          "receipt_id": "R-COST-36-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-36-2",
+          "receipt_id": "R-COST-36-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 35"
+    },
+    {
+      "event_id": "CLAIM-C37-v1",
+      "type": "claim",
+      "claim_id": "C37",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T37",
+      "trip_revision": 1,
+      "employee_id": "EMP-04",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-37-1",
+          "receipt_id": "R-COST-37-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-37-2",
+          "receipt_id": "R-COST-37-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 36"
+    },
+    {
+      "event_id": "CLAIM-C38-v1",
+      "type": "claim",
+      "claim_id": "C38",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T38",
+      "trip_revision": 1,
+      "employee_id": "EMP-04",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-38-1",
+          "receipt_id": "R-COST-38-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-38-2",
+          "receipt_id": "R-COST-38-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 37"
+    },
+    {
+      "event_id": "CLAIM-C39-v1",
+      "type": "claim",
+      "claim_id": "C39",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T39",
+      "trip_revision": 1,
+      "employee_id": "EMP-05",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-39-1",
+          "receipt_id": "R-COST-39-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-39-2",
+          "receipt_id": "R-COST-39-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 38"
+    },
+    {
+      "event_id": "CLAIM-C40-v1",
+      "type": "claim",
+      "claim_id": "C40",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T40",
+      "trip_revision": 1,
+      "employee_id": "EMP-05",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-40-1",
+          "receipt_id": "R-COST-40-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-40-2",
+          "receipt_id": "R-COST-40-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 39"
+    },
+    {
+      "event_id": "CLAIM-C41-v1",
+      "type": "claim",
+      "claim_id": "C41",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T41",
+      "trip_revision": 1,
+      "employee_id": "EMP-05",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-41-1",
+          "receipt_id": "R-COST-41-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-41-2",
+          "receipt_id": "R-COST-41-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 40"
+    },
+    {
+      "event_id": "CLAIM-C42-v1",
+      "type": "claim",
+      "claim_id": "C42",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T42",
+      "trip_revision": 1,
+      "employee_id": "EMP-05",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-42-1",
+          "receipt_id": "R-COST-42-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-42-2",
+          "receipt_id": "R-COST-42-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 41"
+    },
+    {
+      "event_id": "CLAIM-C43-v1",
+      "type": "claim",
+      "claim_id": "C43",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T43",
+      "trip_revision": 1,
+      "employee_id": "EMP-05",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-43-1",
+          "receipt_id": "R-COST-43-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-43-2",
+          "receipt_id": "R-COST-43-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 42"
+    },
+    {
+      "event_id": "CLAIM-C44-v1",
+      "type": "claim",
+      "claim_id": "C44",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T44",
+      "trip_revision": 1,
+      "employee_id": "EMP-05",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-44-1",
+          "receipt_id": "R-COST-44-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-44-2",
+          "receipt_id": "R-COST-44-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 43"
+    },
+    {
+      "event_id": "CLAIM-C45-v1",
+      "type": "claim",
+      "claim_id": "C45",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T45",
+      "trip_revision": 1,
+      "employee_id": "EMP-06",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-45-1",
+          "receipt_id": "R-COST-45-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-45-2",
+          "receipt_id": "R-COST-45-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 44"
+    },
+    {
+      "event_id": "CLAIM-C46-v1",
+      "type": "claim",
+      "claim_id": "C46",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T46",
+      "trip_revision": 1,
+      "employee_id": "EMP-06",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-46-1",
+          "receipt_id": "R-COST-46-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-46-2",
+          "receipt_id": "R-COST-46-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 45"
+    },
+    {
+      "event_id": "CLAIM-C47-v1",
+      "type": "claim",
+      "claim_id": "C47",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T47",
+      "trip_revision": 1,
+      "employee_id": "EMP-06",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-47-1",
+          "receipt_id": "R-COST-47-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-47-2",
+          "receipt_id": "R-COST-47-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 46"
+    },
+    {
+      "event_id": "CLAIM-C48-v1",
+      "type": "claim",
+      "claim_id": "C48",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T48",
+      "trip_revision": 1,
+      "employee_id": "EMP-06",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-48-1",
+          "receipt_id": "R-COST-48-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-48-2",
+          "receipt_id": "R-COST-48-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 47"
+    },
+    {
+      "event_id": "CLAIM-C49-v1",
+      "type": "claim",
+      "claim_id": "C49",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T49",
+      "trip_revision": 1,
+      "employee_id": "EMP-06",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-49-1",
+          "receipt_id": "R-COST-49-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-49-2",
+          "receipt_id": "R-COST-49-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 48"
+    },
+    {
+      "event_id": "CLAIM-C50-v1",
+      "type": "claim",
+      "claim_id": "C50",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T50",
+      "trip_revision": 1,
+      "employee_id": "EMP-06",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-50-1",
+          "receipt_id": "R-COST-50-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-50-2",
+          "receipt_id": "R-COST-50-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 49"
+    },
+    {
+      "event_id": "CLAIM-C51-v1",
+      "type": "claim",
+      "claim_id": "C51",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T51",
+      "trip_revision": 1,
+      "employee_id": "EMP-07",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-51-1",
+          "receipt_id": "R-COST-51-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-51-2",
+          "receipt_id": "R-COST-51-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 50"
+    },
+    {
+      "event_id": "CLAIM-C52-v1",
+      "type": "claim",
+      "claim_id": "C52",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T52",
+      "trip_revision": 1,
+      "employee_id": "EMP-07",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-52-1",
+          "receipt_id": "R-COST-52-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-52-2",
+          "receipt_id": "R-COST-52-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 51"
+    },
+    {
+      "event_id": "CLAIM-C53-v1",
+      "type": "claim",
+      "claim_id": "C53",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T53",
+      "trip_revision": 1,
+      "employee_id": "EMP-07",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-53-1",
+          "receipt_id": "R-COST-53-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-53-2",
+          "receipt_id": "R-COST-53-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 52"
+    },
+    {
+      "event_id": "CLAIM-C54-v1",
+      "type": "claim",
+      "claim_id": "C54",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T54",
+      "trip_revision": 1,
+      "employee_id": "EMP-07",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-54-1",
+          "receipt_id": "R-COST-54-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-54-2",
+          "receipt_id": "R-COST-54-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 53"
+    },
+    {
+      "event_id": "CLAIM-C55-v1",
+      "type": "claim",
+      "claim_id": "C55",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T55",
+      "trip_revision": 1,
+      "employee_id": "EMP-07",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-55-1",
+          "receipt_id": "R-COST-55-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-55-2",
+          "receipt_id": "R-COST-55-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 54"
+    },
+    {
+      "event_id": "CLAIM-C56-v1",
+      "type": "claim",
+      "claim_id": "C56",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T56",
+      "trip_revision": 1,
+      "employee_id": "EMP-07",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-56-1",
+          "receipt_id": "R-COST-56-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-56-2",
+          "receipt_id": "R-COST-56-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 55"
+    },
+    {
+      "event_id": "CLAIM-C57-v1",
+      "type": "claim",
+      "claim_id": "C57",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T57",
+      "trip_revision": 1,
+      "employee_id": "EMP-08",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-57-1",
+          "receipt_id": "R-COST-57-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-57-2",
+          "receipt_id": "R-COST-57-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 56"
+    },
+    {
+      "event_id": "CLAIM-C58-v1",
+      "type": "claim",
+      "claim_id": "C58",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T58",
+      "trip_revision": 1,
+      "employee_id": "EMP-08",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-58-1",
+          "receipt_id": "R-COST-58-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-58-2",
+          "receipt_id": "R-COST-58-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 57"
+    },
+    {
+      "event_id": "CLAIM-C59-v1",
+      "type": "claim",
+      "claim_id": "C59",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T59",
+      "trip_revision": 1,
+      "employee_id": "EMP-08",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-59-1",
+          "receipt_id": "R-COST-59-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-59-2",
+          "receipt_id": "R-COST-59-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 58"
+    },
+    {
+      "event_id": "CLAIM-C60-v1",
+      "type": "claim",
+      "claim_id": "C60",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T60",
+      "trip_revision": 1,
+      "employee_id": "EMP-08",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-60-1",
+          "receipt_id": "R-COST-60-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-60-2",
+          "receipt_id": "R-COST-60-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 59"
+    },
+    {
+      "event_id": "CLAIM-C61-v1",
+      "type": "claim",
+      "claim_id": "C61",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T61",
+      "trip_revision": 1,
+      "employee_id": "EMP-08",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-61-1",
+          "receipt_id": "R-COST-61-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-61-2",
+          "receipt_id": "R-COST-61-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 60"
+    },
+    {
+      "event_id": "CLAIM-C62-v1",
+      "type": "claim",
+      "claim_id": "C62",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T62",
+      "trip_revision": 1,
+      "employee_id": "EMP-08",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-62-1",
+          "receipt_id": "R-COST-62-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-62-2",
+          "receipt_id": "R-COST-62-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 61"
+    },
+    {
+      "event_id": "CLAIM-C63-v1",
+      "type": "claim",
+      "claim_id": "C63",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T63",
+      "trip_revision": 1,
+      "employee_id": "EMP-09",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-63-1",
+          "receipt_id": "R-COST-63-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-63-2",
+          "receipt_id": "R-COST-63-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 62"
+    },
+    {
+      "event_id": "CLAIM-C64-v1",
+      "type": "claim",
+      "claim_id": "C64",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T64",
+      "trip_revision": 1,
+      "employee_id": "EMP-09",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-64-1",
+          "receipt_id": "R-COST-64-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-64-2",
+          "receipt_id": "R-COST-64-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 63"
+    },
+    {
+      "event_id": "CLAIM-C65-v1",
+      "type": "claim",
+      "claim_id": "C65",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T65",
+      "trip_revision": 1,
+      "employee_id": "EMP-09",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-65-1",
+          "receipt_id": "R-COST-65-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-65-2",
+          "receipt_id": "R-COST-65-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 64"
+    },
+    {
+      "event_id": "CLAIM-C66-v1",
+      "type": "claim",
+      "claim_id": "C66",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T66",
+      "trip_revision": 1,
+      "employee_id": "EMP-09",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-66-1",
+          "receipt_id": "R-COST-66-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-66-2",
+          "receipt_id": "R-COST-66-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 65"
+    },
+    {
+      "event_id": "CLAIM-C67-v1",
+      "type": "claim",
+      "claim_id": "C67",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T67",
+      "trip_revision": 1,
+      "employee_id": "EMP-09",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-67-1",
+          "receipt_id": "R-COST-67-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-67-2",
+          "receipt_id": "R-COST-67-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 66"
+    },
+    {
+      "event_id": "CLAIM-C68-v1",
+      "type": "claim",
+      "claim_id": "C68",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T68",
+      "trip_revision": 1,
+      "employee_id": "EMP-09",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-68-1",
+          "receipt_id": "R-COST-68-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-68-2",
+          "receipt_id": "R-COST-68-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 67"
+    },
+    {
+      "event_id": "CLAIM-C69-v1",
+      "type": "claim",
+      "claim_id": "C69",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T69",
+      "trip_revision": 1,
+      "employee_id": "EMP-10",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-69-1",
+          "receipt_id": "R-COST-69-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-69-2",
+          "receipt_id": "R-COST-69-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 68"
+    },
+    {
+      "event_id": "CLAIM-C70-v1",
+      "type": "claim",
+      "claim_id": "C70",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T70",
+      "trip_revision": 1,
+      "employee_id": "EMP-10",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-70-1",
+          "receipt_id": "R-COST-70-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-70-2",
+          "receipt_id": "R-COST-70-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 69"
+    },
+    {
+      "event_id": "CLAIM-C71-v1",
+      "type": "claim",
+      "claim_id": "C71",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T71",
+      "trip_revision": 1,
+      "employee_id": "EMP-10",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-71-1",
+          "receipt_id": "R-COST-71-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-71-2",
+          "receipt_id": "R-COST-71-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 70"
+    },
+    {
+      "event_id": "CLAIM-C72-v1",
+      "type": "claim",
+      "claim_id": "C72",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T72",
+      "trip_revision": 1,
+      "employee_id": "EMP-10",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-72-1",
+          "receipt_id": "R-COST-72-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-72-2",
+          "receipt_id": "R-COST-72-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 71"
+    },
+    {
+      "event_id": "CLAIM-C73-v1",
+      "type": "claim",
+      "claim_id": "C73",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T73",
+      "trip_revision": 1,
+      "employee_id": "EMP-10",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-73-1",
+          "receipt_id": "R-COST-73-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-73-2",
+          "receipt_id": "R-COST-73-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 72"
+    },
+    {
+      "event_id": "CLAIM-C74-v1",
+      "type": "claim",
+      "claim_id": "C74",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T74",
+      "trip_revision": 1,
+      "employee_id": "EMP-10",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-74-1",
+          "receipt_id": "R-COST-74-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-74-2",
+          "receipt_id": "R-COST-74-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 73"
+    },
+    {
+      "event_id": "CLAIM-C75-v1",
+      "type": "claim",
+      "claim_id": "C75",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T75",
+      "trip_revision": 1,
+      "employee_id": "EMP-11",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-75-1",
+          "receipt_id": "R-COST-75-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-75-2",
+          "receipt_id": "R-COST-75-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 74"
+    },
+    {
+      "event_id": "CLAIM-C76-v1",
+      "type": "claim",
+      "claim_id": "C76",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T76",
+      "trip_revision": 1,
+      "employee_id": "EMP-11",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-76-1",
+          "receipt_id": "R-COST-76-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-76-2",
+          "receipt_id": "R-COST-76-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 75"
+    },
+    {
+      "event_id": "CLAIM-C77-v1",
+      "type": "claim",
+      "claim_id": "C77",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T77",
+      "trip_revision": 1,
+      "employee_id": "EMP-11",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-77-1",
+          "receipt_id": "R-COST-77-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-77-2",
+          "receipt_id": "R-COST-77-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 76"
+    },
+    {
+      "event_id": "CLAIM-C78-v1",
+      "type": "claim",
+      "claim_id": "C78",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T78",
+      "trip_revision": 1,
+      "employee_id": "EMP-11",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-78-1",
+          "receipt_id": "R-COST-78-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-78-2",
+          "receipt_id": "R-COST-78-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 77"
+    },
+    {
+      "event_id": "CLAIM-C79-v1",
+      "type": "claim",
+      "claim_id": "C79",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T79",
+      "trip_revision": 1,
+      "employee_id": "EMP-11",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-79-1",
+          "receipt_id": "R-COST-79-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-79-2",
+          "receipt_id": "R-COST-79-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 78"
+    },
+    {
+      "event_id": "CLAIM-C80-v1",
+      "type": "claim",
+      "claim_id": "C80",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T80",
+      "trip_revision": 1,
+      "employee_id": "EMP-11",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-80-1",
+          "receipt_id": "R-COST-80-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-80-2",
+          "receipt_id": "R-COST-80-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 79"
+    },
+    {
+      "event_id": "CLAIM-C81-v1",
+      "type": "claim",
+      "claim_id": "C81",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T81",
+      "trip_revision": 1,
+      "employee_id": "EMP-12",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-81-1",
+          "receipt_id": "R-COST-81-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-81-2",
+          "receipt_id": "R-COST-81-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 80"
+    },
+    {
+      "event_id": "CLAIM-C82-v1",
+      "type": "claim",
+      "claim_id": "C82",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T82",
+      "trip_revision": 1,
+      "employee_id": "EMP-12",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-82-1",
+          "receipt_id": "R-COST-82-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-82-2",
+          "receipt_id": "R-COST-82-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 81"
+    },
+    {
+      "event_id": "CLAIM-C83-v1",
+      "type": "claim",
+      "claim_id": "C83",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T83",
+      "trip_revision": 1,
+      "employee_id": "EMP-12",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-83-1",
+          "receipt_id": "R-COST-83-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-83-2",
+          "receipt_id": "R-COST-83-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 82"
+    },
+    {
+      "event_id": "CLAIM-C84-v1",
+      "type": "claim",
+      "claim_id": "C84",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T84",
+      "trip_revision": 1,
+      "employee_id": "EMP-12",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-84-1",
+          "receipt_id": "R-COST-84-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-84-2",
+          "receipt_id": "R-COST-84-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 83"
+    },
+    {
+      "event_id": "CLAIM-C85-v1",
+      "type": "claim",
+      "claim_id": "C85",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T85",
+      "trip_revision": 1,
+      "employee_id": "EMP-12",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-85-1",
+          "receipt_id": "R-COST-85-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-85-2",
+          "receipt_id": "R-COST-85-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 84"
+    },
+    {
+      "event_id": "CLAIM-C86-v1",
+      "type": "claim",
+      "claim_id": "C86",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T86",
+      "trip_revision": 1,
+      "employee_id": "EMP-12",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-86-1",
+          "receipt_id": "R-COST-86-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-86-2",
+          "receipt_id": "R-COST-86-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 85"
+    },
+    {
+      "event_id": "CLAIM-C87-v1",
+      "type": "claim",
+      "claim_id": "C87",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T87",
+      "trip_revision": 1,
+      "employee_id": "EMP-13",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-87-1",
+          "receipt_id": "R-COST-87-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-87-2",
+          "receipt_id": "R-COST-87-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 86"
+    },
+    {
+      "event_id": "CLAIM-C88-v1",
+      "type": "claim",
+      "claim_id": "C88",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T88",
+      "trip_revision": 1,
+      "employee_id": "EMP-13",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-88-1",
+          "receipt_id": "R-COST-88-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-88-2",
+          "receipt_id": "R-COST-88-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 87"
+    },
+    {
+      "event_id": "CLAIM-C89-v1",
+      "type": "claim",
+      "claim_id": "C89",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T89",
+      "trip_revision": 1,
+      "employee_id": "EMP-13",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-89-1",
+          "receipt_id": "R-COST-89-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-89-2",
+          "receipt_id": "R-COST-89-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 88"
+    },
+    {
+      "event_id": "CLAIM-C90-v1",
+      "type": "claim",
+      "claim_id": "C90",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T90",
+      "trip_revision": 1,
+      "employee_id": "EMP-13",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-90-1",
+          "receipt_id": "R-COST-90-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-90-2",
+          "receipt_id": "R-COST-90-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 89"
+    },
+    {
+      "event_id": "CLAIM-C91-v1",
+      "type": "claim",
+      "claim_id": "C91",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T91",
+      "trip_revision": 1,
+      "employee_id": "EMP-13",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-91-1",
+          "receipt_id": "R-COST-91-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-91-2",
+          "receipt_id": "R-COST-91-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 90"
+    },
+    {
+      "event_id": "CLAIM-C92-v1",
+      "type": "claim",
+      "claim_id": "C92",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T92",
+      "trip_revision": 1,
+      "employee_id": "EMP-13",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-92-1",
+          "receipt_id": "R-COST-92-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-92-2",
+          "receipt_id": "R-COST-92-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 91"
+    },
+    {
+      "event_id": "CLAIM-C93-v1",
+      "type": "claim",
+      "claim_id": "C93",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T93",
+      "trip_revision": 1,
+      "employee_id": "EMP-14",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-93-1",
+          "receipt_id": "R-COST-93-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-93-2",
+          "receipt_id": "R-COST-93-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 92"
+    },
+    {
+      "event_id": "CLAIM-C94-v1",
+      "type": "claim",
+      "claim_id": "C94",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T94",
+      "trip_revision": 1,
+      "employee_id": "EMP-14",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-94-1",
+          "receipt_id": "R-COST-94-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-94-2",
+          "receipt_id": "R-COST-94-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 93"
+    },
+    {
+      "event_id": "CLAIM-C95-v1",
+      "type": "claim",
+      "claim_id": "C95",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T95",
+      "trip_revision": 1,
+      "employee_id": "EMP-14",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-95-1",
+          "receipt_id": "R-COST-95-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-95-2",
+          "receipt_id": "R-COST-95-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 94"
+    },
+    {
+      "event_id": "CLAIM-C96-v1",
+      "type": "claim",
+      "claim_id": "C96",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T96",
+      "trip_revision": 1,
+      "employee_id": "EMP-14",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-96-1",
+          "receipt_id": "R-COST-96-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-96-2",
+          "receipt_id": "R-COST-96-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 95"
+    },
+    {
+      "event_id": "CLAIM-C97-v1",
+      "type": "claim",
+      "claim_id": "C97",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T97",
+      "trip_revision": 1,
+      "employee_id": "EMP-14",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-97-1",
+          "receipt_id": "R-COST-97-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 6000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-97-2",
+          "receipt_id": "R-COST-97-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 96"
+    },
+    {
+      "event_id": "CLAIM-C98-v1",
+      "type": "claim",
+      "claim_id": "C98",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T98",
+      "trip_revision": 1,
+      "employee_id": "EMP-14",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-98-1",
+          "receipt_id": "R-COST-98-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-98-2",
+          "receipt_id": "R-COST-98-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 97"
+    },
+    {
+      "event_id": "CLAIM-C99-v1",
+      "type": "claim",
+      "claim_id": "C99",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T99",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-99-1",
+          "receipt_id": "R-COST-99-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 99999,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 98"
+    },
+    {
+      "event_id": "CLAIM-C100-v1",
+      "type": "claim",
+      "claim_id": "C100",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T100",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-100-1",
+          "receipt_id": "R-COST-100-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 100000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 99"
+    },
+    {
+      "event_id": "CLAIM-C101-v1",
+      "type": "claim",
+      "claim_id": "C101",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T101",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-101-1",
+          "receipt_id": "R-COST-101-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 100001,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 100"
+    },
+    {
+      "event_id": "CLAIM-C102-v1",
+      "type": "claim",
+      "claim_id": "C102",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T102",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-102-1",
+          "receipt_id": "R-COST-102-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 14999,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 101"
+    },
+    {
+      "event_id": "CLAIM-C103-v1",
+      "type": "claim",
+      "claim_id": "C103",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T103",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-103-1",
+          "receipt_id": "R-COST-103-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 15000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 102"
+    },
+    {
+      "event_id": "CLAIM-C104-v1",
+      "type": "claim",
+      "claim_id": "C104",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T104",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-104-1",
+          "receipt_id": "R-COST-104-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 15001,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 103"
+    },
+    {
+      "event_id": "CLAIM-C105-v1",
+      "type": "claim",
+      "claim_id": "C105",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T105",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-105-1",
+          "receipt_id": "R-COST-105-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3999,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 104"
+    },
+    {
+      "event_id": "CLAIM-C106-v1",
+      "type": "claim",
+      "claim_id": "C106",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T106",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-106-1",
+          "receipt_id": "R-COST-106-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 105"
+    },
+    {
+      "event_id": "CLAIM-C107-v1",
+      "type": "claim",
+      "claim_id": "C107",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T107",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-107-1",
+          "receipt_id": "R-COST-107-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4001,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 106"
+    },
+    {
+      "event_id": "CLAIM-C108-v1",
+      "type": "claim",
+      "claim_id": "C108",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T108",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-108-1",
+          "receipt_id": "R-COST-108-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 115,
+          "currency": "USD"
+        },
+        {
+          "cost_id": "COST-108-2",
+          "receipt_id": "R-COST-108-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 115,
+          "currency": "USD"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 107"
+    },
+    {
+      "event_id": "CLAIM-C109-v1",
+      "type": "claim",
+      "claim_id": "C109",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T109",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-109-1",
+          "receipt_id": "R-COST-109-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 116,
+          "currency": "USD"
+        },
+        {
+          "cost_id": "COST-109-2",
+          "receipt_id": "R-COST-109-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 116,
+          "currency": "USD"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 108"
+    },
+    {
+      "event_id": "CLAIM-C110-v1",
+      "type": "claim",
+      "claim_id": "C110",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T110",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-08-31",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-110-1",
+          "receipt_id": "R-COST-110-1",
+          "first_submitted_at": "2026-08-31",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 109"
+    },
+    {
+      "event_id": "CLAIM-C111-v1",
+      "type": "claim",
+      "claim_id": "C111",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T111",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-111-1",
+          "receipt_id": "R-COST-111-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 110"
+    },
+    {
+      "event_id": "CLAIM-C112-v1",
+      "type": "claim",
+      "claim_id": "C112",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T112",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-02",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-112-1",
+          "receipt_id": "R-COST-112-1",
+          "first_submitted_at": "2026-09-02",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 111"
+    },
+    {
+      "event_id": "CLAIM-C113-v1",
+      "type": "claim",
+      "claim_id": "C113",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T113",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-113-1",
+          "receipt_id": "R-COST-113-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 112"
+    },
+    {
+      "event_id": "CLAIM-C114-v1",
+      "type": "claim",
+      "claim_id": "C114",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T114",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-114-1",
+          "receipt_id": "R-COST-114-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-114-2",
+          "receipt_id": "R-COST-114-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 113"
+    },
+    {
+      "event_id": "CLAIM-C115-v1",
+      "type": "claim",
+      "claim_id": "C115",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T115",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-115-1",
+          "receipt_id": "R-COST-115-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-115-2",
+          "receipt_id": "R-COST-115-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 114"
+    },
+    {
+      "event_id": "CLAIM-C116-v1",
+      "type": "claim",
+      "claim_id": "C116",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T116",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-116-1",
+          "receipt_id": "R-COST-116-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "USD"
+        },
+        {
+          "cost_id": "COST-116-2",
+          "receipt_id": "R-COST-116-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1000,
+          "currency": "GBP"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 115"
+    },
+    {
+      "event_id": "CLAIM-C117-v1",
+      "type": "claim",
+      "claim_id": "C117",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T117",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-117-1",
+          "receipt_id": "R-COST-117-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-117-2",
+          "receipt_id": "R-COST-117-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 4000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 116"
+    },
+    {
+      "event_id": "CLAIM-C118-v1",
+      "type": "claim",
+      "claim_id": "C118",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T118",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-118-1",
+          "receipt_id": "R-COST-118-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-118-2",
+          "receipt_id": "R-COST-118-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 1500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 117"
+    },
+    {
+      "event_id": "CLAIM-C119-v1",
+      "type": "claim",
+      "claim_id": "C119",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T119",
+      "trip_revision": 1,
+      "employee_id": "EMP-03",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-119-1",
+          "receipt_id": "R-COST-119-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 100001,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 118"
+    },
+    {
+      "event_id": "CLAIM-C120-v1",
+      "type": "claim",
+      "claim_id": "C120",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T120",
+      "trip_revision": 1,
+      "employee_id": "EMP-04",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-120-1",
+          "receipt_id": "R-COST-120-1",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 5000,
+          "currency": "EUR"
+        },
+        {
+          "cost_id": "COST-120-2",
+          "receipt_id": "R-COST-120-2",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 2500,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 119"
+    },
+    {
+      "event_id": "CLAIM-C121-v1",
+      "type": "claim",
+      "claim_id": "C121",
+      "revision": 1,
+      "arrival_batch": 1,
+      "trip_id": "T121",
+      "trip_revision": 1,
+      "employee_id": "EMP-01",
+      "submitted_at": "2026-09-01",
+      "submission_status": "submitted",
+      "costs": [
+        {
+          "cost_id": "COST-121",
+          "receipt_id": "R-COST-121",
+          "first_submitted_at": "2026-09-01",
+          "gross_cents": 3000,
+          "currency": "EUR"
+        }
+      ],
+      "source_ref": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "locator": "PDF page 120"
+    }
+  ]
+}
