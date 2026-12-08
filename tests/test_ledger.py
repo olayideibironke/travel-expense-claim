@@ -49,9 +49,9 @@ class ClaimSimulationTests(unittest.TestCase):
                 {"event_id": "FX-1", "type": "fx", "currency": "USD",
                  "date": "2026-09-01", "eur_per_unit": "0.90"},
                 {"event_id": "APP-1", "type": "review", "claim_id": "C1",
-                 "revision": 1, "role": "budget-owner", "decision": "approved"},
+                 "revision": 1, "trip_revision": 1, "role": "budget-owner", "decision": "approved"},
                 {"event_id": "APP-2", "type": "review", "claim_id": "C1",
-                 "revision": 1, "role": "supervisor", "decision": "approved"},
+                 "revision": 1, "trip_revision": 1, "role": "supervisor", "decision": "approved"},
             ],
         }
 
