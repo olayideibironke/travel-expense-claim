@@ -287,6 +287,12 @@ class Ledger:
             request_id = "REQ-" + cid + "-v" + str(rev)
             matched_finance = [e for e in self.finance if e.get("request_id") == request_id and
                                e.get("event_type") in FINANCE_EVENT_TYPES]
+            prior_finance = [
+                e for e in self.finance
+                if str(e.get("request_id", "")).startswith("REQ-" + cid + "-v")
+                and e.get("request_id") != request_id
+                and e.get("event_type") in ("settled", "refund")
+            ]
             paid = 0
             for e in matched_finance:
                 if e["event_type"] in ("settled", "refund"):
@@ -302,7 +308,7 @@ class Ledger:
                 status = "held"
             elif not current_approvals:
                 status = "pending"
-            elif paid == allowed:
+            elif paid == allowed and any(e.get("event_type") == "settled" for e in matched_finance):
                 status = "closed-reimbursed"
             else:
                 status = "ready"
