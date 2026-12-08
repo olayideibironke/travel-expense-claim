@@ -146,6 +146,7 @@ def process(input_dir: Path, output_dir: Path) -> dict:
                     "finance": 7, "cancellation": 8}
         events = sorted(admitted_by_stage[idx],
                         key=lambda x: (priority.get(x[0].get("type"), 10),
+                                       0 if x[0].get("type") == "cancellation" and x[0].get("action") == "requested" else 1,
                                        x[0].get("event_id", "")))
         for row, original_file_id, locator in events:
             ledger.apply(row, original_file_id, locator)
