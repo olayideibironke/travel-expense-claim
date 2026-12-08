@@ -1,34 +1,35 @@
 {
   "batches": [
     {
-      "admitted_record_count": 0,
+      "admitted_record_count": 1185,
       "batch_id": "batch-01-initial-claims",
       "path": "outputs/01-batch-01-initial-claims.json",
-      "sha256": "916f3f71a6ea87dfb4afb55e622b0404a84a09c40ae0d7a0de7e68834716cf1f"
+      "sha256": "e4223a12eb4d449ba84ff076533896f4d554ce2143b5eb02dbb0cc1c199eaad4"
     },
     {
-      "admitted_record_count": 0,
-      "batch_id": "batch-02-claim-updates",
-      "path": "outputs/02-batch-02-claim-updates.json",
-      "sha256": "2a15487df9afbc2876e510065c8f2f888aa5b159952a6adb7239f638a1a29649"
+      "admitted_record_count": 1185,
+      "batch_id": "batch-02-finance-and-cancellations",
+      "path": "outputs/02-batch-02-finance-and-cancellations.json",
+      "sha256": "aacf457e38bb98f39e59a05a18e12c940c843452c74bec6078590d12a5489e00"
     },
     {
-      "admitted_record_count": 0,
-      "batch_id": "batch-03-receipts",
-      "path": "outputs/03-batch-03-receipts.json",
-      "sha256": "76cac505e7b3afa6a170e2837331fd5e2c38936548c501c33bf2f9308341b74e"
+      "admitted_record_count": 1191,
+      "batch_id": "batch-03-claim-revisions",
+      "path": "outputs/03-batch-03-claim-revisions.json",
+      "sha256": "c03e66cbc7f4107117b94e8cafab8ec510fe7741b80ca163d9a6d0d3e8853b8f"
     },
     {
-      "admitted_record_count": 0,
-      "batch_id": "batch-04-registers",
-      "path": "outputs/04-batch-04-registers.json",
-      "sha256": "0bd48b7449b2eaa0ce9a8fece999c6da2f54b553b27a9ac3bb96f5f7d8b5a7aa"
+      "admitted_record_count": 1192,
+      "batch_id": "batch-04-final-resolutions",
+      "path": "outputs/04-batch-04-final-resolutions.json",
+      "sha256": "fb50c4e4954f251b9e4d2d4d37e78630a495ac452eb9ee341c7703ab79a832ae"
     }
   ],
   "generated_by": "src/process_claims.py",
   "limitations": [
-    "No original Drive file was retrieved by this script.",
-    "Missing source inputs are recorded as unavailable, not as empty real records.",
+    "The case-data/ extracts originate from the accessible synthetic training-case originals; this runner does not re-download them.",
+    "Drive source IDs, original PDF hashes and exact per-record page or sheet-row locators are retained.",
+    "No evidence may be inferred from a missing source or unadmitted event.",
     "No Finance request dispatched and no decision, payment or cancellation invented."
   ],
   "run_id": "travel-claim-revision-2026-12",
@@ -49,43 +50,51 @@
       "source_id": "interview"
     },
     {
-      "availability": "metadata-only",
+      "availability": "normalized-export",
       "kind": "normalized-source-export",
-      "note": "A normalized export is secondary evidence; cite the actual PDF/Drive rows or sheets with source_ref and locator.",
+      "note": "Extracted from original synthetic training-case Drive file; per-row page/tab locators are retained. Extract is not a byte-identical original.",
       "original_drive_id": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "original_modified_utc": null,
+      "original_sha256": "b42a28754b1877363e1a25ed4fa1f3865915f44ec9995f7ed15fc9b6eefb08b7",
       "original_title": "Project D — Initial Claims.pdf",
-      "path": null,
-      "sha256": null,
+      "path": "case-data/initial-claims.json",
+      "sha256": "1df357eb18795024c5a3546a3978b52351aaa04169f561bc1b708c78c1d6d560",
       "source_id": "initial-claims"
     },
     {
-      "availability": "metadata-only",
+      "availability": "normalized-export",
       "kind": "normalized-source-export",
-      "note": "A normalized export is secondary evidence; cite the actual PDF/Drive rows or sheets with source_ref and locator.",
+      "note": "Extracted from original synthetic training-case Drive file; per-row page/tab locators are retained. Extract is not a byte-identical original.",
       "original_drive_id": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
+      "original_modified_utc": null,
+      "original_sha256": "03c15787d18e2928457cd0164b573dc03a3baade0ed26a391ba79c73a568da3b",
       "original_title": "Project D — Claim Updates.pdf",
-      "path": null,
-      "sha256": null,
+      "path": "case-data/claim-updates.json",
+      "sha256": "71baed8287d12d54a260d7b48ed55d7a03c455244b55ebb09e2161aa80b34a83",
       "source_id": "claim-updates"
     },
     {
-      "availability": "metadata-only",
+      "availability": "normalized-export",
       "kind": "normalized-source-export",
-      "note": "A normalized export is secondary evidence; cite the actual PDF/Drive rows or sheets with source_ref and locator.",
+      "note": "Extracted from original synthetic training-case Drive file; per-row page/tab locators are retained. Extract is not a byte-identical original.",
       "original_drive_id": "1Ynn1VLH-faRIy91xy95rOWwCBhy5mjjM",
+      "original_modified_utc": null,
+      "original_sha256": "4c3dc47f187ccc5cdd0112e18afaadd3b6363bbb4d96793205ef8f3d4c06fcc8",
       "original_title": "Project D — Receipts.pdf",
-      "path": null,
-      "sha256": null,
+      "path": "case-data/receipts.json",
+      "sha256": "703eac74cf3c02c1d21b5979928b2bf623eb7b981935fc6a02ad1e5d17091751",
       "source_id": "receipts"
     },
     {
-      "availability": "metadata-only",
+      "availability": "normalized-export",
       "kind": "normalized-source-export",
-      "note": "A normalized export is secondary evidence; cite the actual PDF/Drive rows or sheets with source_ref and locator.",
+      "note": "Extracted from original synthetic training-case Drive file; per-row page/tab locators are retained. Extract is not a byte-identical original.",
       "original_drive_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "original_modified_utc": "2026-10-22T07:22:12.046Z",
+      "original_sha256": null,
       "original_title": "Project D — Travel Registers",
-      "path": null,
-      "sha256": null,
+      "path": "case-data/registers.json",
+      "sha256": "847716a061fb2ed68424df2ce0883888c2f3af3503e0ee75998c976fed24d339",
       "source_id": "registers"
     }
   ]

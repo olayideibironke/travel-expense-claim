@@ -1,31 +1,220 @@
 {
-  "cancellation_state": [],
+  "cancellation_state": [
+    {
+      "admitted_cancellation_event_ids": [
+        "TC018-requested"
+      ],
+      "affected_claim_ids": [],
+      "cancellation_id": "TC018",
+      "confirmed_at": null,
+      "effective_at": null,
+      "financial_status": "unresolved",
+      "issue_record_ids": [],
+      "next_owner": "Travel Administration",
+      "original_request_ids": [],
+      "permit_id": null,
+      "permit_revision": null,
+      "reason": "Initiation recorded; no Finance reversal inferred",
+      "requested_at": "2026-09-12T09:00:00Z",
+      "status": "requested",
+      "target_type": "trip",
+      "trip_id": "T18",
+      "trip_revision": 1
+    },
+    {
+      "admitted_cancellation_event_ids": [
+        "TC019-requested"
+      ],
+      "affected_claim_ids": [
+        "C19"
+      ],
+      "cancellation_id": "TC019",
+      "confirmed_at": null,
+      "effective_at": null,
+      "financial_status": "unresolved",
+      "issue_record_ids": [],
+      "next_owner": "Travel Administration",
+      "original_request_ids": [
+        "REQ-C19"
+      ],
+      "permit_id": null,
+      "permit_revision": null,
+      "reason": "Initiation recorded; no Finance reversal inferred",
+      "requested_at": "2026-09-13T08:00:00Z",
+      "status": "requested",
+      "target_type": "trip",
+      "trip_id": "T19",
+      "trip_revision": 1
+    },
+    {
+      "admitted_cancellation_event_ids": [
+        "TC121-requested"
+      ],
+      "affected_claim_ids": [
+        "C121"
+      ],
+      "cancellation_id": "TC121",
+      "confirmed_at": null,
+      "effective_at": null,
+      "financial_status": "unresolved",
+      "issue_record_ids": [],
+      "next_owner": "Travel Administration",
+      "original_request_ids": [
+        "REQ-C121"
+      ],
+      "permit_id": "P121",
+      "permit_revision": 1,
+      "reason": "Initiation recorded; no Finance reversal inferred",
+      "requested_at": "2026-09-10T10:00:00Z",
+      "status": "requested",
+      "target_type": "permit",
+      "trip_id": "T121",
+      "trip_revision": 1
+    },
+    {
+      "admitted_cancellation_event_ids": [
+        "TC122-requested"
+      ],
+      "affected_claim_ids": [],
+      "cancellation_id": "TC122",
+      "confirmed_at": null,
+      "effective_at": null,
+      "financial_status": "unresolved",
+      "issue_record_ids": [],
+      "next_owner": "Travel Administration",
+      "original_request_ids": [],
+      "permit_id": "P122",
+      "permit_revision": 1,
+      "reason": "Initiation recorded; no Finance reversal inferred",
+      "requested_at": "2026-09-10T09:00:00Z",
+      "status": "requested",
+      "target_type": "trip",
+      "trip_id": "T122",
+      "trip_revision": 1
+    }
+  ],
   "issues": [
     {
-      "owner": "Travel Administration / Finance",
-      "reason": "Original source payload not available as a validated normalized export",
-      "record_id": "SRC-initial-claims",
-      "resolution_needed": "Retrieve the actual original binder/workbook and supply a source-located export"
+      "owner": "Source owner",
+      "reason": "Repeated event delivery; event ignored",
+      "record_id": "F-C01-1",
+      "resolution_needed": "Confirm harmless replay or investigate conflict"
     },
     {
-      "owner": "Travel Administration / Finance",
-      "reason": "Original source payload not available as a validated normalized export",
-      "record_id": "SRC-claim-updates",
-      "resolution_needed": "Retrieve the actual original binder/workbook and supply a source-located export"
+      "owner": "Travel Administration",
+      "reason": "Orphan confirmation without initiation",
+      "record_id": "TC018",
+      "resolution_needed": "Provide original initiation"
     },
     {
-      "owner": "Travel Administration / Finance",
-      "reason": "Original source payload not available as a validated normalized export",
-      "record_id": "SRC-receipts",
-      "resolution_needed": "Retrieve the actual original binder/workbook and supply a source-located export"
+      "owner": "Travel Administration",
+      "reason": "Orphan confirmation without initiation",
+      "record_id": "TC019",
+      "resolution_needed": "Provide original initiation"
     },
     {
-      "owner": "Travel Administration / Finance",
-      "reason": "Original source payload not available as a validated normalized export",
-      "record_id": "SRC-registers",
-      "resolution_needed": "Retrieve the actual original binder/workbook and supply a source-located export"
+      "owner": "Travel Administration",
+      "reason": "Orphan confirmation without initiation",
+      "record_id": "TC121",
+      "resolution_needed": "Provide original initiation"
+    },
+    {
+      "owner": "Travel Administration",
+      "reason": "Orphan confirmation without initiation",
+      "record_id": "TC122",
+      "resolution_needed": "Provide original initiation"
+    },
+    {
+      "owner": "Source owner",
+      "reason": "Repeated event delivery; event ignored",
+      "record_id": "TC122-confirmed",
+      "resolution_needed": "Confirm harmless replay or investigate conflict"
+    },
+    {
+      "owner": "Employee / Finance",
+      "reason": "One or more expenses cannot be verified",
+      "record_id": "C03",
+      "resolution_needed": "Resolve each line's exact source evidence and identity"
+    },
+    {
+      "owner": "Employee / Finance",
+      "reason": "One or more expenses cannot be verified",
+      "record_id": "C08",
+      "resolution_needed": "Resolve each line's exact source evidence and identity"
+    },
+    {
+      "owner": "Finance",
+      "reason": "International trip lacks proven advance permission",
+      "record_id": "C10",
+      "resolution_needed": "Provide original permit decisions or version-scoped Finance exception"
+    },
+    {
+      "owner": "Employee / Finance",
+      "reason": "One or more expenses cannot be verified",
+      "record_id": "C114",
+      "resolution_needed": "Resolve each line's exact source evidence and identity"
+    },
+    {
+      "owner": "Employee / Finance",
+      "reason": "One or more expenses cannot be verified",
+      "record_id": "C116",
+      "resolution_needed": "Resolve each line's exact source evidence and identity"
+    },
+    {
+      "owner": "Employee / Finance",
+      "reason": "One or more expenses cannot be verified",
+      "record_id": "C117",
+      "resolution_needed": "Resolve each line's exact source evidence and identity"
+    },
+    {
+      "owner": "Finance",
+      "reason": "Finance net settlement is not equal to current entitlement",
+      "record_id": "C12",
+      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
+    },
+    {
+      "owner": "Finance",
+      "reason": "Finance net settlement is not equal to current entitlement",
+      "record_id": "C121",
+      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
+    },
+    {
+      "owner": "Finance",
+      "reason": "Observed payment lacks current version approvals",
+      "record_id": "C18",
+      "resolution_needed": "Investigate payment or secure revised review"
+    },
+    {
+      "owner": "Finance",
+      "reason": "Finance net settlement is not equal to current entitlement",
+      "record_id": "C19",
+      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
+    },
+    {
+      "owner": "Employee / Finance",
+      "reason": "One or more expenses cannot be verified",
+      "record_id": "C22",
+      "resolution_needed": "Resolve each line's exact source evidence and identity"
+    },
+    {
+      "owner": "Employee / Finance",
+      "reason": "One or more expenses cannot be verified",
+      "record_id": "C23",
+      "resolution_needed": "Resolve each line's exact source evidence and identity"
+    },
+    {
+      "owner": "Employee / Finance",
+      "reason": "One or more expenses cannot be verified",
+      "record_id": "C24",
+      "resolution_needed": "Resolve each line's exact source evidence and identity"
+    },
+    {
+      "owner": "Finance",
+      "reason": "International trip lacks proven advance permission",
+      "record_id": "C25",
+      "resolution_needed": "Provide original permit decisions or version-scoped Finance exception"
     }
   ],
   "run_id": "travel-claim-revision-2026-12",
-  "unresolved_claim_count": 0
+  "unresolved_claim_count": 21
 }

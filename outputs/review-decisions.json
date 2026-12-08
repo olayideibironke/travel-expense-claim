@@ -1,5 +1,3572 @@
 {
-  "decisions": [],
+  "decisions": [
+    {
+      "claim_id": "C01",
+      "decision": "approve",
+      "event_id": "D-C01-1-claim-administration-1",
+      "locator": "'Review ledger'!row 6",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C01",
+      "decision": "approve",
+      "event_id": "D-C01-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 7",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C01",
+      "decision": "approve",
+      "event_id": "D-C01-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 8",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C02",
+      "decision": "approve",
+      "event_id": "D-C02-1-claim-administration-1",
+      "locator": "'Review ledger'!row 13",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C02",
+      "decision": "approve",
+      "event_id": "D-C02-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 14",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C02",
+      "decision": "approve",
+      "event_id": "D-C02-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 15",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C03",
+      "decision": "approve",
+      "event_id": "D-C03-1-claim-administration-1",
+      "locator": "'Review ledger'!row 16",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C03",
+      "decision": "approve",
+      "event_id": "D-C03-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 17",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C03",
+      "decision": "approve",
+      "event_id": "D-C03-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 18",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C04",
+      "decision": "approve",
+      "event_id": "D-C04-1-claim-administration-1",
+      "locator": "'Review ledger'!row 19",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C04",
+      "decision": "approve",
+      "event_id": "D-C04-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 20",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C05",
+      "decision": "approve",
+      "event_id": "D-C05-1-claim-administration-1",
+      "locator": "'Review ledger'!row 21",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C05",
+      "decision": "approve",
+      "event_id": "D-C05-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 22",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C05",
+      "decision": "approve",
+      "event_id": "D-C05-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 23",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C06",
+      "decision": "approve",
+      "event_id": "D-C06-1-claim-administration-1",
+      "locator": "'Review ledger'!row 24",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C06",
+      "decision": "approve",
+      "event_id": "D-C06-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 25",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C06",
+      "decision": "approve",
+      "event_id": "D-C06-1-claim-director-1",
+      "locator": "'Review ledger'!row 27",
+      "revision": 1,
+      "roles": [
+        "director"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C06",
+      "decision": "approve",
+      "event_id": "D-C06-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 26",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C07",
+      "decision": "approve",
+      "event_id": "D-C07-1-claim-administration-1",
+      "locator": "'Review ledger'!row 28",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C07",
+      "decision": "approve",
+      "event_id": "D-C07-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 29",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C07",
+      "decision": "approve",
+      "event_id": "D-C07-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 30",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C09",
+      "decision": "approve",
+      "event_id": "D-C09-1-claim-administration-1",
+      "locator": "'Review ledger'!row 31",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C09",
+      "decision": "return",
+      "event_id": "D-C09-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 32",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C09",
+      "decision": "approve",
+      "event_id": "D-C09-2-claim-administration-3",
+      "locator": "'Review ledger'!row 58",
+      "revision": 2,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C09",
+      "decision": "approve",
+      "event_id": "D-C09-2-claim-budget_owner-3",
+      "locator": "'Review ledger'!row 59",
+      "revision": 2,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C09",
+      "decision": "approve",
+      "event_id": "D-C09-2-claim-supervisor-3",
+      "locator": "'Review ledger'!row 60",
+      "revision": 2,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C100",
+      "decision": "approve",
+      "event_id": "D-C100-1-claim-administration-1",
+      "locator": "'Review ledger'!row 253",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C100",
+      "decision": "approve",
+      "event_id": "D-C100-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 254",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C100",
+      "decision": "approve",
+      "event_id": "D-C100-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 255",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C101",
+      "decision": "approve",
+      "event_id": "D-C101-1-claim-administration-1",
+      "locator": "'Review ledger'!row 256",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C101",
+      "decision": "approve",
+      "event_id": "D-C101-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 257",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C101",
+      "decision": "approve",
+      "event_id": "D-C101-1-claim-director-1",
+      "locator": "'Review ledger'!row 259",
+      "revision": 1,
+      "roles": [
+        "director"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C101",
+      "decision": "approve",
+      "event_id": "D-C101-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 258",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C102",
+      "decision": "approve",
+      "event_id": "D-C102-1-claim-administration-1",
+      "locator": "'Review ledger'!row 260",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C102",
+      "decision": "approve",
+      "event_id": "D-C102-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 261",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C102",
+      "decision": "approve",
+      "event_id": "D-C102-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 262",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C103",
+      "decision": "approve",
+      "event_id": "D-C103-1-claim-administration-1",
+      "locator": "'Review ledger'!row 263",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C103",
+      "decision": "approve",
+      "event_id": "D-C103-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 264",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C103",
+      "decision": "approve",
+      "event_id": "D-C103-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 265",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C104",
+      "decision": "approve",
+      "event_id": "D-C104-1-claim-administration-1",
+      "locator": "'Review ledger'!row 266",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C104",
+      "decision": "approve",
+      "event_id": "D-C104-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 267",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C104",
+      "decision": "approve",
+      "event_id": "D-C104-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 268",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C105",
+      "decision": "approve",
+      "event_id": "D-C105-1-claim-administration-1",
+      "locator": "'Review ledger'!row 269",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C105",
+      "decision": "approve",
+      "event_id": "D-C105-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 270",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C105",
+      "decision": "approve",
+      "event_id": "D-C105-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 271",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C106",
+      "decision": "approve",
+      "event_id": "D-C106-1-claim-administration-1",
+      "locator": "'Review ledger'!row 272",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C106",
+      "decision": "approve",
+      "event_id": "D-C106-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 273",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C106",
+      "decision": "approve",
+      "event_id": "D-C106-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 274",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C107",
+      "decision": "approve",
+      "event_id": "D-C107-1-claim-administration-1",
+      "locator": "'Review ledger'!row 275",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C107",
+      "decision": "approve",
+      "event_id": "D-C107-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 276",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C107",
+      "decision": "approve",
+      "event_id": "D-C107-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 277",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C108",
+      "decision": "approve",
+      "event_id": "D-C108-1-claim-administration-1",
+      "locator": "'Review ledger'!row 278",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C108",
+      "decision": "approve",
+      "event_id": "D-C108-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 279",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C108",
+      "decision": "approve",
+      "event_id": "D-C108-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 280",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C109",
+      "decision": "approve",
+      "event_id": "D-C109-1-claim-administration-1",
+      "locator": "'Review ledger'!row 281",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C109",
+      "decision": "approve",
+      "event_id": "D-C109-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 282",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C109",
+      "decision": "approve",
+      "event_id": "D-C109-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 283",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C11",
+      "decision": "approve",
+      "event_id": "D-C11-1-claim-administration-1",
+      "locator": "'Review ledger'!row 36",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C11",
+      "decision": "approve",
+      "event_id": "D-C11-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 37",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C11",
+      "decision": "approve",
+      "event_id": "D-C11-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 38",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C110",
+      "decision": "approve",
+      "event_id": "D-C110-1-claim-administration-1",
+      "locator": "'Review ledger'!row 284",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C110",
+      "decision": "approve",
+      "event_id": "D-C110-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 285",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C110",
+      "decision": "approve",
+      "event_id": "D-C110-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 286",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C111",
+      "decision": "approve",
+      "event_id": "D-C111-1-claim-administration-1",
+      "locator": "'Review ledger'!row 287",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C111",
+      "decision": "approve",
+      "event_id": "D-C111-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 288",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C111",
+      "decision": "approve",
+      "event_id": "D-C111-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 289",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C115",
+      "decision": "approve",
+      "event_id": "D-C115-1-claim-administration-1",
+      "locator": "'Review ledger'!row 290",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C115",
+      "decision": "approve",
+      "event_id": "D-C115-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 291",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C115",
+      "decision": "approve",
+      "event_id": "D-C115-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 292",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C119",
+      "decision": "approve",
+      "event_id": "D-C119-1-claim-administration-1",
+      "locator": "'Review ledger'!row 293",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C119",
+      "decision": "approve",
+      "event_id": "D-C119-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 294",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C119",
+      "decision": "approve",
+      "event_id": "D-C119-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 295",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C12",
+      "decision": "approve",
+      "event_id": "D-C12-2-claim-administration-3",
+      "locator": "'Review ledger'!row 67",
+      "revision": 2,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C12",
+      "decision": "approve",
+      "event_id": "D-C12-2-claim-budget_owner-3",
+      "locator": "'Review ledger'!row 68",
+      "revision": 2,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C12",
+      "decision": "approve",
+      "event_id": "D-C12-2-claim-supervisor-3",
+      "locator": "'Review ledger'!row 69",
+      "revision": 2,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C120",
+      "decision": "approve",
+      "event_id": "D-C120-1-claim-administration-1",
+      "locator": "'Review ledger'!row 296",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C120",
+      "decision": "approve",
+      "event_id": "D-C120-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 297",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C121",
+      "decision": "approve",
+      "event_id": "D-C121-1-claim-administration-1",
+      "locator": "'Review ledger'!row 304",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C121",
+      "decision": "approve",
+      "event_id": "D-C121-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 305",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C121",
+      "decision": "approve",
+      "event_id": "D-C121-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 306",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C121",
+      "decision": "approve",
+      "event_id": "D-C121-2-claim-administration-3",
+      "locator": "'Review ledger'!row 307",
+      "revision": 2,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C121",
+      "decision": "approve",
+      "event_id": "D-C121-2-claim-budget_owner-3",
+      "locator": "'Review ledger'!row 308",
+      "revision": 2,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C121",
+      "decision": "approve",
+      "event_id": "D-C121-2-claim-supervisor-3",
+      "locator": "'Review ledger'!row 309",
+      "revision": 2,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C14",
+      "decision": "approve",
+      "event_id": "D-C14-1-claim-administration-1",
+      "locator": "'Review ledger'!row 39",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C14",
+      "decision": "reject",
+      "event_id": "D-C14-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 40",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C16",
+      "decision": "approve",
+      "event_id": "D-C16-1-claim-administration-1",
+      "locator": "'Review ledger'!row 41",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C16",
+      "decision": "approve",
+      "event_id": "D-C16-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 42",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C16",
+      "decision": "approve",
+      "event_id": "D-C16-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 43",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C17",
+      "decision": "approve",
+      "event_id": "D-C17-1-claim-administration-1",
+      "locator": "'Review ledger'!row 44",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C17",
+      "decision": "approve",
+      "event_id": "D-C17-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 45",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C17",
+      "decision": "approve",
+      "event_id": "D-C17-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 46",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C18",
+      "decision": "approve",
+      "event_id": "D-C18-1-claim-administration-1",
+      "locator": "'Review ledger'!row 47",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C18",
+      "decision": "approve",
+      "event_id": "D-C18-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 48",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C18",
+      "decision": "approve",
+      "event_id": "D-C18-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 49",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-1-claim-administration-1",
+      "locator": "'Review ledger'!row 50",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 51",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 52",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-2-claim-administration-3",
+      "locator": "'Review ledger'!row 61",
+      "revision": 2,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-2-claim-budget_owner-3",
+      "locator": "'Review ledger'!row 62",
+      "revision": 2,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-2-claim-supervisor-3",
+      "locator": "'Review ledger'!row 63",
+      "revision": 2,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-3-claim-administration-4",
+      "locator": "'Review ledger'!row 310",
+      "revision": 3,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-3-claim-budget_owner-4",
+      "locator": "'Review ledger'!row 311",
+      "revision": 3,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C19",
+      "decision": "approve",
+      "event_id": "D-C19-3-claim-supervisor-4",
+      "locator": "'Review ledger'!row 312",
+      "revision": 3,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C20",
+      "decision": "approve",
+      "event_id": "D-C20-1-claim-administration-1",
+      "locator": "'Review ledger'!row 53",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C20",
+      "decision": "approve",
+      "event_id": "D-C20-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 54",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C20",
+      "decision": "approve",
+      "event_id": "D-C20-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 55",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C21",
+      "decision": "approve",
+      "event_id": "D-C21-1-claim-administration-1",
+      "locator": "'Review ledger'!row 56",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C21",
+      "decision": "return",
+      "event_id": "D-C21-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 57",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C24",
+      "decision": "approve",
+      "event_id": "D-C24-1-claim-administration-3",
+      "locator": "'Review ledger'!row 64",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C24",
+      "decision": "approve",
+      "event_id": "D-C24-1-claim-budget_owner-3",
+      "locator": "'Review ledger'!row 65",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C24",
+      "decision": "approve",
+      "event_id": "D-C24-1-claim-supervisor-3",
+      "locator": "'Review ledger'!row 66",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C27",
+      "decision": "approve",
+      "event_id": "D-C27-1-claim-administration-1",
+      "locator": "'Review ledger'!row 70",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C27",
+      "decision": "approve",
+      "event_id": "D-C27-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 71",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C27",
+      "decision": "approve",
+      "event_id": "D-C27-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 72",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C28",
+      "decision": "approve",
+      "event_id": "D-C28-1-claim-administration-1",
+      "locator": "'Review ledger'!row 73",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C28",
+      "decision": "approve",
+      "event_id": "D-C28-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 74",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C28",
+      "decision": "approve",
+      "event_id": "D-C28-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 75",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C29",
+      "decision": "approve",
+      "event_id": "D-C29-1-claim-administration-1",
+      "locator": "'Review ledger'!row 76",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C29",
+      "decision": "approve",
+      "event_id": "D-C29-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 77",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C29",
+      "decision": "approve",
+      "event_id": "D-C29-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 78",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C30",
+      "decision": "approve",
+      "event_id": "D-C30-1-claim-administration-1",
+      "locator": "'Review ledger'!row 79",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C30",
+      "decision": "approve",
+      "event_id": "D-C30-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 80",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C30",
+      "decision": "approve",
+      "event_id": "D-C30-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 81",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C31",
+      "decision": "approve",
+      "event_id": "D-C31-1-claim-administration-1",
+      "locator": "'Review ledger'!row 82",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C31",
+      "decision": "approve",
+      "event_id": "D-C31-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 83",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C31",
+      "decision": "approve",
+      "event_id": "D-C31-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 84",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C32",
+      "decision": "approve",
+      "event_id": "D-C32-1-claim-administration-1",
+      "locator": "'Review ledger'!row 85",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C32",
+      "decision": "approve",
+      "event_id": "D-C32-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 86",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C32",
+      "decision": "approve",
+      "event_id": "D-C32-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 87",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C33",
+      "decision": "approve",
+      "event_id": "D-C33-1-claim-administration-1",
+      "locator": "'Review ledger'!row 88",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C33",
+      "decision": "approve",
+      "event_id": "D-C33-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 89",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C34",
+      "decision": "approve",
+      "event_id": "D-C34-1-claim-administration-1",
+      "locator": "'Review ledger'!row 90",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C34",
+      "decision": "approve",
+      "event_id": "D-C34-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 91",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C35",
+      "decision": "approve",
+      "event_id": "D-C35-1-claim-administration-1",
+      "locator": "'Review ledger'!row 92",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C35",
+      "decision": "approve",
+      "event_id": "D-C35-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 93",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C36",
+      "decision": "approve",
+      "event_id": "D-C36-1-claim-administration-1",
+      "locator": "'Review ledger'!row 94",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C36",
+      "decision": "approve",
+      "event_id": "D-C36-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 95",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C37",
+      "decision": "approve",
+      "event_id": "D-C37-1-claim-administration-1",
+      "locator": "'Review ledger'!row 96",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C37",
+      "decision": "approve",
+      "event_id": "D-C37-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 97",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C38",
+      "decision": "approve",
+      "event_id": "D-C38-1-claim-administration-1",
+      "locator": "'Review ledger'!row 98",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C38",
+      "decision": "approve",
+      "event_id": "D-C38-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 99",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C39",
+      "decision": "approve",
+      "event_id": "D-C39-1-claim-administration-1",
+      "locator": "'Review ledger'!row 100",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C39",
+      "decision": "approve",
+      "event_id": "D-C39-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 101",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C39",
+      "decision": "approve",
+      "event_id": "D-C39-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 102",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C40",
+      "decision": "approve",
+      "event_id": "D-C40-1-claim-administration-1",
+      "locator": "'Review ledger'!row 103",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C40",
+      "decision": "approve",
+      "event_id": "D-C40-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 104",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C40",
+      "decision": "approve",
+      "event_id": "D-C40-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 105",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C41",
+      "decision": "approve",
+      "event_id": "D-C41-1-claim-administration-1",
+      "locator": "'Review ledger'!row 106",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C41",
+      "decision": "approve",
+      "event_id": "D-C41-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 107",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C41",
+      "decision": "approve",
+      "event_id": "D-C41-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 108",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C42",
+      "decision": "approve",
+      "event_id": "D-C42-1-claim-administration-1",
+      "locator": "'Review ledger'!row 109",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C42",
+      "decision": "approve",
+      "event_id": "D-C42-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 110",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C42",
+      "decision": "approve",
+      "event_id": "D-C42-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 111",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C43",
+      "decision": "approve",
+      "event_id": "D-C43-1-claim-administration-1",
+      "locator": "'Review ledger'!row 112",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C43",
+      "decision": "approve",
+      "event_id": "D-C43-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 113",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C43",
+      "decision": "approve",
+      "event_id": "D-C43-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 114",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C44",
+      "decision": "approve",
+      "event_id": "D-C44-1-claim-administration-1",
+      "locator": "'Review ledger'!row 115",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C44",
+      "decision": "approve",
+      "event_id": "D-C44-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 116",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C44",
+      "decision": "approve",
+      "event_id": "D-C44-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 117",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C45",
+      "decision": "approve",
+      "event_id": "D-C45-1-claim-administration-1",
+      "locator": "'Review ledger'!row 118",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C45",
+      "decision": "approve",
+      "event_id": "D-C45-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 119",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C46",
+      "decision": "approve",
+      "event_id": "D-C46-1-claim-administration-1",
+      "locator": "'Review ledger'!row 120",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C46",
+      "decision": "approve",
+      "event_id": "D-C46-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 121",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C47",
+      "decision": "approve",
+      "event_id": "D-C47-1-claim-administration-1",
+      "locator": "'Review ledger'!row 122",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C47",
+      "decision": "approve",
+      "event_id": "D-C47-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 123",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C48",
+      "decision": "approve",
+      "event_id": "D-C48-1-claim-administration-1",
+      "locator": "'Review ledger'!row 124",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C48",
+      "decision": "approve",
+      "event_id": "D-C48-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 125",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C49",
+      "decision": "approve",
+      "event_id": "D-C49-1-claim-administration-1",
+      "locator": "'Review ledger'!row 126",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C49",
+      "decision": "approve",
+      "event_id": "D-C49-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 127",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C50",
+      "decision": "approve",
+      "event_id": "D-C50-1-claim-administration-1",
+      "locator": "'Review ledger'!row 128",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C50",
+      "decision": "approve",
+      "event_id": "D-C50-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 129",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C51",
+      "decision": "approve",
+      "event_id": "D-C51-1-claim-administration-1",
+      "locator": "'Review ledger'!row 130",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C51",
+      "decision": "approve",
+      "event_id": "D-C51-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 131",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C51",
+      "decision": "approve",
+      "event_id": "D-C51-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 132",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C52",
+      "decision": "approve",
+      "event_id": "D-C52-1-claim-administration-1",
+      "locator": "'Review ledger'!row 133",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C52",
+      "decision": "approve",
+      "event_id": "D-C52-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 134",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C52",
+      "decision": "approve",
+      "event_id": "D-C52-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 135",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C53",
+      "decision": "approve",
+      "event_id": "D-C53-1-claim-administration-1",
+      "locator": "'Review ledger'!row 136",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C53",
+      "decision": "approve",
+      "event_id": "D-C53-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 137",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C53",
+      "decision": "approve",
+      "event_id": "D-C53-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 138",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C54",
+      "decision": "approve",
+      "event_id": "D-C54-1-claim-administration-1",
+      "locator": "'Review ledger'!row 139",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C54",
+      "decision": "approve",
+      "event_id": "D-C54-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 140",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C54",
+      "decision": "approve",
+      "event_id": "D-C54-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 141",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C55",
+      "decision": "approve",
+      "event_id": "D-C55-1-claim-administration-1",
+      "locator": "'Review ledger'!row 142",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C55",
+      "decision": "approve",
+      "event_id": "D-C55-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 143",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C55",
+      "decision": "approve",
+      "event_id": "D-C55-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 144",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C56",
+      "decision": "approve",
+      "event_id": "D-C56-1-claim-administration-1",
+      "locator": "'Review ledger'!row 145",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C56",
+      "decision": "approve",
+      "event_id": "D-C56-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 146",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C56",
+      "decision": "approve",
+      "event_id": "D-C56-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 147",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C57",
+      "decision": "approve",
+      "event_id": "D-C57-1-claim-administration-1",
+      "locator": "'Review ledger'!row 148",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C57",
+      "decision": "approve",
+      "event_id": "D-C57-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 149",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C58",
+      "decision": "approve",
+      "event_id": "D-C58-1-claim-administration-1",
+      "locator": "'Review ledger'!row 150",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C58",
+      "decision": "approve",
+      "event_id": "D-C58-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 151",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C59",
+      "decision": "approve",
+      "event_id": "D-C59-1-claim-administration-1",
+      "locator": "'Review ledger'!row 152",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C59",
+      "decision": "approve",
+      "event_id": "D-C59-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 153",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C60",
+      "decision": "approve",
+      "event_id": "D-C60-1-claim-administration-1",
+      "locator": "'Review ledger'!row 154",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C60",
+      "decision": "approve",
+      "event_id": "D-C60-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 155",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C61",
+      "decision": "approve",
+      "event_id": "D-C61-1-claim-administration-1",
+      "locator": "'Review ledger'!row 156",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C61",
+      "decision": "approve",
+      "event_id": "D-C61-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 157",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C62",
+      "decision": "approve",
+      "event_id": "D-C62-1-claim-administration-1",
+      "locator": "'Review ledger'!row 158",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C62",
+      "decision": "approve",
+      "event_id": "D-C62-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 159",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C63",
+      "decision": "approve",
+      "event_id": "D-C63-1-claim-administration-1",
+      "locator": "'Review ledger'!row 160",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C63",
+      "decision": "approve",
+      "event_id": "D-C63-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 161",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C63",
+      "decision": "approve",
+      "event_id": "D-C63-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 162",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C64",
+      "decision": "approve",
+      "event_id": "D-C64-1-claim-administration-1",
+      "locator": "'Review ledger'!row 163",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C64",
+      "decision": "approve",
+      "event_id": "D-C64-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 164",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C64",
+      "decision": "approve",
+      "event_id": "D-C64-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 165",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C65",
+      "decision": "approve",
+      "event_id": "D-C65-1-claim-administration-1",
+      "locator": "'Review ledger'!row 166",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C65",
+      "decision": "approve",
+      "event_id": "D-C65-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 167",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C65",
+      "decision": "approve",
+      "event_id": "D-C65-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 168",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C66",
+      "decision": "approve",
+      "event_id": "D-C66-1-claim-administration-1",
+      "locator": "'Review ledger'!row 169",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C66",
+      "decision": "approve",
+      "event_id": "D-C66-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 170",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C66",
+      "decision": "approve",
+      "event_id": "D-C66-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 171",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C67",
+      "decision": "approve",
+      "event_id": "D-C67-1-claim-administration-1",
+      "locator": "'Review ledger'!row 172",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C67",
+      "decision": "approve",
+      "event_id": "D-C67-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 173",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C67",
+      "decision": "approve",
+      "event_id": "D-C67-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 174",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C68",
+      "decision": "approve",
+      "event_id": "D-C68-1-claim-administration-1",
+      "locator": "'Review ledger'!row 175",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C68",
+      "decision": "approve",
+      "event_id": "D-C68-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 176",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C68",
+      "decision": "approve",
+      "event_id": "D-C68-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 177",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C69",
+      "decision": "approve",
+      "event_id": "D-C69-1-claim-administration-1",
+      "locator": "'Review ledger'!row 178",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C69",
+      "decision": "approve",
+      "event_id": "D-C69-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 179",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C70",
+      "decision": "approve",
+      "event_id": "D-C70-1-claim-administration-1",
+      "locator": "'Review ledger'!row 180",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C70",
+      "decision": "approve",
+      "event_id": "D-C70-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 181",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C71",
+      "decision": "approve",
+      "event_id": "D-C71-1-claim-administration-1",
+      "locator": "'Review ledger'!row 182",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C71",
+      "decision": "approve",
+      "event_id": "D-C71-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 183",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C72",
+      "decision": "approve",
+      "event_id": "D-C72-1-claim-administration-1",
+      "locator": "'Review ledger'!row 184",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C72",
+      "decision": "approve",
+      "event_id": "D-C72-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 185",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C73",
+      "decision": "approve",
+      "event_id": "D-C73-1-claim-administration-1",
+      "locator": "'Review ledger'!row 186",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C73",
+      "decision": "approve",
+      "event_id": "D-C73-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 187",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C74",
+      "decision": "approve",
+      "event_id": "D-C74-1-claim-administration-1",
+      "locator": "'Review ledger'!row 188",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C74",
+      "decision": "approve",
+      "event_id": "D-C74-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 189",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C75",
+      "decision": "approve",
+      "event_id": "D-C75-1-claim-administration-1",
+      "locator": "'Review ledger'!row 190",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C75",
+      "decision": "approve",
+      "event_id": "D-C75-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 191",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C75",
+      "decision": "approve",
+      "event_id": "D-C75-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 192",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C76",
+      "decision": "approve",
+      "event_id": "D-C76-1-claim-administration-1",
+      "locator": "'Review ledger'!row 193",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C76",
+      "decision": "approve",
+      "event_id": "D-C76-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 194",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C76",
+      "decision": "approve",
+      "event_id": "D-C76-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 195",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C77",
+      "decision": "approve",
+      "event_id": "D-C77-1-claim-administration-1",
+      "locator": "'Review ledger'!row 196",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C77",
+      "decision": "approve",
+      "event_id": "D-C77-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 197",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C77",
+      "decision": "approve",
+      "event_id": "D-C77-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 198",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C78",
+      "decision": "approve",
+      "event_id": "D-C78-1-claim-administration-1",
+      "locator": "'Review ledger'!row 199",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C78",
+      "decision": "approve",
+      "event_id": "D-C78-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 200",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C78",
+      "decision": "approve",
+      "event_id": "D-C78-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 201",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C79",
+      "decision": "approve",
+      "event_id": "D-C79-1-claim-administration-1",
+      "locator": "'Review ledger'!row 202",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C79",
+      "decision": "approve",
+      "event_id": "D-C79-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 203",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C79",
+      "decision": "approve",
+      "event_id": "D-C79-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 204",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C80",
+      "decision": "approve",
+      "event_id": "D-C80-1-claim-administration-1",
+      "locator": "'Review ledger'!row 205",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C80",
+      "decision": "approve",
+      "event_id": "D-C80-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 206",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C80",
+      "decision": "approve",
+      "event_id": "D-C80-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 207",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C81",
+      "decision": "approve",
+      "event_id": "D-C81-1-claim-administration-1",
+      "locator": "'Review ledger'!row 208",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C81",
+      "decision": "approve",
+      "event_id": "D-C81-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 209",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C82",
+      "decision": "approve",
+      "event_id": "D-C82-1-claim-administration-1",
+      "locator": "'Review ledger'!row 210",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C82",
+      "decision": "approve",
+      "event_id": "D-C82-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 211",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C83",
+      "decision": "approve",
+      "event_id": "D-C83-1-claim-administration-1",
+      "locator": "'Review ledger'!row 212",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C83",
+      "decision": "approve",
+      "event_id": "D-C83-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 213",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C84",
+      "decision": "approve",
+      "event_id": "D-C84-1-claim-administration-1",
+      "locator": "'Review ledger'!row 214",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C84",
+      "decision": "approve",
+      "event_id": "D-C84-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 215",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C85",
+      "decision": "approve",
+      "event_id": "D-C85-1-claim-administration-1",
+      "locator": "'Review ledger'!row 216",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C85",
+      "decision": "approve",
+      "event_id": "D-C85-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 217",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C86",
+      "decision": "approve",
+      "event_id": "D-C86-1-claim-administration-1",
+      "locator": "'Review ledger'!row 218",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C86",
+      "decision": "approve",
+      "event_id": "D-C86-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 219",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C87",
+      "decision": "approve",
+      "event_id": "D-C87-1-claim-administration-1",
+      "locator": "'Review ledger'!row 220",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C87",
+      "decision": "approve",
+      "event_id": "D-C87-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 221",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C87",
+      "decision": "approve",
+      "event_id": "D-C87-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 222",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C88",
+      "decision": "approve",
+      "event_id": "D-C88-1-claim-administration-1",
+      "locator": "'Review ledger'!row 223",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C88",
+      "decision": "approve",
+      "event_id": "D-C88-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 224",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C88",
+      "decision": "approve",
+      "event_id": "D-C88-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 225",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C89",
+      "decision": "approve",
+      "event_id": "D-C89-1-claim-administration-1",
+      "locator": "'Review ledger'!row 226",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C89",
+      "decision": "approve",
+      "event_id": "D-C89-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 227",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C89",
+      "decision": "approve",
+      "event_id": "D-C89-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 228",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C90",
+      "decision": "approve",
+      "event_id": "D-C90-1-claim-administration-1",
+      "locator": "'Review ledger'!row 229",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C90",
+      "decision": "approve",
+      "event_id": "D-C90-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 230",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C90",
+      "decision": "approve",
+      "event_id": "D-C90-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 231",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C91",
+      "decision": "approve",
+      "event_id": "D-C91-1-claim-administration-1",
+      "locator": "'Review ledger'!row 232",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C91",
+      "decision": "approve",
+      "event_id": "D-C91-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 233",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C91",
+      "decision": "approve",
+      "event_id": "D-C91-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 234",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C92",
+      "decision": "approve",
+      "event_id": "D-C92-1-claim-administration-1",
+      "locator": "'Review ledger'!row 235",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C92",
+      "decision": "approve",
+      "event_id": "D-C92-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 236",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C92",
+      "decision": "approve",
+      "event_id": "D-C92-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 237",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C93",
+      "decision": "approve",
+      "event_id": "D-C93-1-claim-administration-1",
+      "locator": "'Review ledger'!row 238",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C93",
+      "decision": "approve",
+      "event_id": "D-C93-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 239",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C94",
+      "decision": "approve",
+      "event_id": "D-C94-1-claim-administration-1",
+      "locator": "'Review ledger'!row 240",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C94",
+      "decision": "approve",
+      "event_id": "D-C94-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 241",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C95",
+      "decision": "approve",
+      "event_id": "D-C95-1-claim-administration-1",
+      "locator": "'Review ledger'!row 242",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C95",
+      "decision": "approve",
+      "event_id": "D-C95-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 243",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C96",
+      "decision": "approve",
+      "event_id": "D-C96-1-claim-administration-1",
+      "locator": "'Review ledger'!row 244",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C96",
+      "decision": "approve",
+      "event_id": "D-C96-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 245",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C97",
+      "decision": "approve",
+      "event_id": "D-C97-1-claim-administration-1",
+      "locator": "'Review ledger'!row 246",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C97",
+      "decision": "approve",
+      "event_id": "D-C97-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 247",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C98",
+      "decision": "approve",
+      "event_id": "D-C98-1-claim-administration-1",
+      "locator": "'Review ledger'!row 248",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C98",
+      "decision": "approve",
+      "event_id": "D-C98-1-claim-budget_owner-supervisor-1",
+      "locator": "'Review ledger'!row 249",
+      "revision": 1,
+      "roles": [
+        "budget-owner",
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C99",
+      "decision": "approve",
+      "event_id": "D-C99-1-claim-administration-1",
+      "locator": "'Review ledger'!row 250",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C99",
+      "decision": "approve",
+      "event_id": "D-C99-1-claim-budget_owner-1",
+      "locator": "'Review ledger'!row 251",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C99",
+      "decision": "approve",
+      "event_id": "D-C99-1-claim-supervisor-1",
+      "locator": "'Review ledger'!row 252",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    }
+  ],
   "run_id": "travel-claim-revision-2026-12",
   "warning": "Only supplied review events are listed; no approvals inferred."
 }
