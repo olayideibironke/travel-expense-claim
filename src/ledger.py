@@ -344,6 +344,16 @@ class Ledger:
                     if earlier and historical_cost_use[line["cost_id"]] & earlier:
                         line.update(status="excluded", allowed_cents=0,
                                     reason="Already claimed under explicitly linked earlier claim; do not reimburse twice")
+                    elif any(
+                        cid in (rec.get("related_earlier_claims") or [])
+                        for other_cid, prior in self.claim_versions.items() if other_cid != cid
+                        for rec in (prior[max(prior)],)
+                        if any(c.get("cost_id") == line["cost_id"] for c in rec.get("costs", []))
+                    ):
+                        # The earlier, independently settled claim retains its
+                        # own entitlement. Only the linked later claim excludes
+                        # the overlapping cost.
+                        pass
                     else:
                         line.update(status="unresolved", allowed_cents=None,
                                     reason="Expense appears in multiple current claims without a verified related-claim reference")
