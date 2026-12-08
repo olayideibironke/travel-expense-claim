@@ -457,7 +457,7 @@ class Ledger:
             } | {
                 req["request_id"] for req in requests if req["claim_id"] in x["affected_claim_ids"]
             })
-            if not x["affected_claim_ids"] and not x["original_request_ids"]:
+            if x["status"] == "confirmed" and not x["affected_claim_ids"] and not x["original_request_ids"]:
                 x["financial_status"] = "no-financial-effect"
             elif x["status"] == "confirmed":
                 linked = [c for c in claims if c["claim_id"] in x["affected_claim_ids"]]
