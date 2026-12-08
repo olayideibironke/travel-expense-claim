@@ -4,22 +4,42 @@
   "claims": [],
   "issues": [
     {
-      "owner": "Travel Administration",
-      "reason": "No newly arriving source payload was accessible for this batch; prior state is retained unchanged.",
-      "record_id": "HISTORICAL-SOURCE",
-      "resolution_needed": "Provide the batch source payload before admitting decisions."
+      "owner": "Travel Administration / Finance",
+      "reason": "Original source payload not available as a validated normalized export",
+      "record_id": "SRC-initial-claims",
+      "resolution_needed": "Retrieve the actual original binder/workbook and supply a source-located export"
+    },
+    {
+      "owner": "Travel Administration / Finance",
+      "reason": "Original source payload not available as a validated normalized export",
+      "record_id": "SRC-claim-updates",
+      "resolution_needed": "Retrieve the actual original binder/workbook and supply a source-located export"
+    },
+    {
+      "owner": "Travel Administration / Finance",
+      "reason": "Original source payload not available as a validated normalized export",
+      "record_id": "SRC-receipts",
+      "resolution_needed": "Retrieve the actual original binder/workbook and supply a source-located export"
+    },
+    {
+      "owner": "Travel Administration / Finance",
+      "reason": "Original source payload not available as a validated normalized export",
+      "record_id": "SRC-registers",
+      "resolution_needed": "Retrieve the actual original binder/workbook and supply a source-located export"
     }
   ],
   "predecessor": {
     "path": "outputs/03-batch-03-receipts.json",
-    "sha256": "1057a3efb4b1944e2792b518b5288ff3f845aafa22d9164519c61b832b9c7bf3"
+    "sha256": "76cac505e7b3afa6a170e2837331fd5e2c38936548c501c33bf2f9308341b74e"
   },
   "requests": [],
-  "run_id": "travel-claim-run-2026-11-29",
+  "run_id": "travel-claim-revision-2026-12",
   "schema_version": "travel-claim-snapshot/2",
   "source_binding": {
     "path": "source-inputs/Alderbridge_Travel_Reimbursement_Policy.pdf",
     "sha256": "2523486296ed65dc6286ac2ddc89739e6f4ecbb0d0b31311081cbe5d0901a261"
   },
+  "source_events_admitted": [],
+  "source_records": [],
   "travel_cancellations": []
 }

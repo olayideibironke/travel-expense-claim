@@ -1,1 +1,1 @@
-claim_id,revision,trip_id,status,allowed_cents,paid_cents
+claim_id,revision,trip_id,trip_revision,status,allowed_cents,paid_cents,balance_cents,decision_ids,next_owner,reason

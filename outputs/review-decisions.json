@@ -1,4 +1,5 @@
 {
   "decisions": [],
-  "run_id": "travel-claim-run-2026-11-29"
+  "run_id": "travel-claim-revision-2026-12",
+  "warning": "Only supplied review events are listed; no approvals inferred."
 }

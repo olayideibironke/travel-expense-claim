@@ -1,10 +1,16 @@
 {
-  "admitted_records": 0,
+  "admitted_record_count": 0,
   "checks": [
-    "schema shape",
-    "predecessor linkage",
-    "source provenance"
+    "case-sensitive source identity and revision tracking",
+    "itemized receipt plus independently settled merchant payment",
+    "two calendar-month submission deadline",
+    "Finance FX at payment date and whole-line category cap",
+    "version-scoped review decisions and Finance reconciliation",
+    "separate trip/permit cancellation events and financial effects",
+    "snapshot predecessor SHA-256 chain"
   ],
+  "limitations": "Normalized source files are not original PDF or Google Drive evidence.",
   "policy": "POL-2026.2",
-  "run_id": "travel-claim-run-2026-11-29"
+  "run_id": "travel-claim-revision-2026-12",
+  "source_records": []
 }
