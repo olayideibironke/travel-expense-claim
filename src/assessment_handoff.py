@@ -137,7 +137,7 @@ def report(final,views,active,source_status,run_id):
     unknown=sum(c["balance_cents"] is None for c in final["claims"])
     lines=[
         "# Challenge D — Alderbridge operations handoff",
-        "",f"Run ID: `{run_id}` (preparatory branch; no new Tacitt attempt)",
+        "",f"Run ID: \`{run_id}\` (preparatory branch; no new Tacitt attempt)",
         "",
         "## Completed work and amounts",
         "",
@@ -156,8 +156,8 @@ def report(final,views,active,source_status,run_id):
     ]
     lines += [f"| {k} | {v} |" for k,v in sorted(stats.items())]
     lines += ["","## Source and replay safeguards","",
-              "- `sources.json` records every original source identifier, local hash, and read status.",
-              "- Four snapshots under `batches/` are chained and validated with the starter schema.",
+              "- \`sources.json\` records every original source identifier, local hash, and read status.",
+              "- Four snapshots under \`batches/\` are chained and validated with the starter schema.",
               "- A re-run with the same inputs and run ID is byte-for-byte idempotent;",
               "  a changed output cannot overwrite a sealed batch without a *new* run ID.",
               "- Real submissions, approvals, refunds and notifications were not executed.",
