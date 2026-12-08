@@ -21,9 +21,9 @@ ROOT = Path(__file__).resolve().parents[1]
 RUN_ID = "travel-claim-revision-2026-12"
 BATCHES = [
     "batch-01-initial-claims",
-    "batch-02-claim-updates",
-    "batch-03-receipts",
-    "batch-04-registers",
+    "batch-02-finance-and-cancellations",
+    "batch-03-claim-revisions",
+    "batch-04-final-resolutions",
 ]
 SOURCE_ORDER = ["initial-claims", "claim-updates", "receipts", "registers"]
 SOURCE_FILENAMES = [
@@ -32,6 +32,10 @@ SOURCE_FILENAMES = [
     "Project D — Receipts.pdf",
     "Project D — Travel Registers",
 ]
+SOURCE_SHA256 = ["b42a28754b1877363e1a25ed4fa1f3865915f44ec9995f7ed15fc9b6eefb08b7",
+    "03c15787d18e2928457cd0164b573dc03a3baade0ed26a391ba79c73a568da3b",
+    "4c3dc47f187ccc5cdd0112e18afaadd3b6363bbb4d96793205ef8f3d4c06fcc8",
+    None]
 SOURCE_IDS = [
     "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
     "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
@@ -71,10 +75,12 @@ def source_catalog(inputs):
             "source_id": name, "kind": "normalized-source-export",
             "original_title": SOURCE_FILENAMES[idx],
             "original_drive_id": SOURCE_IDS[idx],
+            "original_sha256": SOURCE_SHA256[idx],
+            "original_modified_utc": "2026-10-22T07:22:12.046Z" if name == "registers" else None,
             "path": display(p) if p.exists() else None,
             "availability": "normalized-export" if p.exists() else "metadata-only",
             "sha256": sha(p) if p.exists() else None,
-            "note": "A normalized export is secondary evidence; cite the actual PDF/Drive rows or sheets with source_ref and locator."
+            "note": "Extracted from original synthetic training-case Drive file; per-row page/tab locators are retained. Extract is not a byte-identical original."
         })
     return result
 
@@ -112,14 +118,37 @@ def process(input_dir: Path, output_dir: Path) -> dict:
     predecessor = None
     extra_issues = []
     source_entries = source_catalog(input_dir)
-    for idx, batch in enumerate(BATCHES, 1):
-        source_id = SOURCE_ORDER[idx-1]
+    admitted_by_stage = {i: [] for i in range(1, 5)}
+    # All four original source types can contain records arriving at different
+    # times. File order does NOT equal business event arrival order.
+    for src_index, source_id in enumerate(SOURCE_ORDER, 1):
         events, errors = load_batch(input_dir / (source_id + ".json"), source_id)
         extra_issues.extend(errors)
-        for row, source_ref, locator in events:
-            # The original source marker must match one of the configured documents.
-            # Never replace a source locator with the local JSON filename.
-            ledger.apply(row, source_ref, locator)
+        for event, original_file_id, locator in events:
+            expected_id = SOURCE_IDS[src_index-1]
+            if input_dir.resolve() == (ROOT / "case-data").resolve() and original_file_id != expected_id:
+                extra_issues.append(issue(event.get("event_id", source_id),
+                    "Source locator does not bind to expected original Drive file",
+                    "Travel Administration", "Verify original source ID and location"))
+                continue
+            stage = event.get("arrival_batch", src_index)
+            if not isinstance(stage, int) or not (1 <= stage <= 4):
+                extra_issues.append(issue(event.get("event_id", source_id),
+                    "Missing or invalid arrival batch", "Source owner",
+                    "Preserve recorded batch number from original evidence"))
+                continue
+            admitted_by_stage[stage].append((event, original_file_id, locator))
+    for idx, batch in enumerate(BATCHES, 1):
+        # For a given stage, rank trip/receipt/merchant/rates before
+        # claims and review; all records remain in their original stage.
+        priority = {"trip": 0, "fx": 1, "cap": 2, "receipt": 3,
+                    "merchant": 4, "claim": 5, "review": 6,
+                    "finance": 7, "cancellation": 8}
+        events = sorted(admitted_by_stage[idx],
+                        key=lambda x: (priority.get(x[0].get("type"), 10),
+                                       x[0].get("event_id", "")))
+        for row, original_file_id, locator in events:
+            ledger.apply(row, original_file_id, locator)
         state = ledger.current()
         snapshot = {
             "schema_version": "travel-claim-snapshot/2",
@@ -161,8 +190,10 @@ def process(input_dir: Path, output_dir: Path) -> dict:
         "run_id": RUN_ID,
         "decisions": [
             {"event_id": r.get("event_id"), "claim_id": cid,
-             "revision": r.get("revision"), "role": r.get("role"),
-             "decision": r.get("decision"), "source_ref": r.get("source_ref")}
+             "revision": r.get("revision"), "roles": r.get("roles", [r.get("role")]),
+             "trip_revision": r.get("trip_revision"),
+             "decision": r.get("decision"), "source_ref": r.get("source_ref"),
+             "locator": r.get("locator")}
             for cid, approvals in ledger.approvals.items() for r in approvals
         ],
         "warning": "Only supplied review events are listed; no approvals inferred."
@@ -188,8 +219,9 @@ def process(input_dir: Path, output_dir: Path) -> dict:
         "source_policy": "POL-2026.2", "sources": source_entries,
         "batches": chain,
         "limitations": [
-            "No original Drive file was retrieved by this script.",
-            "Missing source inputs are recorded as unavailable, not as empty real records.",
+            "The case-data/ extracts originate from the accessible synthetic training-case originals; this runner does not re-download them.",
+            "Drive source IDs, original PDF hashes and exact per-record page or sheet-row locators are retained.",
+            "No evidence may be inferred from a missing source or unadmitted event.",
             "No Finance request dispatched and no decision, payment or cancellation invented."
         ],
     })
@@ -219,8 +251,8 @@ def validate(output_dir):
     return True
 
 def main():
-    p=argparse.ArgumentParser(description="Alderbridge Challenge D evidence-limited batch processor")
-    p.add_argument("--inputs", type=Path, default=ROOT/"inputs")
+    p=argparse.ArgumentParser(description="Alderbridge Challenge D source-grounded batch processor")
+    p.add_argument("--inputs", type=Path, default=ROOT/"case-data")
     p.add_argument("--outputs", type=Path, default=ROOT/"outputs")
     p.add_argument("--validate", action="store_true")
     args=p.parse_args()
