@@ -1,0 +1,12 @@
+# Python build and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+# Exported originals and private claims/receipts must never be published.
+inputs/
+private-source/
+*.env
+.env*
+# Keep the existing source-inputs/policy PDF and original interview tracked.
