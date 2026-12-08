@@ -275,8 +275,8 @@
       "trip_revision": 1
     },
     {
-      "allowed_cents": null,
-      "balance_cents": null,
+      "allowed_cents": 20000,
+      "balance_cents": 0,
       "claim_id": "C03",
       "decision_ids": [
         "D-C03-1-claim-administration-1",
@@ -285,22 +285,22 @@
       ],
       "lines": [
         {
-          "allowed_cents": null,
+          "allowed_cents": 20000,
           "cost_id": "COST-03",
-          "reason": "Expense appears in multiple current claims without a verified related-claim reference",
+          "reason": "Matched itemized receipt and merchant settlement; limits and FX verified",
           "source_ids": [
             "CLAIM-C03-v1",
             "REC-R-COST-03",
             "M-COST-03"
           ],
-          "status": "unresolved"
+          "status": "supported"
         }
       ],
-      "next_owner": "Finance",
+      "next_owner": null,
       "paid_cents": 20000,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "held",
+      "status": "closed-reimbursed",
       "trip_id": "T03",
       "trip_revision": 1
     },
@@ -4722,12 +4722,6 @@
     {
       "owner": "Employee / Finance",
       "reason": "One or more expenses cannot be verified",
-      "record_id": "C03",
-      "resolution_needed": "Resolve each line's exact source evidence and identity"
-    },
-    {
-      "owner": "Employee / Finance",
-      "reason": "One or more expenses cannot be verified",
       "record_id": "C08",
       "resolution_needed": "Resolve each line's exact source evidence and identity"
     },
@@ -4822,6 +4816,20 @@
       ],
       "payee": "EMP-01",
       "request_id": "REQ-C02",
+      "revision": 1,
+      "status": "settled"
+    },
+    {
+      "amount_cents": 20000,
+      "claim_id": "C03",
+      "currency": "EUR",
+      "decision_ids": [
+        "D-C03-1-claim-administration-1",
+        "D-C03-1-claim-budget_owner-1",
+        "D-C03-1-claim-supervisor-1"
+      ],
+      "payee": "EMP-01",
+      "request_id": "REQ-C03",
       "revision": 1,
       "status": "settled"
     },

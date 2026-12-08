@@ -16,13 +16,13 @@
       "admitted_record_count": 1179,
       "batch_id": "batch-03-claim-revisions",
       "path": "outputs/03-batch-03-claim-revisions.json",
-      "sha256": "dd7bf0a2154193fb15209686c55f31f12e7cb52df77a7d65460d54e8ab012196"
+      "sha256": "907b12a2bb588c693a0018641496e21c1d3618204838dd9ec7217fc8a769b2e8"
     },
     {
       "admitted_record_count": 1192,
       "batch_id": "batch-04-final-resolutions",
       "path": "outputs/04-batch-04-final-resolutions.json",
-      "sha256": "06e2fd9077e15117ba61c6044e2d332e77a6d0102477c90165f8c9428d7b8d67"
+      "sha256": "2abfba274bac996e4f61494b86168e5ede4fec99d9c8057dcad8b9cf54e342d6"
     }
   ],
   "generated_by": "src/process_claims.py",

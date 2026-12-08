@@ -113,12 +113,6 @@
     {
       "owner": "Employee / Finance",
       "reason": "One or more expenses cannot be verified",
-      "record_id": "C03",
-      "resolution_needed": "Resolve each line's exact source evidence and identity"
-    },
-    {
-      "owner": "Employee / Finance",
-      "reason": "One or more expenses cannot be verified",
       "record_id": "C08",
       "resolution_needed": "Resolve each line's exact source evidence and identity"
     },
@@ -172,5 +166,5 @@
     }
   ],
   "run_id": "travel-claim-revision-2026-12",
-  "unresolved_claim_count": 17
+  "unresolved_claim_count": 16
 }
