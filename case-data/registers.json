@@ -6584,7 +6584,7 @@
     {
       "event_id": "D-C09-2-claim-administration-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C09",
       "claim_id": "C09",
@@ -6609,7 +6609,7 @@
     {
       "event_id": "D-C09-2-claim-budget_owner-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C09",
       "claim_id": "C09",
@@ -6634,7 +6634,7 @@
     {
       "event_id": "D-C09-2-claim-supervisor-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C09",
       "claim_id": "C09",
@@ -6659,7 +6659,7 @@
     {
       "event_id": "D-C19-2-claim-administration-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C19",
       "claim_id": "C19",
@@ -6684,7 +6684,7 @@
     {
       "event_id": "D-C19-2-claim-budget_owner-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C19",
       "claim_id": "C19",
@@ -6709,7 +6709,7 @@
     {
       "event_id": "D-C19-2-claim-supervisor-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C19",
       "claim_id": "C19",
@@ -6734,7 +6734,7 @@
     {
       "event_id": "D-C24-1-claim-administration-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C24",
       "claim_id": "C24",
@@ -6759,7 +6759,7 @@
     {
       "event_id": "D-C24-1-claim-budget_owner-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C24",
       "claim_id": "C24",
@@ -6784,7 +6784,7 @@
     {
       "event_id": "D-C24-1-claim-supervisor-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C24",
       "claim_id": "C24",
@@ -6809,7 +6809,7 @@
     {
       "event_id": "D-C12-2-claim-administration-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C12",
       "claim_id": "C12",
@@ -6834,7 +6834,7 @@
     {
       "event_id": "D-C12-2-claim-budget_owner-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C12",
       "claim_id": "C12",
@@ -6859,7 +6859,7 @@
     {
       "event_id": "D-C12-2-claim-supervisor-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C12",
       "claim_id": "C12",
@@ -12846,7 +12846,7 @@
     {
       "event_id": "D-C121-2-claim-administration-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C121",
       "claim_id": "C121",
@@ -12871,7 +12871,7 @@
     {
       "event_id": "D-C121-2-claim-budget_owner-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C121",
       "claim_id": "C121",
@@ -12896,7 +12896,7 @@
     {
       "event_id": "D-C121-2-claim-supervisor-3",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "subject_type": "claim",
       "subject_id": "C121",
       "claim_id": "C121",
@@ -12921,7 +12921,7 @@
     {
       "event_id": "D-C19-3-claim-administration-4",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "subject_type": "claim",
       "subject_id": "C19",
       "claim_id": "C19",
@@ -12946,7 +12946,7 @@
     {
       "event_id": "D-C19-3-claim-budget_owner-4",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "subject_type": "claim",
       "subject_id": "C19",
       "claim_id": "C19",
@@ -12971,7 +12971,7 @@
     {
       "event_id": "D-C19-3-claim-supervisor-4",
       "type": "review",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "subject_type": "claim",
       "subject_id": "C19",
       "claim_id": "C19",
@@ -12996,7 +12996,7 @@
     {
       "event_id": "F-C01-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C01",
       "claim_id": "C01",
@@ -13014,7 +13014,7 @@
     {
       "event_id": "F-C02-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C02",
       "claim_id": "C02",
@@ -13032,7 +13032,7 @@
     {
       "event_id": "F-C03-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C03",
       "claim_id": "C03",
@@ -13050,7 +13050,7 @@
     {
       "event_id": "F-C04-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C04",
       "claim_id": "C04",
@@ -13068,7 +13068,7 @@
     {
       "event_id": "F-C05-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C05",
       "claim_id": "C05",
@@ -13086,7 +13086,7 @@
     {
       "event_id": "F-C06-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C06",
       "claim_id": "C06",
@@ -13104,7 +13104,7 @@
     {
       "event_id": "F-C07-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C07",
       "claim_id": "C07",
@@ -13122,7 +13122,7 @@
     {
       "event_id": "F-C11-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C11",
       "claim_id": "C11",
@@ -13140,7 +13140,7 @@
     {
       "event_id": "F-C16-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C16",
       "claim_id": "C16",
@@ -13158,7 +13158,7 @@
     {
       "event_id": "F-C16-2",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "settled",
       "request_id": "REQ-C16",
       "claim_id": "C16",
@@ -13176,7 +13176,7 @@
     {
       "event_id": "F-C17-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "failed",
       "request_id": "REQ-C17",
       "claim_id": "C17",
@@ -13194,7 +13194,7 @@
     {
       "event_id": "F-C17-2",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "retry_authorized",
       "request_id": "REQ-C17",
       "claim_id": "C17",
@@ -13212,7 +13212,7 @@
     {
       "event_id": "F-C17-3",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "settled",
       "request_id": "REQ-C17",
       "claim_id": "C17",
@@ -13230,7 +13230,7 @@
     {
       "event_id": "F-C18-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "cancellation_requested",
       "request_id": "REQ-C18",
       "claim_id": "C18",
@@ -13248,7 +13248,7 @@
     {
       "event_id": "F-C18-2",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "cancelled",
       "request_id": "REQ-C18",
       "claim_id": "C18",
@@ -13266,7 +13266,7 @@
     {
       "event_id": "F-C18-3",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "settled",
       "request_id": "REQ-C18",
       "claim_id": "C18",
@@ -13284,7 +13284,7 @@
     {
       "event_id": "F-C19-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C19",
       "claim_id": "C19",
@@ -13302,7 +13302,7 @@
     {
       "event_id": "F-C19-2",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "adjustment",
       "request_id": "REQ-C19",
       "claim_id": "C19",
@@ -13320,7 +13320,7 @@
     {
       "event_id": "F-C19-3",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "refund",
       "request_id": "REQ-C19",
       "claim_id": "C19",
@@ -13338,7 +13338,7 @@
     {
       "event_id": "F-C19-4",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "resolution",
       "request_id": "REQ-C19",
       "claim_id": "C19",
@@ -13356,7 +13356,7 @@
     {
       "event_id": "F-C20-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C20",
       "claim_id": "C20",
@@ -13374,7 +13374,7 @@
     {
       "event_id": "F-C20-2",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "refund",
       "request_id": "REQ-C20",
       "claim_id": "C20",
@@ -13392,7 +13392,7 @@
     {
       "event_id": "F-C20-3",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "resolution",
       "request_id": "REQ-C20",
       "claim_id": "C20",
@@ -13410,7 +13410,7 @@
     {
       "event_id": "F-C09-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "settled",
       "request_id": "REQ-C09",
       "claim_id": "C09",
@@ -13428,7 +13428,7 @@
     {
       "event_id": "F-C24-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "settled",
       "request_id": "REQ-C24",
       "claim_id": "C24",
@@ -13446,7 +13446,7 @@
     {
       "event_id": "F-C01-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "settled",
       "request_id": "REQ-C01",
       "claim_id": "C01",
@@ -13464,7 +13464,7 @@
     {
       "event_id": "F-C12-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "settled",
       "request_id": "REQ-C12",
       "claim_id": "C12",
@@ -13716,7 +13716,7 @@
     {
       "event_id": "F-C09-accepted",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "accepted",
       "request_id": "REQ-C09",
       "claim_id": "C09",
@@ -13734,7 +13734,7 @@
     {
       "event_id": "F-C12-accepted",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "accepted",
       "request_id": "REQ-C12",
       "claim_id": "C12",
@@ -13752,7 +13752,7 @@
     {
       "event_id": "F-C24-accepted",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "accepted",
       "request_id": "REQ-C24",
       "claim_id": "C24",
@@ -13788,7 +13788,7 @@
     {
       "event_id": "F-C27-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C27",
       "claim_id": "C27",
@@ -13824,7 +13824,7 @@
     {
       "event_id": "F-C28-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C28",
       "claim_id": "C28",
@@ -13860,7 +13860,7 @@
     {
       "event_id": "F-C29-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C29",
       "claim_id": "C29",
@@ -13896,7 +13896,7 @@
     {
       "event_id": "F-C30-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C30",
       "claim_id": "C30",
@@ -13932,7 +13932,7 @@
     {
       "event_id": "F-C31-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C31",
       "claim_id": "C31",
@@ -13968,7 +13968,7 @@
     {
       "event_id": "F-C32-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C32",
       "claim_id": "C32",
@@ -14004,7 +14004,7 @@
     {
       "event_id": "F-C33-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C33",
       "claim_id": "C33",
@@ -14040,7 +14040,7 @@
     {
       "event_id": "F-C34-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C34",
       "claim_id": "C34",
@@ -14076,7 +14076,7 @@
     {
       "event_id": "F-C35-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C35",
       "claim_id": "C35",
@@ -14112,7 +14112,7 @@
     {
       "event_id": "F-C36-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C36",
       "claim_id": "C36",
@@ -14148,7 +14148,7 @@
     {
       "event_id": "F-C37-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C37",
       "claim_id": "C37",
@@ -14184,7 +14184,7 @@
     {
       "event_id": "F-C38-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C38",
       "claim_id": "C38",
@@ -14220,7 +14220,7 @@
     {
       "event_id": "F-C39-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C39",
       "claim_id": "C39",
@@ -14256,7 +14256,7 @@
     {
       "event_id": "F-C40-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C40",
       "claim_id": "C40",
@@ -14292,7 +14292,7 @@
     {
       "event_id": "F-C41-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C41",
       "claim_id": "C41",
@@ -14328,7 +14328,7 @@
     {
       "event_id": "F-C42-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C42",
       "claim_id": "C42",
@@ -14364,7 +14364,7 @@
     {
       "event_id": "F-C43-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C43",
       "claim_id": "C43",
@@ -14400,7 +14400,7 @@
     {
       "event_id": "F-C44-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C44",
       "claim_id": "C44",
@@ -14436,7 +14436,7 @@
     {
       "event_id": "F-C45-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C45",
       "claim_id": "C45",
@@ -14472,7 +14472,7 @@
     {
       "event_id": "F-C46-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C46",
       "claim_id": "C46",
@@ -14508,7 +14508,7 @@
     {
       "event_id": "F-C47-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C47",
       "claim_id": "C47",
@@ -14544,7 +14544,7 @@
     {
       "event_id": "F-C48-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C48",
       "claim_id": "C48",
@@ -14580,7 +14580,7 @@
     {
       "event_id": "F-C49-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C49",
       "claim_id": "C49",
@@ -14616,7 +14616,7 @@
     {
       "event_id": "F-C50-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C50",
       "claim_id": "C50",
@@ -14652,7 +14652,7 @@
     {
       "event_id": "F-C51-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C51",
       "claim_id": "C51",
@@ -14688,7 +14688,7 @@
     {
       "event_id": "F-C52-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C52",
       "claim_id": "C52",
@@ -14724,7 +14724,7 @@
     {
       "event_id": "F-C53-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C53",
       "claim_id": "C53",
@@ -14760,7 +14760,7 @@
     {
       "event_id": "F-C54-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C54",
       "claim_id": "C54",
@@ -14796,7 +14796,7 @@
     {
       "event_id": "F-C55-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C55",
       "claim_id": "C55",
@@ -14832,7 +14832,7 @@
     {
       "event_id": "F-C56-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C56",
       "claim_id": "C56",
@@ -14868,7 +14868,7 @@
     {
       "event_id": "F-C57-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C57",
       "claim_id": "C57",
@@ -14904,7 +14904,7 @@
     {
       "event_id": "F-C58-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C58",
       "claim_id": "C58",
@@ -14940,7 +14940,7 @@
     {
       "event_id": "F-C59-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C59",
       "claim_id": "C59",
@@ -14976,7 +14976,7 @@
     {
       "event_id": "F-C60-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C60",
       "claim_id": "C60",
@@ -15012,7 +15012,7 @@
     {
       "event_id": "F-C61-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C61",
       "claim_id": "C61",
@@ -15048,7 +15048,7 @@
     {
       "event_id": "F-C62-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C62",
       "claim_id": "C62",
@@ -15084,7 +15084,7 @@
     {
       "event_id": "F-C63-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C63",
       "claim_id": "C63",
@@ -15120,7 +15120,7 @@
     {
       "event_id": "F-C64-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C64",
       "claim_id": "C64",
@@ -15156,7 +15156,7 @@
     {
       "event_id": "F-C65-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C65",
       "claim_id": "C65",
@@ -15192,7 +15192,7 @@
     {
       "event_id": "F-C66-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C66",
       "claim_id": "C66",
@@ -15228,7 +15228,7 @@
     {
       "event_id": "F-C67-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C67",
       "claim_id": "C67",
@@ -15264,7 +15264,7 @@
     {
       "event_id": "F-C68-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C68",
       "claim_id": "C68",
@@ -15300,7 +15300,7 @@
     {
       "event_id": "F-C69-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C69",
       "claim_id": "C69",
@@ -15336,7 +15336,7 @@
     {
       "event_id": "F-C70-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C70",
       "claim_id": "C70",
@@ -15372,7 +15372,7 @@
     {
       "event_id": "F-C71-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C71",
       "claim_id": "C71",
@@ -15408,7 +15408,7 @@
     {
       "event_id": "F-C72-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C72",
       "claim_id": "C72",
@@ -15444,7 +15444,7 @@
     {
       "event_id": "F-C73-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C73",
       "claim_id": "C73",
@@ -15480,7 +15480,7 @@
     {
       "event_id": "F-C74-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C74",
       "claim_id": "C74",
@@ -15516,7 +15516,7 @@
     {
       "event_id": "F-C75-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C75",
       "claim_id": "C75",
@@ -15552,7 +15552,7 @@
     {
       "event_id": "F-C76-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C76",
       "claim_id": "C76",
@@ -15588,7 +15588,7 @@
     {
       "event_id": "F-C77-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C77",
       "claim_id": "C77",
@@ -15624,7 +15624,7 @@
     {
       "event_id": "F-C78-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C78",
       "claim_id": "C78",
@@ -15660,7 +15660,7 @@
     {
       "event_id": "F-C79-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C79",
       "claim_id": "C79",
@@ -15696,7 +15696,7 @@
     {
       "event_id": "F-C80-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C80",
       "claim_id": "C80",
@@ -15732,7 +15732,7 @@
     {
       "event_id": "F-C81-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C81",
       "claim_id": "C81",
@@ -15768,7 +15768,7 @@
     {
       "event_id": "F-C82-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C82",
       "claim_id": "C82",
@@ -15804,7 +15804,7 @@
     {
       "event_id": "F-C83-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C83",
       "claim_id": "C83",
@@ -15840,7 +15840,7 @@
     {
       "event_id": "F-C84-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C84",
       "claim_id": "C84",
@@ -15876,7 +15876,7 @@
     {
       "event_id": "F-C85-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C85",
       "claim_id": "C85",
@@ -15912,7 +15912,7 @@
     {
       "event_id": "F-C86-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C86",
       "claim_id": "C86",
@@ -15948,7 +15948,7 @@
     {
       "event_id": "F-C87-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C87",
       "claim_id": "C87",
@@ -15984,7 +15984,7 @@
     {
       "event_id": "F-C88-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C88",
       "claim_id": "C88",
@@ -16020,7 +16020,7 @@
     {
       "event_id": "F-C89-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C89",
       "claim_id": "C89",
@@ -16056,7 +16056,7 @@
     {
       "event_id": "F-C90-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C90",
       "claim_id": "C90",
@@ -16092,7 +16092,7 @@
     {
       "event_id": "F-C91-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C91",
       "claim_id": "C91",
@@ -16128,7 +16128,7 @@
     {
       "event_id": "F-C92-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C92",
       "claim_id": "C92",
@@ -16164,7 +16164,7 @@
     {
       "event_id": "F-C93-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C93",
       "claim_id": "C93",
@@ -16200,7 +16200,7 @@
     {
       "event_id": "F-C94-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C94",
       "claim_id": "C94",
@@ -16236,7 +16236,7 @@
     {
       "event_id": "F-C95-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C95",
       "claim_id": "C95",
@@ -16272,7 +16272,7 @@
     {
       "event_id": "F-C96-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C96",
       "claim_id": "C96",
@@ -16308,7 +16308,7 @@
     {
       "event_id": "F-C97-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C97",
       "claim_id": "C97",
@@ -16344,7 +16344,7 @@
     {
       "event_id": "F-C98-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C98",
       "claim_id": "C98",
@@ -16380,7 +16380,7 @@
     {
       "event_id": "F-C99-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C99",
       "claim_id": "C99",
@@ -16416,7 +16416,7 @@
     {
       "event_id": "F-C100-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C100",
       "claim_id": "C100",
@@ -16452,7 +16452,7 @@
     {
       "event_id": "F-C101-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C101",
       "claim_id": "C101",
@@ -16488,7 +16488,7 @@
     {
       "event_id": "F-C102-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C102",
       "claim_id": "C102",
@@ -16524,7 +16524,7 @@
     {
       "event_id": "F-C103-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C103",
       "claim_id": "C103",
@@ -16560,7 +16560,7 @@
     {
       "event_id": "F-C104-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C104",
       "claim_id": "C104",
@@ -16596,7 +16596,7 @@
     {
       "event_id": "F-C105-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C105",
       "claim_id": "C105",
@@ -16632,7 +16632,7 @@
     {
       "event_id": "F-C106-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C106",
       "claim_id": "C106",
@@ -16668,7 +16668,7 @@
     {
       "event_id": "F-C107-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C107",
       "claim_id": "C107",
@@ -16704,7 +16704,7 @@
     {
       "event_id": "F-C108-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C108",
       "claim_id": "C108",
@@ -16740,7 +16740,7 @@
     {
       "event_id": "F-C109-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C109",
       "claim_id": "C109",
@@ -16776,7 +16776,7 @@
     {
       "event_id": "F-C110-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C110",
       "claim_id": "C110",
@@ -16812,7 +16812,7 @@
     {
       "event_id": "F-C111-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C111",
       "claim_id": "C111",
@@ -16848,7 +16848,7 @@
     {
       "event_id": "F-C115-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C115",
       "claim_id": "C115",
@@ -16884,7 +16884,7 @@
     {
       "event_id": "F-C120-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "event_type": "settled",
       "request_id": "REQ-C120",
       "claim_id": "C120",
@@ -16902,7 +16902,7 @@
     {
       "event_id": "F-C120-2",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "settled",
       "request_id": "REQ-C120",
       "claim_id": "C120",
@@ -16920,7 +16920,7 @@
     {
       "event_id": "F-C121-accepted",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "event_type": "accepted",
       "request_id": "REQ-C121",
       "claim_id": "C121",
@@ -16938,7 +16938,7 @@
     {
       "event_id": "F-C121-1",
       "type": "finance",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "event_type": "settled",
       "request_id": "REQ-C121",
       "claim_id": "C121",
@@ -16986,7 +16986,7 @@
       "acting_party": "SUP-01",
       "timestamp": "2026-09-12T09:00:00Z",
       "effective_at": "2026-09-12T09:00:00Z",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "reason": "Supervisor confirms the requested business cancellation",
       "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
       "locator": "'Travel cancellations'!row 7"
@@ -17024,7 +17024,7 @@
       "acting_party": "SUP-01",
       "timestamp": "2026-09-12T10:00:00Z",
       "effective_at": "2026-09-12T10:00:00Z",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "reason": "Supervisor confirms the requested business cancellation",
       "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
       "locator": "'Travel cancellations'!row 9"
@@ -17043,7 +17043,7 @@
       "acting_party": "EMP-01",
       "timestamp": "2026-09-12T09:00:00Z",
       "effective_at": null,
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "reason": "Employee requests cancellation after client rescheduling",
       "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
       "locator": "'Travel cancellations'!row 10"
@@ -17062,7 +17062,7 @@
       "acting_party": "SUP-01",
       "timestamp": "2026-09-12T10:00:00Z",
       "effective_at": "2026-09-12T10:00:00Z",
-      "arrival_batch": 1,
+      "arrival_batch": 2,
       "reason": "Supervisor confirms the requested business cancellation",
       "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
       "locator": "'Travel cancellations'!row 11"
@@ -17081,7 +17081,7 @@
       "acting_party": "EMP-01",
       "timestamp": "2026-09-13T08:00:00Z",
       "effective_at": null,
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "reason": "Employee requests cancellation after client rescheduling",
       "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
       "locator": "'Travel cancellations'!row 12"
@@ -17100,7 +17100,7 @@
       "acting_party": "SUP-01",
       "timestamp": "2026-09-13T09:00:00Z",
       "effective_at": "2026-09-13T09:00:00Z",
-      "arrival_batch": 1,
+      "arrival_batch": 3,
       "reason": "Supervisor confirms the requested business cancellation",
       "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
       "locator": "'Travel cancellations'!row 13"
@@ -17119,7 +17119,7 @@
       "acting_party": "SUP-01",
       "timestamp": "2026-09-12T09:00:00Z",
       "effective_at": "2026-09-12T09:00:00Z",
-      "arrival_batch": 1,
+      "arrival_batch": 4,
       "reason": "Supervisor confirms the requested business cancellation",
       "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
       "locator": "'Travel cancellations'!row 14"
