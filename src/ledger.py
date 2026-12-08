@@ -308,7 +308,7 @@ class Ledger:
                 status = "ready"
             if cancellation:
                 status = "held" if paid == 0 else "pending"
-            if paid > 0 and not current_approvals:
+            if prior_finance:\n                issues.append(issue(cid, "Finance history exists on a superseded claim revision",\n                                    "Finance", "Reconcile older requests before accepting a revised obligation"))\n                status = "held"\n            if paid > 0 and not current_approvals:
                 issues.append(issue(cid, "Observed Finance payment without current revision approvals",
                                     "Finance", "Investigate/resolve out-of-sequence payment"))
             if paid > 0 and allowed is not None and paid != allowed:
