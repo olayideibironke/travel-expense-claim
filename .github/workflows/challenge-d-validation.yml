@@ -1,7 +1,7 @@
 name: Challenge D travel claim validation
 on:
   push:
-    branches: [main]
+    branches: [main, challenge-d-attempt3-prep]
   pull_request:
 permissions:
   contents: write
@@ -25,18 +25,18 @@ jobs:
         run: python -m src.process_claims
       - name: Verify contract and source-hash chain
         run: python -m src.process_claims --validate
-      - name: Check raw source input never committed
+      - name: Generate exact assessor-facing attempt-prep artifacts\n        if: github.ref == 'refs/heads/challenge-d-attempt3-prep'\n        run: python -m src.assessment_handoff --run-id challenge-d-attempt3-prep\n      - name: Validate assessor-facing replay idempotence\n        if: github.ref == 'refs/heads/challenge-d-attempt3-prep'\n        run: python -m src.assessment_handoff --run-id challenge-d-attempt3-prep\n      - name: Check raw source input never committed
         run: |
           if git status --short | grep -E 'inputs/|private-source'; then
             echo 'Unexpected raw source input in public workspace'
             exit 1
           fi
       - name: Publish validated evidence-limited reports
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.actor != 'github-actions[bot]'
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/challenge-d-attempt3-prep') && github.actor != 'github-actions[bot]'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add outputs/
+          git add outputs/\n          if [ "${{ github.ref_name }}" = "challenge-d-attempt3-prep" ]; then\n            git add artifacts/runs/challenge-d-attempt3-prep/\n          fi
           if ! git diff --cached --quiet; then
             git commit -m "Regenerate evidence-limited Challenge D outputs [skip ci]"
             git fetch origin main
