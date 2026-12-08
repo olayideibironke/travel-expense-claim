@@ -340,8 +340,13 @@ class Ledger:
             lines = [self._line(claim, cost, trip) for cost in normal_costs]
             for line in lines:
                 if len(historical_cost_use[line["cost_id"]]) > 1:
-                    line.update(status="unresolved", allowed_cents=None,
-                                reason="Same original expense appears across multiple current claims; Finance must prevent duplicate reimbursement")
+                    earlier = set(claim.get("related_earlier_claims") or [])
+                    if earlier and historical_cost_use[line["cost_id"]] & earlier:
+                        line.update(status="excluded", allowed_cents=0,
+                                    reason="Already claimed under explicitly linked earlier claim; do not reimburse twice")
+                    else:
+                        line.update(status="unresolved", allowed_cents=None,
+                                    reason="Expense appears in multiple current claims without a verified related-claim reference")
             unresolved = [x for x in lines if x["status"] == "unresolved"]
             allowed = sum(x["allowed_cents"] for x in lines) if lines and not unresolved else None
             if not lines:
@@ -398,7 +403,8 @@ class Ledger:
                 status = "rejected"
             elif (allowed is None or not permit_ok or
                   (cancelled and not cancellation_exception) or
-                  (cancelled and cancellation_exception and not resolved)):
+                  (cancelled and cancellation_exception and not
+                   (resolved or (settled and net == allowed and not has_finance_conflict)))):
                 status = "held"
             elif returned:
                 status = "held"
@@ -468,4 +474,4 @@ class Ledger:
                     x["financial_status"] = "unresolved"
             cancellations.append(x)
         return {"claims": claims, "requests": requests, "travel_cancellations": cancellations,
-                "admitted_event_ids": sorted(set(admitted_finance_ids)), "issues": issues}
+                "admitted_event_ids": sorted(set(x["event_id"] for x in self.finance)), "issues": issues}
