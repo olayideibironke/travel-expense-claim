@@ -25,7 +25,8 @@
         }
       ],
       "source_ref": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
-      "locator": "PDF page 1"
+      "locator": "PDF page 1",
+      "related_earlier_claims": []
     },
     {
       "event_id": "CLAIM-C19-v2",
@@ -48,7 +49,18 @@
         }
       ],
       "source_ref": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
-      "locator": "PDF page 2"
+      "locator": "PDF page 2",
+      "related_earlier_claims": [],
+      "finance_exception": {
+        "officer": "FIN-01",
+        "claim_id": "C19",
+        "revision": 2,
+        "cost_id": "COST-19",
+        "allowed_cents": 8000,
+        "covered_issues": "None",
+        "cancellation_ref": null,
+        "reason": "Corrected business portion confirmed"
+      }
     },
     {
       "event_id": "CLAIM-C24-v1",
@@ -78,7 +90,10 @@
         }
       ],
       "source_ref": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
-      "locator": "PDF page 3"
+      "locator": "PDF page 3",
+      "related_earlier_claims": [
+        "C03"
+      ]
     },
     {
       "event_id": "CLAIM-C18-v2",
@@ -101,7 +116,8 @@
         }
       ],
       "source_ref": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
-      "locator": "PDF page 4"
+      "locator": "PDF page 4",
+      "related_earlier_claims": []
     },
     {
       "event_id": "CLAIM-C12-v2",
@@ -124,7 +140,18 @@
         }
       ],
       "source_ref": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
-      "locator": "PDF page 5"
+      "locator": "PDF page 5",
+      "related_earlier_claims": [],
+      "finance_exception": {
+        "officer": "FIN-01",
+        "claim_id": "C12",
+        "revision": 2,
+        "cost_id": "COST-12",
+        "allowed_cents": 7000,
+        "covered_issues": "Late filing",
+        "cancellation_ref": null,
+        "reason": "Employee documented delayed access during client emergency"
+      }
     },
     {
       "event_id": "CLAIM-C121-v2",
@@ -147,7 +174,18 @@
         }
       ],
       "source_ref": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
-      "locator": "PDF page 6"
+      "locator": "PDF page 6",
+      "related_earlier_claims": [],
+      "finance_exception": {
+        "officer": "FIN-01",
+        "claim_id": "C121",
+        "revision": 2,
+        "cost_id": "COST-121",
+        "allowed_cents": 2000,
+        "covered_issues": "Travel cancellation",
+        "cancellation_ref": "TC121",
+        "reason": "Confirmed cancellation leaves a supported non-refundable business cost of EUR 20.00"
+      }
     },
     {
       "event_id": "CLAIM-C19-v3",
@@ -170,7 +208,18 @@
         }
       ],
       "source_ref": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
-      "locator": "PDF page 7"
+      "locator": "PDF page 7",
+      "related_earlier_claims": [],
+      "finance_exception": {
+        "officer": "FIN-01",
+        "claim_id": "C19",
+        "revision": 3,
+        "cost_id": "COST-19",
+        "allowed_cents": 8000,
+        "covered_issues": "Travel cancellation",
+        "cancellation_ref": "TC019",
+        "reason": "Confirmed trip cancellation retains EUR 80.00 of supported business cost; linked EUR 20.00\r\nrefund reconciles prior reimbursement"
+      }
     }
   ]
 }
