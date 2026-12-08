@@ -866,42 +866,6 @@
       "trip_revision": 1
     },
     {
-      "claim_id": "C12",
-      "decision": "approve",
-      "event_id": "D-C12-2-claim-administration-3",
-      "locator": "'Review ledger'!row 67",
-      "revision": 2,
-      "roles": [
-        "administration"
-      ],
-      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
-      "trip_revision": 1
-    },
-    {
-      "claim_id": "C12",
-      "decision": "approve",
-      "event_id": "D-C12-2-claim-budget_owner-3",
-      "locator": "'Review ledger'!row 68",
-      "revision": 2,
-      "roles": [
-        "budget-owner"
-      ],
-      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
-      "trip_revision": 1
-    },
-    {
-      "claim_id": "C12",
-      "decision": "approve",
-      "event_id": "D-C12-2-claim-supervisor-3",
-      "locator": "'Review ledger'!row 69",
-      "revision": 2,
-      "roles": [
-        "supervisor"
-      ],
-      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
-      "trip_revision": 1
-    },
-    {
       "claim_id": "C120",
       "decision": "approve",
       "event_id": "D-C120-1-claim-administration-1",
@@ -1294,42 +1258,6 @@
       "revision": 1,
       "roles": [
         "budget-owner"
-      ],
-      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
-      "trip_revision": 1
-    },
-    {
-      "claim_id": "C24",
-      "decision": "approve",
-      "event_id": "D-C24-1-claim-administration-3",
-      "locator": "'Review ledger'!row 64",
-      "revision": 1,
-      "roles": [
-        "administration"
-      ],
-      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
-      "trip_revision": 1
-    },
-    {
-      "claim_id": "C24",
-      "decision": "approve",
-      "event_id": "D-C24-1-claim-budget_owner-3",
-      "locator": "'Review ledger'!row 65",
-      "revision": 1,
-      "roles": [
-        "budget-owner"
-      ],
-      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
-      "trip_revision": 1
-    },
-    {
-      "claim_id": "C24",
-      "decision": "approve",
-      "event_id": "D-C24-1-claim-supervisor-3",
-      "locator": "'Review ledger'!row 66",
-      "revision": 1,
-      "roles": [
-        "supervisor"
       ],
       "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
       "trip_revision": 1
@@ -3559,6 +3487,78 @@
       "decision": "approve",
       "event_id": "D-C99-1-claim-supervisor-1",
       "locator": "'Review ledger'!row 252",
+      "revision": 1,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C12",
+      "decision": "approve",
+      "event_id": "D-C12-2-claim-administration-3",
+      "locator": "'Review ledger'!row 67",
+      "revision": 2,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C12",
+      "decision": "approve",
+      "event_id": "D-C12-2-claim-budget_owner-3",
+      "locator": "'Review ledger'!row 68",
+      "revision": 2,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C12",
+      "decision": "approve",
+      "event_id": "D-C12-2-claim-supervisor-3",
+      "locator": "'Review ledger'!row 69",
+      "revision": 2,
+      "roles": [
+        "supervisor"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C24",
+      "decision": "approve",
+      "event_id": "D-C24-1-claim-administration-3",
+      "locator": "'Review ledger'!row 64",
+      "revision": 1,
+      "roles": [
+        "administration"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C24",
+      "decision": "approve",
+      "event_id": "D-C24-1-claim-budget_owner-3",
+      "locator": "'Review ledger'!row 65",
+      "revision": 1,
+      "roles": [
+        "budget-owner"
+      ],
+      "source_ref": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "trip_revision": 1
+    },
+    {
+      "claim_id": "C24",
+      "decision": "approve",
+      "event_id": "D-C24-1-claim-supervisor-3",
+      "locator": "'Review ledger'!row 66",
       "revision": 1,
       "roles": [
         "supervisor"

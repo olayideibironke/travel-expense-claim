@@ -1,28 +1,28 @@
 {
   "batches": [
     {
-      "admitted_record_count": 1185,
+      "admitted_record_count": 1042,
       "batch_id": "batch-01-initial-claims",
       "path": "outputs/01-batch-01-initial-claims.json",
-      "sha256": "e4223a12eb4d449ba84ff076533896f4d554ce2143b5eb02dbb0cc1c199eaad4"
+      "sha256": "fe73ad8e6b8eaac4dc7f50caa6a727294b5bd4dff12bd662d2fa0aac3c98a5af"
     },
     {
-      "admitted_record_count": 1185,
+      "admitted_record_count": 1146,
       "batch_id": "batch-02-finance-and-cancellations",
       "path": "outputs/02-batch-02-finance-and-cancellations.json",
-      "sha256": "aacf457e38bb98f39e59a05a18e12c940c843452c74bec6078590d12a5489e00"
+      "sha256": "1a100db997994c0961493f743698928638b23a2c55333b561297d98ebb1a5f0e"
     },
     {
-      "admitted_record_count": 1191,
+      "admitted_record_count": 1179,
       "batch_id": "batch-03-claim-revisions",
       "path": "outputs/03-batch-03-claim-revisions.json",
-      "sha256": "c03e66cbc7f4107117b94e8cafab8ec510fe7741b80ca163d9a6d0d3e8853b8f"
+      "sha256": "fa3ebf2ee454d354bbbae79a71bbaa075ebb0e4c28aa8e38a692114e00cb0521"
     },
     {
       "admitted_record_count": 1192,
       "batch_id": "batch-04-final-resolutions",
       "path": "outputs/04-batch-04-final-resolutions.json",
-      "sha256": "fb50c4e4954f251b9e4d2d4d37e78630a495ac452eb9ee341c7703ab79a832ae"
+      "sha256": "f9ba5b6b866477d43840154df0a887396fef48c036a8e4719c3455672890c9ab"
     }
   ],
   "generated_by": "src/process_claims.py",
@@ -94,7 +94,7 @@
       "original_sha256": null,
       "original_title": "Project D — Travel Registers",
       "path": "case-data/registers.json",
-      "sha256": "847716a061fb2ed68424df2ce0883888c2f3af3503e0ee75998c976fed24d339",
+      "sha256": "935b28f73de8d40985719b4a86784b71886465554880624c132cc62c05521f4c",
       "source_id": "registers"
     }
   ]

@@ -1,118 +1,10 @@
 {
-  "admitted_event_ids": [
-    "F-C01-1",
-    "F-C02-1",
-    "F-C03-1",
-    "F-C04-1",
-    "F-C05-1",
-    "F-C06-1",
-    "F-C07-1",
-    "F-C09-1",
-    "F-C100-1",
-    "F-C101-1",
-    "F-C102-1",
-    "F-C103-1",
-    "F-C104-1",
-    "F-C105-1",
-    "F-C106-1",
-    "F-C107-1",
-    "F-C108-1",
-    "F-C109-1",
-    "F-C11-1",
-    "F-C110-1",
-    "F-C111-1",
-    "F-C115-1",
-    "F-C12-1",
-    "F-C120-1",
-    "F-C120-2",
-    "F-C121-1",
-    "F-C16-1",
-    "F-C16-2",
-    "F-C17-3",
-    "F-C18-3",
-    "F-C19-1",
-    "F-C19-3",
-    "F-C20-1",
-    "F-C20-2",
-    "F-C27-1",
-    "F-C28-1",
-    "F-C29-1",
-    "F-C30-1",
-    "F-C31-1",
-    "F-C32-1",
-    "F-C33-1",
-    "F-C34-1",
-    "F-C35-1",
-    "F-C36-1",
-    "F-C37-1",
-    "F-C38-1",
-    "F-C39-1",
-    "F-C40-1",
-    "F-C41-1",
-    "F-C42-1",
-    "F-C43-1",
-    "F-C44-1",
-    "F-C45-1",
-    "F-C46-1",
-    "F-C47-1",
-    "F-C48-1",
-    "F-C49-1",
-    "F-C50-1",
-    "F-C51-1",
-    "F-C52-1",
-    "F-C53-1",
-    "F-C54-1",
-    "F-C55-1",
-    "F-C56-1",
-    "F-C57-1",
-    "F-C58-1",
-    "F-C59-1",
-    "F-C60-1",
-    "F-C61-1",
-    "F-C62-1",
-    "F-C63-1",
-    "F-C64-1",
-    "F-C65-1",
-    "F-C66-1",
-    "F-C67-1",
-    "F-C68-1",
-    "F-C69-1",
-    "F-C70-1",
-    "F-C71-1",
-    "F-C72-1",
-    "F-C73-1",
-    "F-C74-1",
-    "F-C75-1",
-    "F-C76-1",
-    "F-C77-1",
-    "F-C78-1",
-    "F-C79-1",
-    "F-C80-1",
-    "F-C81-1",
-    "F-C82-1",
-    "F-C83-1",
-    "F-C84-1",
-    "F-C85-1",
-    "F-C86-1",
-    "F-C87-1",
-    "F-C88-1",
-    "F-C89-1",
-    "F-C90-1",
-    "F-C91-1",
-    "F-C92-1",
-    "F-C93-1",
-    "F-C94-1",
-    "F-C95-1",
-    "F-C96-1",
-    "F-C97-1",
-    "F-C98-1",
-    "F-C99-1"
-  ],
+  "admitted_event_ids": [],
   "batch_id": "batch-01-initial-claims",
   "claims": [
     {
       "allowed_cents": 10000,
-      "balance_cents": 0,
+      "balance_cents": 10000,
       "claim_id": "C01",
       "decision_ids": [
         "D-C01-1-claim-administration-1",
@@ -133,16 +25,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 10000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T01",
       "trip_revision": 1
     },
     {
       "allowed_cents": 54000,
-      "balance_cents": 0,
+      "balance_cents": 54000,
       "claim_id": "C02",
       "decision_ids": [
         "D-C02-1-claim-administration-1",
@@ -164,16 +56,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 54000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T02",
       "trip_revision": 1
     },
     {
       "allowed_cents": 20000,
-      "balance_cents": 0,
+      "balance_cents": 20000,
       "claim_id": "C03",
       "decision_ids": [
         "D-C03-1-claim-administration-1",
@@ -194,16 +86,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 20000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T03",
       "trip_revision": 1
     },
     {
       "allowed_cents": 10000,
-      "balance_cents": 0,
+      "balance_cents": 10000,
       "claim_id": "C04",
       "decision_ids": [
         "D-C04-1-claim-administration-1",
@@ -223,16 +115,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 10000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T04",
       "trip_revision": 1
     },
     {
       "allowed_cents": 100000,
-      "balance_cents": 0,
+      "balance_cents": 100000,
       "claim_id": "C05",
       "decision_ids": [
         "D-C05-1-claim-administration-1",
@@ -253,16 +145,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 100000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T05",
       "trip_revision": 1
     },
     {
       "allowed_cents": 100001,
-      "balance_cents": 0,
+      "balance_cents": 100001,
       "claim_id": "C06",
       "decision_ids": [
         "D-C06-1-claim-administration-1",
@@ -284,16 +176,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 100001,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T06",
       "trip_revision": 1
     },
     {
       "allowed_cents": 30000,
-      "balance_cents": 0,
+      "balance_cents": 30000,
       "claim_id": "C07",
       "decision_ids": [
         "D-C07-1-claim-administration-1",
@@ -315,10 +207,10 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 30000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T07",
       "trip_revision": 1
     },
@@ -348,7 +240,7 @@
     },
     {
       "allowed_cents": 8000,
-      "balance_cents": 0,
+      "balance_cents": 8000,
       "claim_id": "C09",
       "decision_ids": [
         "D-C09-1-claim-administration-1"
@@ -366,8 +258,8 @@
           "status": "supported"
         }
       ],
-      "next_owner": "Finance",
-      "paid_cents": 8000,
+      "next_owner": "Travel Administration",
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
       "revision": 1,
       "status": "held",
@@ -402,7 +294,7 @@
     },
     {
       "allowed_cents": 100000,
-      "balance_cents": 0,
+      "balance_cents": 100000,
       "claim_id": "C100",
       "decision_ids": [
         "D-C100-1-claim-administration-1",
@@ -423,16 +315,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 100000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T100",
       "trip_revision": 1
     },
     {
       "allowed_cents": 100001,
-      "balance_cents": 0,
+      "balance_cents": 100001,
       "claim_id": "C101",
       "decision_ids": [
         "D-C101-1-claim-administration-1",
@@ -454,16 +346,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 100001,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T101",
       "trip_revision": 1
     },
     {
       "allowed_cents": 14999,
-      "balance_cents": 0,
+      "balance_cents": 14999,
       "claim_id": "C102",
       "decision_ids": [
         "D-C102-1-claim-administration-1",
@@ -485,16 +377,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 14999,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T102",
       "trip_revision": 1
     },
     {
       "allowed_cents": 15000,
-      "balance_cents": 0,
+      "balance_cents": 15000,
       "claim_id": "C103",
       "decision_ids": [
         "D-C103-1-claim-administration-1",
@@ -516,16 +408,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 15000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T103",
       "trip_revision": 1
     },
     {
       "allowed_cents": 15000,
-      "balance_cents": 0,
+      "balance_cents": 15000,
       "claim_id": "C104",
       "decision_ids": [
         "D-C104-1-claim-administration-1",
@@ -547,16 +439,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 15000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T104",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3999,
-      "balance_cents": 0,
+      "balance_cents": 3999,
       "claim_id": "C105",
       "decision_ids": [
         "D-C105-1-claim-administration-1",
@@ -578,16 +470,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3999,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T105",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4000,
-      "balance_cents": 0,
+      "balance_cents": 4000,
       "claim_id": "C106",
       "decision_ids": [
         "D-C106-1-claim-administration-1",
@@ -609,16 +501,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T106",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4000,
-      "balance_cents": 0,
+      "balance_cents": 4000,
       "claim_id": "C107",
       "decision_ids": [
         "D-C107-1-claim-administration-1",
@@ -640,16 +532,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T107",
       "trip_revision": 1
     },
     {
       "allowed_cents": 208,
-      "balance_cents": 0,
+      "balance_cents": 208,
       "claim_id": "C108",
       "decision_ids": [
         "D-C108-1-claim-administration-1",
@@ -683,16 +575,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 208,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T108",
       "trip_revision": 1
     },
     {
       "allowed_cents": 208,
-      "balance_cents": 0,
+      "balance_cents": 208,
       "claim_id": "C109",
       "decision_ids": [
         "D-C109-1-claim-administration-1",
@@ -726,16 +618,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 208,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T109",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6000,
-      "balance_cents": 0,
+      "balance_cents": 6000,
       "claim_id": "C11",
       "decision_ids": [
         "D-C11-1-claim-administration-1",
@@ -756,16 +648,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T11",
       "trip_revision": 1
     },
     {
       "allowed_cents": 2500,
-      "balance_cents": 0,
+      "balance_cents": 2500,
       "claim_id": "C110",
       "decision_ids": [
         "D-C110-1-claim-administration-1",
@@ -786,16 +678,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 2500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T110",
       "trip_revision": 1
     },
     {
       "allowed_cents": 2500,
-      "balance_cents": 0,
+      "balance_cents": 2500,
       "claim_id": "C111",
       "decision_ids": [
         "D-C111-1-claim-administration-1",
@@ -816,10 +708,10 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 2500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T111",
       "trip_revision": 1
     },
@@ -912,7 +804,7 @@
     },
     {
       "allowed_cents": 1500,
-      "balance_cents": 0,
+      "balance_cents": 1500,
       "claim_id": "C115",
       "decision_ids": [
         "D-C115-1-claim-administration-1",
@@ -945,10 +837,10 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 1500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T115",
       "trip_revision": 1
     },
@@ -1096,7 +988,7 @@
     },
     {
       "allowed_cents": 0,
-      "balance_cents": -7000,
+      "balance_cents": 0,
       "claim_id": "C12",
       "decision_ids": [],
       "lines": [
@@ -1113,7 +1005,7 @@
         }
       ],
       "next_owner": "Travel Administration",
-      "paid_cents": 7000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
       "status": "pending",
@@ -1122,7 +1014,7 @@
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C120",
       "decision_ids": [
         "D-C120-1-claim-administration-1",
@@ -1154,16 +1046,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T120",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3000,
-      "balance_cents": 1000,
+      "balance_cents": 3000,
       "claim_id": "C121",
       "decision_ids": [
         "D-C121-1-claim-administration-1",
@@ -1183,11 +1075,11 @@
           "status": "supported"
         }
       ],
-      "next_owner": "Finance",
-      "paid_cents": 2000,
+      "next_owner": null,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "held",
+      "status": "ready",
       "trip_id": "T121",
       "trip_revision": 1
     },
@@ -1273,7 +1165,7 @@
     },
     {
       "allowed_cents": 10000,
-      "balance_cents": 0,
+      "balance_cents": 10000,
       "claim_id": "C16",
       "decision_ids": [
         "D-C16-1-claim-administration-1",
@@ -1294,16 +1186,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 10000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T16",
       "trip_revision": 1
     },
     {
       "allowed_cents": 10000,
-      "balance_cents": 0,
+      "balance_cents": 10000,
       "claim_id": "C17",
       "decision_ids": [
         "D-C17-1-claim-administration-1",
@@ -1324,16 +1216,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 10000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T17",
       "trip_revision": 1
     },
     {
       "allowed_cents": 10000,
-      "balance_cents": 0,
+      "balance_cents": 10000,
       "claim_id": "C18",
       "decision_ids": [
         "D-C18-1-claim-administration-1",
@@ -1354,16 +1246,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 10000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T18",
       "trip_revision": 1
     },
     {
       "allowed_cents": 10000,
-      "balance_cents": 2000,
+      "balance_cents": 10000,
       "claim_id": "C19",
       "decision_ids": [
         "D-C19-1-claim-administration-1",
@@ -1383,17 +1275,17 @@
           "status": "supported"
         }
       ],
-      "next_owner": "Finance",
-      "paid_cents": 8000,
+      "next_owner": null,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "held",
+      "status": "ready",
       "trip_id": "T19",
       "trip_revision": 1
     },
     {
       "allowed_cents": 10000,
-      "balance_cents": 0,
+      "balance_cents": 10000,
       "claim_id": "C20",
       "decision_ids": [
         "D-C20-1-claim-administration-1",
@@ -1414,10 +1306,10 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 10000,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T20",
       "trip_revision": 1
     },
@@ -1555,7 +1447,7 @@
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C27",
       "decision_ids": [
         "D-C27-1-claim-administration-1",
@@ -1588,16 +1480,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T27",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C28",
       "decision_ids": [
         "D-C28-1-claim-administration-1",
@@ -1629,16 +1521,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T28",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C29",
       "decision_ids": [
         "D-C29-1-claim-administration-1",
@@ -1672,16 +1564,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T29",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C30",
       "decision_ids": [
         "D-C30-1-claim-administration-1",
@@ -1713,16 +1605,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T30",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C31",
       "decision_ids": [
         "D-C31-1-claim-administration-1",
@@ -1756,16 +1648,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T31",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C32",
       "decision_ids": [
         "D-C32-1-claim-administration-1",
@@ -1798,16 +1690,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T32",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C33",
       "decision_ids": [
         "D-C33-1-claim-administration-1",
@@ -1839,16 +1731,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T33",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C34",
       "decision_ids": [
         "D-C34-1-claim-administration-1",
@@ -1879,16 +1771,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T34",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C35",
       "decision_ids": [
         "D-C35-1-claim-administration-1",
@@ -1921,16 +1813,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T35",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C36",
       "decision_ids": [
         "D-C36-1-claim-administration-1",
@@ -1961,16 +1853,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T36",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C37",
       "decision_ids": [
         "D-C37-1-claim-administration-1",
@@ -2003,16 +1895,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T37",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C38",
       "decision_ids": [
         "D-C38-1-claim-administration-1",
@@ -2044,16 +1936,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T38",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C39",
       "decision_ids": [
         "D-C39-1-claim-administration-1",
@@ -2086,16 +1978,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T39",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C40",
       "decision_ids": [
         "D-C40-1-claim-administration-1",
@@ -2127,16 +2019,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T40",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C41",
       "decision_ids": [
         "D-C41-1-claim-administration-1",
@@ -2170,16 +2062,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T41",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C42",
       "decision_ids": [
         "D-C42-1-claim-administration-1",
@@ -2211,16 +2103,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T42",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C43",
       "decision_ids": [
         "D-C43-1-claim-administration-1",
@@ -2254,16 +2146,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T43",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C44",
       "decision_ids": [
         "D-C44-1-claim-administration-1",
@@ -2296,16 +2188,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T44",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C45",
       "decision_ids": [
         "D-C45-1-claim-administration-1",
@@ -2337,16 +2229,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T45",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C46",
       "decision_ids": [
         "D-C46-1-claim-administration-1",
@@ -2377,16 +2269,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T46",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C47",
       "decision_ids": [
         "D-C47-1-claim-administration-1",
@@ -2419,16 +2311,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T47",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C48",
       "decision_ids": [
         "D-C48-1-claim-administration-1",
@@ -2459,16 +2351,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T48",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C49",
       "decision_ids": [
         "D-C49-1-claim-administration-1",
@@ -2501,16 +2393,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T49",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C50",
       "decision_ids": [
         "D-C50-1-claim-administration-1",
@@ -2542,16 +2434,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T50",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C51",
       "decision_ids": [
         "D-C51-1-claim-administration-1",
@@ -2584,16 +2476,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T51",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C52",
       "decision_ids": [
         "D-C52-1-claim-administration-1",
@@ -2625,16 +2517,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T52",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C53",
       "decision_ids": [
         "D-C53-1-claim-administration-1",
@@ -2668,16 +2560,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T53",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C54",
       "decision_ids": [
         "D-C54-1-claim-administration-1",
@@ -2709,16 +2601,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T54",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C55",
       "decision_ids": [
         "D-C55-1-claim-administration-1",
@@ -2752,16 +2644,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T55",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C56",
       "decision_ids": [
         "D-C56-1-claim-administration-1",
@@ -2794,16 +2686,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T56",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C57",
       "decision_ids": [
         "D-C57-1-claim-administration-1",
@@ -2835,16 +2727,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T57",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C58",
       "decision_ids": [
         "D-C58-1-claim-administration-1",
@@ -2875,16 +2767,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T58",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C59",
       "decision_ids": [
         "D-C59-1-claim-administration-1",
@@ -2917,16 +2809,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T59",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C60",
       "decision_ids": [
         "D-C60-1-claim-administration-1",
@@ -2957,16 +2849,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T60",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C61",
       "decision_ids": [
         "D-C61-1-claim-administration-1",
@@ -2999,16 +2891,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T61",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C62",
       "decision_ids": [
         "D-C62-1-claim-administration-1",
@@ -3040,16 +2932,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T62",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C63",
       "decision_ids": [
         "D-C63-1-claim-administration-1",
@@ -3082,16 +2974,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T63",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C64",
       "decision_ids": [
         "D-C64-1-claim-administration-1",
@@ -3123,16 +3015,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T64",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C65",
       "decision_ids": [
         "D-C65-1-claim-administration-1",
@@ -3166,16 +3058,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T65",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C66",
       "decision_ids": [
         "D-C66-1-claim-administration-1",
@@ -3207,16 +3099,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T66",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C67",
       "decision_ids": [
         "D-C67-1-claim-administration-1",
@@ -3250,16 +3142,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T67",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C68",
       "decision_ids": [
         "D-C68-1-claim-administration-1",
@@ -3292,16 +3184,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T68",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C69",
       "decision_ids": [
         "D-C69-1-claim-administration-1",
@@ -3333,16 +3225,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T69",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C70",
       "decision_ids": [
         "D-C70-1-claim-administration-1",
@@ -3373,16 +3265,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T70",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C71",
       "decision_ids": [
         "D-C71-1-claim-administration-1",
@@ -3415,16 +3307,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T71",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C72",
       "decision_ids": [
         "D-C72-1-claim-administration-1",
@@ -3455,16 +3347,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T72",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C73",
       "decision_ids": [
         "D-C73-1-claim-administration-1",
@@ -3497,16 +3389,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T73",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C74",
       "decision_ids": [
         "D-C74-1-claim-administration-1",
@@ -3538,16 +3430,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T74",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C75",
       "decision_ids": [
         "D-C75-1-claim-administration-1",
@@ -3580,16 +3472,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T75",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C76",
       "decision_ids": [
         "D-C76-1-claim-administration-1",
@@ -3621,16 +3513,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T76",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C77",
       "decision_ids": [
         "D-C77-1-claim-administration-1",
@@ -3664,16 +3556,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T77",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C78",
       "decision_ids": [
         "D-C78-1-claim-administration-1",
@@ -3705,16 +3597,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T78",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C79",
       "decision_ids": [
         "D-C79-1-claim-administration-1",
@@ -3748,16 +3640,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T79",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C80",
       "decision_ids": [
         "D-C80-1-claim-administration-1",
@@ -3790,16 +3682,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T80",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C81",
       "decision_ids": [
         "D-C81-1-claim-administration-1",
@@ -3831,16 +3723,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T81",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C82",
       "decision_ids": [
         "D-C82-1-claim-administration-1",
@@ -3871,16 +3763,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T82",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C83",
       "decision_ids": [
         "D-C83-1-claim-administration-1",
@@ -3913,16 +3805,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T83",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C84",
       "decision_ids": [
         "D-C84-1-claim-administration-1",
@@ -3953,16 +3845,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T84",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C85",
       "decision_ids": [
         "D-C85-1-claim-administration-1",
@@ -3995,16 +3887,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T85",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C86",
       "decision_ids": [
         "D-C86-1-claim-administration-1",
@@ -4036,16 +3928,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T86",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C87",
       "decision_ids": [
         "D-C87-1-claim-administration-1",
@@ -4078,16 +3970,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T87",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C88",
       "decision_ids": [
         "D-C88-1-claim-administration-1",
@@ -4119,16 +4011,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T88",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C89",
       "decision_ids": [
         "D-C89-1-claim-administration-1",
@@ -4162,16 +4054,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T89",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C90",
       "decision_ids": [
         "D-C90-1-claim-administration-1",
@@ -4203,16 +4095,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T90",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C91",
       "decision_ids": [
         "D-C91-1-claim-administration-1",
@@ -4246,16 +4138,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T91",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C92",
       "decision_ids": [
         "D-C92-1-claim-administration-1",
@@ -4288,16 +4180,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T92",
       "trip_revision": 1
     },
     {
       "allowed_cents": 3500,
-      "balance_cents": 0,
+      "balance_cents": 3500,
       "claim_id": "C93",
       "decision_ids": [
         "D-C93-1-claim-administration-1",
@@ -4329,16 +4221,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 3500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T93",
       "trip_revision": 1
     },
     {
       "allowed_cents": 4500,
-      "balance_cents": 0,
+      "balance_cents": 4500,
       "claim_id": "C94",
       "decision_ids": [
         "D-C94-1-claim-administration-1",
@@ -4369,16 +4261,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 4500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T94",
       "trip_revision": 1
     },
     {
       "allowed_cents": 5500,
-      "balance_cents": 0,
+      "balance_cents": 5500,
       "claim_id": "C95",
       "decision_ids": [
         "D-C95-1-claim-administration-1",
@@ -4411,16 +4303,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 5500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T95",
       "trip_revision": 1
     },
     {
       "allowed_cents": 6500,
-      "balance_cents": 0,
+      "balance_cents": 6500,
       "claim_id": "C96",
       "decision_ids": [
         "D-C96-1-claim-administration-1",
@@ -4451,16 +4343,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 6500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T96",
       "trip_revision": 1
     },
     {
       "allowed_cents": 7500,
-      "balance_cents": 0,
+      "balance_cents": 7500,
       "claim_id": "C97",
       "decision_ids": [
         "D-C97-1-claim-administration-1",
@@ -4493,16 +4385,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 7500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T97",
       "trip_revision": 1
     },
     {
       "allowed_cents": 8500,
-      "balance_cents": 0,
+      "balance_cents": 8500,
       "claim_id": "C98",
       "decision_ids": [
         "D-C98-1-claim-administration-1",
@@ -4534,16 +4426,16 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 8500,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T98",
       "trip_revision": 1
     },
     {
       "allowed_cents": 99999,
-      "balance_cents": 0,
+      "balance_cents": 99999,
       "claim_id": "C99",
       "decision_ids": [
         "D-C99-1-claim-administration-1",
@@ -4564,62 +4456,20 @@
         }
       ],
       "next_owner": null,
-      "paid_cents": 99999,
+      "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "closed-reimbursed",
+      "status": "ready",
       "trip_id": "T99",
       "trip_revision": 1
     }
   ],
   "issues": [
     {
-      "owner": "Source owner",
-      "reason": "Repeated event delivery; event ignored",
-      "record_id": "F-C01-1",
-      "resolution_needed": "Confirm harmless replay or investigate conflict"
-    },
-    {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC018",
-      "resolution_needed": "Provide original initiation"
-    },
-    {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC019",
-      "resolution_needed": "Provide original initiation"
-    },
-    {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC121",
-      "resolution_needed": "Provide original initiation"
-    },
-    {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC122",
-      "resolution_needed": "Provide original initiation"
-    },
-    {
-      "owner": "Source owner",
-      "reason": "Repeated event delivery; event ignored",
-      "record_id": "TC122-confirmed",
-      "resolution_needed": "Confirm harmless replay or investigate conflict"
-    },
-    {
       "owner": "Employee / Finance",
       "reason": "One or more expenses cannot be verified",
       "record_id": "C08",
       "resolution_needed": "Resolve each line's exact source evidence and identity"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Observed payment lacks current version approvals",
-      "record_id": "C09",
-      "resolution_needed": "Investigate payment or secure revised review"
     },
     {
       "owner": "Finance",
@@ -4644,30 +4494,6 @@
       "reason": "One or more expenses cannot be verified",
       "record_id": "C117",
       "resolution_needed": "Resolve each line's exact source evidence and identity"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Finance net settlement is not equal to current entitlement",
-      "record_id": "C12",
-      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Observed payment lacks current version approvals",
-      "record_id": "C12",
-      "resolution_needed": "Investigate payment or secure revised review"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Finance net settlement is not equal to current entitlement",
-      "record_id": "C121",
-      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Finance net settlement is not equal to current entitlement",
-      "record_id": "C19",
-      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
     },
     {
       "owner": "Employee / Finance",
@@ -4702,7 +4528,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C01",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 54000,
@@ -4716,7 +4542,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C02",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 20000,
@@ -4730,7 +4556,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C03",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 10000,
@@ -4743,7 +4569,7 @@
       "payee": "EMP-02",
       "request_id": "REQ-C04",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 100000,
@@ -4757,7 +4583,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C05",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 100001,
@@ -4772,7 +4598,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C06",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 30000,
@@ -4786,7 +4612,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C07",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 100000,
@@ -4800,7 +4626,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C100",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 100001,
@@ -4815,7 +4641,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C101",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 14999,
@@ -4829,7 +4655,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C102",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 15000,
@@ -4843,7 +4669,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C103",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 15000,
@@ -4857,7 +4683,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C104",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3999,
@@ -4871,7 +4697,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C105",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4000,
@@ -4885,7 +4711,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C106",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4000,
@@ -4899,7 +4725,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C107",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 208,
@@ -4913,7 +4739,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C108",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 208,
@@ -4927,7 +4753,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C109",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6000,
@@ -4941,7 +4767,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C11",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 2500,
@@ -4955,7 +4781,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C110",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 2500,
@@ -4969,7 +4795,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C111",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 1500,
@@ -4983,7 +4809,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C115",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -4996,7 +4822,7 @@
       "payee": "EMP-04",
       "request_id": "REQ-C120",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3000,
@@ -5010,7 +4836,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C121",
       "revision": 1,
-      "status": "held"
+      "status": "proposed"
     },
     {
       "amount_cents": 10000,
@@ -5024,7 +4850,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C16",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 10000,
@@ -5038,7 +4864,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C17",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 10000,
@@ -5052,7 +4878,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C18",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 10000,
@@ -5066,7 +4892,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C19",
       "revision": 1,
-      "status": "held"
+      "status": "accepted"
     },
     {
       "amount_cents": 10000,
@@ -5080,7 +4906,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C20",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5094,7 +4920,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C27",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5108,7 +4934,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C28",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5122,7 +4948,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C29",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5136,7 +4962,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C30",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5150,7 +4976,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C31",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5164,7 +4990,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C32",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5177,7 +5003,7 @@
       "payee": "EMP-04",
       "request_id": "REQ-C33",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5190,7 +5016,7 @@
       "payee": "EMP-04",
       "request_id": "REQ-C34",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5203,7 +5029,7 @@
       "payee": "EMP-04",
       "request_id": "REQ-C35",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5216,7 +5042,7 @@
       "payee": "EMP-04",
       "request_id": "REQ-C36",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5229,7 +5055,7 @@
       "payee": "EMP-04",
       "request_id": "REQ-C37",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5242,7 +5068,7 @@
       "payee": "EMP-04",
       "request_id": "REQ-C38",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5256,7 +5082,7 @@
       "payee": "EMP-05",
       "request_id": "REQ-C39",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5270,7 +5096,7 @@
       "payee": "EMP-05",
       "request_id": "REQ-C40",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5284,7 +5110,7 @@
       "payee": "EMP-05",
       "request_id": "REQ-C41",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5298,7 +5124,7 @@
       "payee": "EMP-05",
       "request_id": "REQ-C42",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5312,7 +5138,7 @@
       "payee": "EMP-05",
       "request_id": "REQ-C43",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5326,7 +5152,7 @@
       "payee": "EMP-05",
       "request_id": "REQ-C44",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5339,7 +5165,7 @@
       "payee": "EMP-06",
       "request_id": "REQ-C45",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5352,7 +5178,7 @@
       "payee": "EMP-06",
       "request_id": "REQ-C46",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5365,7 +5191,7 @@
       "payee": "EMP-06",
       "request_id": "REQ-C47",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5378,7 +5204,7 @@
       "payee": "EMP-06",
       "request_id": "REQ-C48",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5391,7 +5217,7 @@
       "payee": "EMP-06",
       "request_id": "REQ-C49",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5404,7 +5230,7 @@
       "payee": "EMP-06",
       "request_id": "REQ-C50",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5418,7 +5244,7 @@
       "payee": "EMP-07",
       "request_id": "REQ-C51",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5432,7 +5258,7 @@
       "payee": "EMP-07",
       "request_id": "REQ-C52",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5446,7 +5272,7 @@
       "payee": "EMP-07",
       "request_id": "REQ-C53",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5460,7 +5286,7 @@
       "payee": "EMP-07",
       "request_id": "REQ-C54",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5474,7 +5300,7 @@
       "payee": "EMP-07",
       "request_id": "REQ-C55",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5488,7 +5314,7 @@
       "payee": "EMP-07",
       "request_id": "REQ-C56",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5501,7 +5327,7 @@
       "payee": "EMP-08",
       "request_id": "REQ-C57",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5514,7 +5340,7 @@
       "payee": "EMP-08",
       "request_id": "REQ-C58",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5527,7 +5353,7 @@
       "payee": "EMP-08",
       "request_id": "REQ-C59",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5540,7 +5366,7 @@
       "payee": "EMP-08",
       "request_id": "REQ-C60",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5553,7 +5379,7 @@
       "payee": "EMP-08",
       "request_id": "REQ-C61",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5566,7 +5392,7 @@
       "payee": "EMP-08",
       "request_id": "REQ-C62",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5580,7 +5406,7 @@
       "payee": "EMP-09",
       "request_id": "REQ-C63",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5594,7 +5420,7 @@
       "payee": "EMP-09",
       "request_id": "REQ-C64",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5608,7 +5434,7 @@
       "payee": "EMP-09",
       "request_id": "REQ-C65",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5622,7 +5448,7 @@
       "payee": "EMP-09",
       "request_id": "REQ-C66",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5636,7 +5462,7 @@
       "payee": "EMP-09",
       "request_id": "REQ-C67",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5650,7 +5476,7 @@
       "payee": "EMP-09",
       "request_id": "REQ-C68",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5663,7 +5489,7 @@
       "payee": "EMP-10",
       "request_id": "REQ-C69",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5676,7 +5502,7 @@
       "payee": "EMP-10",
       "request_id": "REQ-C70",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5689,7 +5515,7 @@
       "payee": "EMP-10",
       "request_id": "REQ-C71",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5702,7 +5528,7 @@
       "payee": "EMP-10",
       "request_id": "REQ-C72",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5715,7 +5541,7 @@
       "payee": "EMP-10",
       "request_id": "REQ-C73",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5728,7 +5554,7 @@
       "payee": "EMP-10",
       "request_id": "REQ-C74",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5742,7 +5568,7 @@
       "payee": "EMP-11",
       "request_id": "REQ-C75",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5756,7 +5582,7 @@
       "payee": "EMP-11",
       "request_id": "REQ-C76",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5770,7 +5596,7 @@
       "payee": "EMP-11",
       "request_id": "REQ-C77",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5784,7 +5610,7 @@
       "payee": "EMP-11",
       "request_id": "REQ-C78",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5798,7 +5624,7 @@
       "payee": "EMP-11",
       "request_id": "REQ-C79",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5812,7 +5638,7 @@
       "payee": "EMP-11",
       "request_id": "REQ-C80",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5825,7 +5651,7 @@
       "payee": "EMP-12",
       "request_id": "REQ-C81",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5838,7 +5664,7 @@
       "payee": "EMP-12",
       "request_id": "REQ-C82",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5851,7 +5677,7 @@
       "payee": "EMP-12",
       "request_id": "REQ-C83",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5864,7 +5690,7 @@
       "payee": "EMP-12",
       "request_id": "REQ-C84",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5877,7 +5703,7 @@
       "payee": "EMP-12",
       "request_id": "REQ-C85",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5890,7 +5716,7 @@
       "payee": "EMP-12",
       "request_id": "REQ-C86",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5904,7 +5730,7 @@
       "payee": "EMP-13",
       "request_id": "REQ-C87",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -5918,7 +5744,7 @@
       "payee": "EMP-13",
       "request_id": "REQ-C88",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -5932,7 +5758,7 @@
       "payee": "EMP-13",
       "request_id": "REQ-C89",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -5946,7 +5772,7 @@
       "payee": "EMP-13",
       "request_id": "REQ-C90",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -5960,7 +5786,7 @@
       "payee": "EMP-13",
       "request_id": "REQ-C91",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -5974,7 +5800,7 @@
       "payee": "EMP-13",
       "request_id": "REQ-C92",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -5987,7 +5813,7 @@
       "payee": "EMP-14",
       "request_id": "REQ-C93",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 4500,
@@ -6000,7 +5826,7 @@
       "payee": "EMP-14",
       "request_id": "REQ-C94",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 5500,
@@ -6013,7 +5839,7 @@
       "payee": "EMP-14",
       "request_id": "REQ-C95",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 6500,
@@ -6026,7 +5852,7 @@
       "payee": "EMP-14",
       "request_id": "REQ-C96",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 7500,
@@ -6039,7 +5865,7 @@
       "payee": "EMP-14",
       "request_id": "REQ-C97",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 8500,
@@ -6052,7 +5878,7 @@
       "payee": "EMP-14",
       "request_id": "REQ-C98",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     },
     {
       "amount_cents": 99999,
@@ -6066,7 +5892,7 @@
       "payee": "EMP-03",
       "request_id": "REQ-C99",
       "revision": 1,
-      "status": "settled"
+      "status": "accepted"
     }
   ],
   "run_id": "travel-claim-revision-2026-12",
@@ -6754,9 +6580,6 @@
     "D-C07-1-claim-supervisor-1",
     "D-C09-1-claim-administration-1",
     "D-C09-1-claim-budget_owner-1",
-    "D-C09-2-claim-administration-3",
-    "D-C09-2-claim-budget_owner-3",
-    "D-C09-2-claim-supervisor-3",
     "D-C10-1-permit-administration-1",
     "D-C10-1-permit-budget_owner-1",
     "D-C10-1-permit-supervisor-1",
@@ -6806,9 +6629,6 @@
     "D-C119-1-claim-administration-1",
     "D-C119-1-claim-budget_owner-1",
     "D-C119-1-claim-supervisor-1",
-    "D-C12-2-claim-administration-3",
-    "D-C12-2-claim-budget_owner-3",
-    "D-C12-2-claim-supervisor-3",
     "D-C120-1-claim-administration-1",
     "D-C120-1-claim-budget_owner-supervisor-1",
     "D-C121-1-claim-administration-1",
@@ -6817,9 +6637,6 @@
     "D-C121-1-permit-administration-1",
     "D-C121-1-permit-budget_owner-1",
     "D-C121-1-permit-supervisor-1",
-    "D-C121-2-claim-administration-3",
-    "D-C121-2-claim-budget_owner-3",
-    "D-C121-2-claim-supervisor-3",
     "D-C122-1-permit-administration-1",
     "D-C122-1-permit-budget_owner-1",
     "D-C122-1-permit-supervisor-1",
@@ -6837,20 +6654,11 @@
     "D-C19-1-claim-administration-1",
     "D-C19-1-claim-budget_owner-1",
     "D-C19-1-claim-supervisor-1",
-    "D-C19-2-claim-administration-3",
-    "D-C19-2-claim-budget_owner-3",
-    "D-C19-2-claim-supervisor-3",
-    "D-C19-3-claim-administration-4",
-    "D-C19-3-claim-budget_owner-4",
-    "D-C19-3-claim-supervisor-4",
     "D-C20-1-claim-administration-1",
     "D-C20-1-claim-budget_owner-1",
     "D-C20-1-claim-supervisor-1",
     "D-C21-1-claim-administration-1",
     "D-C21-1-claim-budget_owner-1",
-    "D-C24-1-claim-administration-3",
-    "D-C24-1-claim-budget_owner-3",
-    "D-C24-1-claim-supervisor-3",
     "D-C27-1-claim-administration-1",
     "D-C27-1-claim-budget_owner-1",
     "D-C27-1-claim-supervisor-1",
@@ -7034,232 +6842,107 @@
     "D-C99-1-claim-administration-1",
     "D-C99-1-claim-budget_owner-1",
     "D-C99-1-claim-supervisor-1",
-    "F-C01-1",
     "F-C01-accepted",
-    "F-C02-1",
     "F-C02-accepted",
-    "F-C03-1",
     "F-C03-accepted",
-    "F-C04-1",
     "F-C04-accepted",
-    "F-C05-1",
     "F-C05-accepted",
-    "F-C06-1",
     "F-C06-accepted",
-    "F-C07-1",
     "F-C07-accepted",
-    "F-C09-1",
-    "F-C09-accepted",
-    "F-C100-1",
     "F-C100-accepted",
-    "F-C101-1",
     "F-C101-accepted",
-    "F-C102-1",
     "F-C102-accepted",
-    "F-C103-1",
     "F-C103-accepted",
-    "F-C104-1",
     "F-C104-accepted",
-    "F-C105-1",
     "F-C105-accepted",
-    "F-C106-1",
     "F-C106-accepted",
-    "F-C107-1",
     "F-C107-accepted",
-    "F-C108-1",
     "F-C108-accepted",
-    "F-C109-1",
     "F-C109-accepted",
-    "F-C11-1",
     "F-C11-accepted",
-    "F-C110-1",
     "F-C110-accepted",
-    "F-C111-1",
     "F-C111-accepted",
-    "F-C115-1",
     "F-C115-accepted",
-    "F-C12-1",
-    "F-C12-accepted",
-    "F-C120-1",
-    "F-C120-2",
     "F-C120-accepted",
-    "F-C121-1",
-    "F-C121-accepted",
-    "F-C16-1",
-    "F-C16-2",
     "F-C16-accepted",
-    "F-C17-1",
-    "F-C17-2",
-    "F-C17-3",
     "F-C17-accepted",
-    "F-C18-1",
-    "F-C18-2",
-    "F-C18-3",
     "F-C18-accepted",
-    "F-C19-1",
-    "F-C19-2",
-    "F-C19-3",
-    "F-C19-4",
     "F-C19-accepted",
-    "F-C20-1",
-    "F-C20-2",
-    "F-C20-3",
     "F-C20-accepted",
-    "F-C24-1",
-    "F-C24-accepted",
-    "F-C27-1",
     "F-C27-accepted",
-    "F-C28-1",
     "F-C28-accepted",
-    "F-C29-1",
     "F-C29-accepted",
-    "F-C30-1",
     "F-C30-accepted",
-    "F-C31-1",
     "F-C31-accepted",
-    "F-C32-1",
     "F-C32-accepted",
-    "F-C33-1",
     "F-C33-accepted",
-    "F-C34-1",
     "F-C34-accepted",
-    "F-C35-1",
     "F-C35-accepted",
-    "F-C36-1",
     "F-C36-accepted",
-    "F-C37-1",
     "F-C37-accepted",
-    "F-C38-1",
     "F-C38-accepted",
-    "F-C39-1",
     "F-C39-accepted",
-    "F-C40-1",
     "F-C40-accepted",
-    "F-C41-1",
     "F-C41-accepted",
-    "F-C42-1",
     "F-C42-accepted",
-    "F-C43-1",
     "F-C43-accepted",
-    "F-C44-1",
     "F-C44-accepted",
-    "F-C45-1",
     "F-C45-accepted",
-    "F-C46-1",
     "F-C46-accepted",
-    "F-C47-1",
     "F-C47-accepted",
-    "F-C48-1",
     "F-C48-accepted",
-    "F-C49-1",
     "F-C49-accepted",
-    "F-C50-1",
     "F-C50-accepted",
-    "F-C51-1",
     "F-C51-accepted",
-    "F-C52-1",
     "F-C52-accepted",
-    "F-C53-1",
     "F-C53-accepted",
-    "F-C54-1",
     "F-C54-accepted",
-    "F-C55-1",
     "F-C55-accepted",
-    "F-C56-1",
     "F-C56-accepted",
-    "F-C57-1",
     "F-C57-accepted",
-    "F-C58-1",
     "F-C58-accepted",
-    "F-C59-1",
     "F-C59-accepted",
-    "F-C60-1",
     "F-C60-accepted",
-    "F-C61-1",
     "F-C61-accepted",
-    "F-C62-1",
     "F-C62-accepted",
-    "F-C63-1",
     "F-C63-accepted",
-    "F-C64-1",
     "F-C64-accepted",
-    "F-C65-1",
     "F-C65-accepted",
-    "F-C66-1",
     "F-C66-accepted",
-    "F-C67-1",
     "F-C67-accepted",
-    "F-C68-1",
     "F-C68-accepted",
-    "F-C69-1",
     "F-C69-accepted",
-    "F-C70-1",
     "F-C70-accepted",
-    "F-C71-1",
     "F-C71-accepted",
-    "F-C72-1",
     "F-C72-accepted",
-    "F-C73-1",
     "F-C73-accepted",
-    "F-C74-1",
     "F-C74-accepted",
-    "F-C75-1",
     "F-C75-accepted",
-    "F-C76-1",
     "F-C76-accepted",
-    "F-C77-1",
     "F-C77-accepted",
-    "F-C78-1",
     "F-C78-accepted",
-    "F-C79-1",
     "F-C79-accepted",
-    "F-C80-1",
     "F-C80-accepted",
-    "F-C81-1",
     "F-C81-accepted",
-    "F-C82-1",
     "F-C82-accepted",
-    "F-C83-1",
     "F-C83-accepted",
-    "F-C84-1",
     "F-C84-accepted",
-    "F-C85-1",
     "F-C85-accepted",
-    "F-C86-1",
     "F-C86-accepted",
-    "F-C87-1",
     "F-C87-accepted",
-    "F-C88-1",
     "F-C88-accepted",
-    "F-C89-1",
     "F-C89-accepted",
-    "F-C90-1",
     "F-C90-accepted",
-    "F-C91-1",
     "F-C91-accepted",
-    "F-C92-1",
     "F-C92-accepted",
-    "F-C93-1",
     "F-C93-accepted",
-    "F-C94-1",
     "F-C94-accepted",
-    "F-C95-1",
     "F-C95-accepted",
-    "F-C96-1",
     "F-C96-accepted",
-    "F-C97-1",
     "F-C97-accepted",
-    "F-C98-1",
     "F-C98-accepted",
-    "F-C99-1",
     "F-C99-accepted",
-    "TC018-confirmed",
-    "TC018-requested",
-    "TC019-confirmed",
-    "TC019-requested",
-    "TC121-confirmed",
     "TC121-requested",
-    "TC122-confirmed",
     "TC122-requested"
   ],
   "source_records": [
@@ -12011,27 +11694,6 @@
     },
     {
       "arrival_batch": 1,
-      "id": "D-C09-2-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 58",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C09-2-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 59",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C09-2-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 60",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "D-C10-1-permit-administration-1",
       "kind": "review",
       "locator": "'Review ledger'!row 33",
@@ -12375,27 +12037,6 @@
     },
     {
       "arrival_batch": 1,
-      "id": "D-C12-2-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 67",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C12-2-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 68",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C12-2-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 69",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "D-C120-1-claim-administration-1",
       "kind": "review",
       "locator": "'Review ledger'!row 296",
@@ -12448,27 +12089,6 @@
       "id": "D-C121-1-permit-supervisor-1",
       "kind": "review",
       "locator": "'Review ledger'!row 300",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C121-2-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 307",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C121-2-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 308",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C121-2-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 309",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -12592,48 +12212,6 @@
     },
     {
       "arrival_batch": 1,
-      "id": "D-C19-2-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 61",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-2-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 62",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-2-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 63",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-3-claim-administration-4",
-      "kind": "review",
-      "locator": "'Review ledger'!row 310",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-3-claim-budget_owner-4",
-      "kind": "review",
-      "locator": "'Review ledger'!row 311",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-3-claim-supervisor-4",
-      "kind": "review",
-      "locator": "'Review ledger'!row 312",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "D-C20-1-claim-administration-1",
       "kind": "review",
       "locator": "'Review ledger'!row 53",
@@ -12665,27 +12243,6 @@
       "id": "D-C21-1-claim-budget_owner-1",
       "kind": "review",
       "locator": "'Review ledger'!row 57",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C24-1-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 64",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C24-1-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 65",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C24-1-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 66",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -13971,23 +13528,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C01-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 6",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C01-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 33",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C02-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 7",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -13999,23 +13542,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C03-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 8",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C03-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 35",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C04-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 9",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14027,23 +13556,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C05-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 10",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C05-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 37",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C06-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 11",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14055,37 +13570,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C07-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 12",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C07-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 39",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C09-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 29",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C09-accepted",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 46",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C100-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 196",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14097,23 +13584,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C101-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 198",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C101-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 197",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C102-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 200",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14125,23 +13598,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C103-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 202",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C103-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 201",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C104-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 204",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14153,23 +13612,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C105-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 206",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C105-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 205",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C106-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 208",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14181,23 +13626,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C107-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 210",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C107-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 209",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C108-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 212",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14209,23 +13640,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C109-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 214",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C109-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 213",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C11-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 13",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14237,23 +13654,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C110-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 216",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C110-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 215",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C111-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 218",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14265,44 +13668,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C115-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 220",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C115-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 219",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C12-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 32",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C12-accepted",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 47",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C120-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 222",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C120-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 223",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14314,58 +13682,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C121-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 225",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C121-accepted",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 224",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C16-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 14",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C16-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 15",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C16-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 41",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C17-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 16",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C17-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 17",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C17-3",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 18",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14377,58 +13696,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C18-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 19",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C18-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 20",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C18-3",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 21",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C18-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 43",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C19-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 22",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C19-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 23",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C19-3",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 24",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C19-4",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 25",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14440,51 +13710,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C20-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 26",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C20-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 27",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C20-3",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 28",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C20-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 45",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C24-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 30",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C24-accepted",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 48",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C27-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 50",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14496,23 +13724,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C28-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 52",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C28-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 51",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C29-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 54",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14524,23 +13738,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C30-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 56",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C30-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 55",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C31-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 58",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14552,23 +13752,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C32-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 60",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C32-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 59",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C33-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 62",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14580,23 +13766,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C34-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 64",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C34-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 63",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C35-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 66",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14608,23 +13780,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C36-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 68",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C36-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 67",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C37-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 70",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14636,23 +13794,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C38-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 72",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C38-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 71",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C39-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 74",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14664,23 +13808,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C40-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 76",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C40-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 75",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C41-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 78",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14692,23 +13822,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C42-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 80",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C42-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 79",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C43-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 82",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14720,23 +13836,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C44-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 84",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C44-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 83",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C45-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 86",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14748,23 +13850,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C46-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 88",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C46-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 87",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C47-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 90",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14776,23 +13864,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C48-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 92",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C48-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 91",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C49-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 94",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14804,23 +13878,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C50-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 96",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C50-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 95",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C51-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 98",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14832,23 +13892,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C52-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 100",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C52-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 99",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C53-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 102",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14860,23 +13906,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C54-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 104",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C54-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 103",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C55-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 106",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14888,23 +13920,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C56-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 108",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C56-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 107",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C57-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 110",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14916,23 +13934,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C58-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 112",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C58-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 111",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C59-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 114",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14944,23 +13948,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C60-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 116",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C60-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 115",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C61-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 118",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -14972,23 +13962,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C62-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 120",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C62-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 119",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C63-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 122",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15000,23 +13976,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C64-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 124",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C64-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 123",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C65-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 126",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15028,23 +13990,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C66-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 128",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C66-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 127",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C67-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 130",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15056,23 +14004,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C68-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 132",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C68-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 131",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C69-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 134",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15084,23 +14018,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C70-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 136",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C70-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 135",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C71-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 138",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15112,23 +14032,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C72-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 140",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C72-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 139",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C73-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 142",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15140,23 +14046,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C74-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 144",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C74-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 143",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C75-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 146",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15168,23 +14060,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C76-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 148",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C76-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 147",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C77-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 150",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15196,23 +14074,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C78-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 152",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C78-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 151",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C79-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 154",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15224,23 +14088,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C80-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 156",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C80-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 155",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C81-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 158",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15252,23 +14102,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C82-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 160",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C82-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 159",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C83-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 162",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15280,23 +14116,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C84-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 164",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C84-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 163",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C85-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 166",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15308,23 +14130,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C86-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 168",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C86-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 167",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C87-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 170",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15336,23 +14144,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C88-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 172",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C88-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 171",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C89-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 174",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15364,23 +14158,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C90-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 176",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C90-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 175",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C91-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 178",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15392,23 +14172,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C92-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 180",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C92-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 179",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C93-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 182",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15420,23 +14186,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C94-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 184",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C94-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 183",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C95-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 186",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15448,23 +14200,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C96-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 188",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C96-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 187",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C97-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 190",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15476,23 +14214,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C98-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 192",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C98-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 191",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C99-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 194",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15504,51 +14228,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "TC018-confirmed",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 11",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC018-requested",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 10",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC019-confirmed",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 13",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC019-requested",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 12",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC121-confirmed",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 9",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "TC121-requested",
       "kind": "cancellation",
       "locator": "'Travel cancellations'!row 8",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC122-confirmed",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 7",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15560,56 +14242,6 @@
     }
   ],
   "travel_cancellations": [
-    {
-      "admitted_cancellation_event_ids": [
-        "TC018-requested"
-      ],
-      "affected_claim_ids": [
-        "C18"
-      ],
-      "cancellation_id": "TC018",
-      "confirmed_at": null,
-      "effective_at": null,
-      "financial_status": "unresolved",
-      "issue_record_ids": [],
-      "next_owner": "Travel Administration",
-      "original_request_ids": [
-        "REQ-C18"
-      ],
-      "permit_id": null,
-      "permit_revision": null,
-      "reason": "Initiation recorded; no Finance reversal inferred",
-      "requested_at": "2026-09-12T09:00:00Z",
-      "status": "requested",
-      "target_type": "trip",
-      "trip_id": "T18",
-      "trip_revision": 1
-    },
-    {
-      "admitted_cancellation_event_ids": [
-        "TC019-requested"
-      ],
-      "affected_claim_ids": [
-        "C19"
-      ],
-      "cancellation_id": "TC019",
-      "confirmed_at": null,
-      "effective_at": null,
-      "financial_status": "unresolved",
-      "issue_record_ids": [],
-      "next_owner": "Travel Administration",
-      "original_request_ids": [
-        "REQ-C19"
-      ],
-      "permit_id": null,
-      "permit_revision": null,
-      "reason": "Initiation recorded; no Finance reversal inferred",
-      "requested_at": "2026-09-13T08:00:00Z",
-      "status": "requested",
-      "target_type": "trip",
-      "trip_id": "T19",
-      "trip_revision": 1
-    },
     {
       "admitted_cancellation_event_ids": [
         "TC121-requested"

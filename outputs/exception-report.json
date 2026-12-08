@@ -2,6 +2,54 @@
   "cancellation_state": [
     {
       "admitted_cancellation_event_ids": [
+        "TC121-requested",
+        "TC121-confirmed"
+      ],
+      "affected_claim_ids": [
+        "C121"
+      ],
+      "cancellation_id": "TC121",
+      "confirmed_at": "2026-09-12T10:00:00Z",
+      "effective_at": "2026-09-12T10:00:00Z",
+      "financial_status": "unresolved",
+      "issue_record_ids": [],
+      "next_owner": "Finance",
+      "original_request_ids": [
+        "REQ-C121"
+      ],
+      "permit_id": "P121",
+      "permit_revision": 1,
+      "reason": "Cancellation confirmed; Finance resolution separately required",
+      "requested_at": "2026-09-10T10:00:00Z",
+      "status": "confirmed",
+      "target_type": "permit",
+      "trip_id": "T121",
+      "trip_revision": 1
+    },
+    {
+      "admitted_cancellation_event_ids": [
+        "TC122-requested",
+        "TC122-confirmed"
+      ],
+      "affected_claim_ids": [],
+      "cancellation_id": "TC122",
+      "confirmed_at": "2026-09-12T09:00:00Z",
+      "effective_at": "2026-09-12T09:00:00Z",
+      "financial_status": "no-financial-effect",
+      "issue_record_ids": [],
+      "next_owner": "Finance",
+      "original_request_ids": [],
+      "permit_id": "P122",
+      "permit_revision": 1,
+      "reason": "Cancellation confirmed; Finance resolution separately required",
+      "requested_at": "2026-09-10T09:00:00Z",
+      "status": "confirmed",
+      "target_type": "trip",
+      "trip_id": "T122",
+      "trip_revision": 1
+    },
+    {
+      "admitted_cancellation_event_ids": [
         "TC018-requested"
       ],
       "affected_claim_ids": [],
@@ -45,61 +93,9 @@
       "target_type": "trip",
       "trip_id": "T19",
       "trip_revision": 1
-    },
-    {
-      "admitted_cancellation_event_ids": [
-        "TC121-requested"
-      ],
-      "affected_claim_ids": [
-        "C121"
-      ],
-      "cancellation_id": "TC121",
-      "confirmed_at": null,
-      "effective_at": null,
-      "financial_status": "unresolved",
-      "issue_record_ids": [],
-      "next_owner": "Travel Administration",
-      "original_request_ids": [
-        "REQ-C121"
-      ],
-      "permit_id": "P121",
-      "permit_revision": 1,
-      "reason": "Initiation recorded; no Finance reversal inferred",
-      "requested_at": "2026-09-10T10:00:00Z",
-      "status": "requested",
-      "target_type": "permit",
-      "trip_id": "T121",
-      "trip_revision": 1
-    },
-    {
-      "admitted_cancellation_event_ids": [
-        "TC122-requested"
-      ],
-      "affected_claim_ids": [],
-      "cancellation_id": "TC122",
-      "confirmed_at": null,
-      "effective_at": null,
-      "financial_status": "unresolved",
-      "issue_record_ids": [],
-      "next_owner": "Travel Administration",
-      "original_request_ids": [],
-      "permit_id": "P122",
-      "permit_revision": 1,
-      "reason": "Initiation recorded; no Finance reversal inferred",
-      "requested_at": "2026-09-10T09:00:00Z",
-      "status": "requested",
-      "target_type": "trip",
-      "trip_id": "T122",
-      "trip_revision": 1
     }
   ],
   "issues": [
-    {
-      "owner": "Source owner",
-      "reason": "Repeated event delivery; event ignored",
-      "record_id": "F-C01-1",
-      "resolution_needed": "Confirm harmless replay or investigate conflict"
-    },
     {
       "owner": "Travel Administration",
       "reason": "Orphan confirmation without initiation",
@@ -113,16 +109,10 @@
       "resolution_needed": "Provide original initiation"
     },
     {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC121",
-      "resolution_needed": "Provide original initiation"
-    },
-    {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC122",
-      "resolution_needed": "Provide original initiation"
+      "owner": "Source owner",
+      "reason": "Repeated event delivery; event ignored",
+      "record_id": "F-C01-1",
+      "resolution_needed": "Confirm harmless replay or investigate conflict"
     },
     {
       "owner": "Source owner",
@@ -174,9 +164,21 @@
     },
     {
       "owner": "Finance",
+      "reason": "Confirmed cancellation affects claimed trip/permit",
+      "record_id": "C121",
+      "resolution_needed": "Resolve retained, refunded or recoverable cost against cancellation"
+    },
+    {
+      "owner": "Finance",
       "reason": "Finance net settlement is not equal to current entitlement",
       "record_id": "C121",
       "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
+    },
+    {
+      "owner": "Finance",
+      "reason": "Confirmed cancelled trip has observed paid reimbursement",
+      "record_id": "C121",
+      "resolution_needed": "Determine recovery/refund; do not reverse automatically"
     },
     {
       "owner": "Finance",

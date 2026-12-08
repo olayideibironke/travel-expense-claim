@@ -4761,27 +4761,6 @@
     },
     {
       "arrival_batch": 1,
-      "id": "D-C09-2-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 58",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C09-2-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 59",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C09-2-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 60",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "D-C10-1-permit-administration-1",
       "kind": "review",
       "locator": "'Review ledger'!row 33",
@@ -5125,27 +5104,6 @@
     },
     {
       "arrival_batch": 1,
-      "id": "D-C12-2-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 67",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C12-2-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 68",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C12-2-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 69",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "D-C120-1-claim-administration-1",
       "kind": "review",
       "locator": "'Review ledger'!row 296",
@@ -5198,27 +5156,6 @@
       "id": "D-C121-1-permit-supervisor-1",
       "kind": "review",
       "locator": "'Review ledger'!row 300",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C121-2-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 307",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C121-2-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 308",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C121-2-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 309",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -5342,48 +5279,6 @@
     },
     {
       "arrival_batch": 1,
-      "id": "D-C19-2-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 61",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-2-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 62",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-2-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 63",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-3-claim-administration-4",
-      "kind": "review",
-      "locator": "'Review ledger'!row 310",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-3-claim-budget_owner-4",
-      "kind": "review",
-      "locator": "'Review ledger'!row 311",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C19-3-claim-supervisor-4",
-      "kind": "review",
-      "locator": "'Review ledger'!row 312",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "D-C20-1-claim-administration-1",
       "kind": "review",
       "locator": "'Review ledger'!row 53",
@@ -5415,27 +5310,6 @@
       "id": "D-C21-1-claim-budget_owner-1",
       "kind": "review",
       "locator": "'Review ledger'!row 57",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C24-1-claim-administration-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 64",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C24-1-claim-budget_owner-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 65",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "D-C24-1-claim-supervisor-3",
-      "kind": "review",
-      "locator": "'Review ledger'!row 66",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6721,23 +6595,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C01-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 6",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C01-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 33",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C02-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 7",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6749,23 +6609,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C03-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 8",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C03-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 35",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C04-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 9",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6777,23 +6623,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C05-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 10",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C05-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 37",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C06-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 11",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6805,37 +6637,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C07-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 12",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C07-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 39",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C09-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 29",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C09-accepted",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 46",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C100-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 196",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6847,23 +6651,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C101-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 198",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C101-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 197",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C102-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 200",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6875,23 +6665,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C103-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 202",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C103-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 201",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C104-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 204",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6903,23 +6679,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C105-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 206",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C105-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 205",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C106-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 208",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6931,23 +6693,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C107-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 210",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C107-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 209",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C108-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 212",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6959,23 +6707,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C109-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 214",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C109-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 213",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C11-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 13",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -6987,23 +6721,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C110-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 216",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C110-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 215",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C111-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 218",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7015,44 +6735,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C115-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 220",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C115-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 219",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C12-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 32",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C12-accepted",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 47",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C120-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 222",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C120-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 223",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7064,58 +6749,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C121-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 225",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C121-accepted",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 224",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C16-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 14",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C16-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 15",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C16-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 41",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C17-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 16",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C17-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 17",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C17-3",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 18",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7127,58 +6763,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C18-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 19",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C18-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 20",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C18-3",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 21",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C18-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 43",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C19-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 22",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C19-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 23",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C19-3",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 24",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C19-4",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 25",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7190,51 +6777,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C20-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 26",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C20-2",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 27",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C20-3",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 28",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C20-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 45",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C24-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 30",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C24-accepted",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 48",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C27-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 50",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7246,23 +6791,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C28-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 52",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C28-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 51",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C29-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 54",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7274,23 +6805,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C30-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 56",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C30-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 55",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C31-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 58",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7302,23 +6819,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C32-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 60",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C32-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 59",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C33-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 62",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7330,23 +6833,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C34-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 64",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C34-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 63",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C35-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 66",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7358,23 +6847,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C36-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 68",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C36-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 67",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C37-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 70",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7386,23 +6861,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C38-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 72",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C38-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 71",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C39-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 74",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7414,23 +6875,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C40-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 76",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C40-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 75",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C41-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 78",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7442,23 +6889,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C42-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 80",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C42-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 79",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C43-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 82",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7470,23 +6903,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C44-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 84",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C44-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 83",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C45-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 86",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7498,23 +6917,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C46-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 88",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C46-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 87",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C47-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 90",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7526,23 +6931,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C48-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 92",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C48-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 91",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C49-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 94",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7554,23 +6945,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C50-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 96",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C50-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 95",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C51-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 98",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7582,23 +6959,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C52-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 100",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C52-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 99",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C53-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 102",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7610,23 +6973,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C54-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 104",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C54-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 103",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C55-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 106",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7638,23 +6987,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C56-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 108",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C56-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 107",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C57-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 110",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7666,23 +7001,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C58-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 112",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C58-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 111",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C59-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 114",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7694,23 +7015,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C60-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 116",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C60-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 115",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C61-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 118",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7722,23 +7029,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C62-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 120",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C62-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 119",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C63-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 122",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7750,23 +7043,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C64-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 124",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C64-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 123",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C65-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 126",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7778,23 +7057,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C66-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 128",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C66-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 127",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C67-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 130",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7806,23 +7071,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C68-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 132",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C68-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 131",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C69-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 134",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7834,23 +7085,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C70-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 136",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C70-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 135",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C71-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 138",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7862,23 +7099,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C72-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 140",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C72-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 139",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C73-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 142",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7890,23 +7113,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C74-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 144",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C74-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 143",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C75-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 146",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7918,23 +7127,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C76-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 148",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C76-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 147",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C77-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 150",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7946,23 +7141,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C78-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 152",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C78-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 151",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C79-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 154",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -7974,23 +7155,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C80-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 156",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C80-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 155",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C81-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 158",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8002,23 +7169,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C82-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 160",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C82-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 159",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C83-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 162",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8030,23 +7183,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C84-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 164",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C84-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 163",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C85-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 166",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8058,23 +7197,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C86-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 168",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C86-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 167",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C87-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 170",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8086,23 +7211,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C88-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 172",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C88-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 171",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C89-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 174",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8114,23 +7225,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C90-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 176",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C90-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 175",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C91-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 178",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8142,23 +7239,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C92-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 180",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C92-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 179",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C93-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 182",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8170,23 +7253,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C94-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 184",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C94-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 183",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C95-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 186",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8198,23 +7267,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C96-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 188",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C96-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 187",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C97-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 190",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8226,23 +7281,9 @@
     },
     {
       "arrival_batch": 1,
-      "id": "F-C98-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 192",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "F-C98-accepted",
       "kind": "finance",
       "locator": "'Finance activity'!row 191",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "F-C99-1",
-      "kind": "finance",
-      "locator": "'Finance activity'!row 194",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8254,41 +7295,6 @@
     },
     {
       "arrival_batch": 1,
-      "id": "TC018-confirmed",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 11",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC018-requested",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 10",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC019-confirmed",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 13",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC019-requested",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 12",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
-      "id": "TC121-confirmed",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 9",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "TC121-requested",
       "kind": "cancellation",
       "locator": "'Travel cancellations'!row 8",
@@ -8296,16 +7302,737 @@
     },
     {
       "arrival_batch": 1,
-      "id": "TC122-confirmed",
-      "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 7",
-      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
-    },
-    {
-      "arrival_batch": 1,
       "id": "TC122-requested",
       "kind": "cancellation",
       "locator": "'Travel cancellations'!row 6",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C01-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 6",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C02-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 7",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C03-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 8",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C04-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 9",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C05-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 10",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C06-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 11",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C07-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 12",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C100-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 196",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C101-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 198",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C102-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 200",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C103-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 202",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C104-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 204",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C105-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 206",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C106-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 208",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C107-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 210",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C108-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 212",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C109-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 214",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C11-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 13",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C110-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 216",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C111-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 218",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C115-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 220",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C120-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 222",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C16-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 14",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C17-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 16",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C18-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 19",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C19-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 22",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C20-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 26",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C27-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 50",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C28-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 52",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C29-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 54",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C30-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 56",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C31-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 58",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C32-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 60",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C33-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 62",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C34-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 64",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C35-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 66",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C36-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 68",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C37-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 70",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C38-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 72",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C39-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 74",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C40-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 76",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C41-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 78",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C42-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 80",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C43-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 82",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C44-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 84",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C45-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 86",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C46-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 88",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C47-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 90",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C48-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 92",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C49-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 94",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C50-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 96",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C51-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 98",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C52-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 100",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C53-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 102",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C54-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 104",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C55-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 106",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C56-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 108",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C57-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 110",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C58-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 112",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C59-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 114",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C60-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 116",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C61-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 118",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C62-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 120",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C63-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 122",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C64-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 124",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C65-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 126",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C66-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 128",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C67-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 130",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C68-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 132",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C69-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 134",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C70-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 136",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C71-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 138",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C72-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 140",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C73-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 142",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C74-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 144",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C75-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 146",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C76-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 148",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C77-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 150",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C78-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 152",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C79-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 154",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C80-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 156",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C81-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 158",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C82-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 160",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C83-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 162",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C84-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 164",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C85-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 166",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C86-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 168",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C87-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 170",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C88-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 172",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C89-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 174",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C90-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 176",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C91-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 178",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C92-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 180",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C93-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 182",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C94-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 184",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C95-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 186",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C96-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 188",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C97-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 190",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C98-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 192",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "F-C99-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 194",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "TC018-confirmed",
+      "kind": "cancellation",
+      "locator": "'Travel cancellations'!row 11",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "TC018-requested",
+      "kind": "cancellation",
+      "locator": "'Travel cancellations'!row 10",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "TC121-confirmed",
+      "kind": "cancellation",
+      "locator": "'Travel cancellations'!row 9",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 2,
+      "id": "TC122-confirmed",
+      "kind": "cancellation",
+      "locator": "'Travel cancellations'!row 7",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8351,11 +8078,284 @@
       "source_id": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP"
     },
     {
+      "arrival_batch": 3,
+      "id": "D-C09-2-claim-administration-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 58",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C09-2-claim-budget_owner-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 59",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C09-2-claim-supervisor-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 60",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C12-2-claim-administration-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 67",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C12-2-claim-budget_owner-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 68",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C12-2-claim-supervisor-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 69",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C121-2-claim-administration-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 307",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C121-2-claim-budget_owner-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 308",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C121-2-claim-supervisor-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 309",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C19-2-claim-administration-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 61",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C19-2-claim-budget_owner-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 62",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C19-2-claim-supervisor-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 63",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C24-1-claim-administration-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 64",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C24-1-claim-budget_owner-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 65",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "D-C24-1-claim-supervisor-3",
+      "kind": "review",
+      "locator": "'Review ledger'!row 66",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C09-accepted",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 46",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C12-accepted",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 47",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C120-2",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 223",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C121-accepted",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 224",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C16-2",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 15",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C17-2",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 17",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C18-2",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 20",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C19-2",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 23",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C20-2",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 27",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "F-C24-accepted",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 48",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "TC019-confirmed",
+      "kind": "cancellation",
+      "locator": "'Travel cancellations'!row 13",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 3,
+      "id": "TC019-requested",
+      "kind": "cancellation",
+      "locator": "'Travel cancellations'!row 12",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
       "arrival_batch": 4,
       "id": "CLAIM-C19-v3",
       "kind": "claim",
       "locator": "PDF page 7",
       "source_id": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "D-C19-3-claim-administration-4",
+      "kind": "review",
+      "locator": "'Review ledger'!row 310",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "D-C19-3-claim-budget_owner-4",
+      "kind": "review",
+      "locator": "'Review ledger'!row 311",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "D-C19-3-claim-supervisor-4",
+      "kind": "review",
+      "locator": "'Review ledger'!row 312",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C09-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 29",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C12-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 32",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C121-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 225",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C17-3",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 18",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C18-3",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 21",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C19-3",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 24",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C19-4",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 25",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C20-3",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 28",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
+    },
+    {
+      "arrival_batch": 4,
+      "id": "F-C24-1",
+      "kind": "finance",
+      "locator": "'Finance activity'!row 30",
+      "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     }
   ]
 }
