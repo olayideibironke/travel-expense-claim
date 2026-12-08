@@ -1,0 +1,1574 @@
+{
+  "batch_views": [
+    {
+      "batch_id": "batch-01-initial-claims",
+      "open_task_count": 18,
+      "opened": [
+        {
+          "claim_id": "C117",
+          "cost_id": "COST-117-1",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Source evidence for cost eligibility",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Travel Administration / Finance",
+          "reason": "Unknown category requires Finance decision",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C117-v1",
+            "REC-R-COST-117-1",
+            "M-COST-117-1"
+          ],
+          "state": "open",
+          "task_id": "EVID-060db79fa9fbee4a"
+        },
+        {
+          "claim_id": "C116",
+          "cost_id": "COST-116-1",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Applicable destination cap",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing matching destination/day/night Finance cap",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C116-v1",
+            "REC-R-COST-116-1",
+            "M-COST-116-1"
+          ],
+          "state": "open",
+          "task_id": "EVID-3348a2c34cdfe270"
+        },
+        {
+          "claim_id": "C08",
+          "cost_id": "COST-08",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Receipt and merchant settlement evidence",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Employee / Finance",
+          "reason": "Requires matching itemized receipt and settled merchant transaction",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C08-v1"
+          ],
+          "state": "open",
+          "task_id": "EVID-63d68867edf389c9"
+        },
+        {
+          "claim_id": "C23",
+          "cost_id": "COST-23",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Applicable destination cap",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing matching destination/day/night Finance cap",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C23-v1",
+            "REC-R-COST-23",
+            "M-COST-23"
+          ],
+          "state": "open",
+          "task_id": "EVID-8cb9e0957165a526"
+        },
+        {
+          "claim_id": "C116",
+          "cost_id": "COST-116-2",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Finance FX rate",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing exact Finance FX rate at settled merchant payment date",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C116-v1",
+            "REC-R-COST-116-2",
+            "M-COST-116-2"
+          ],
+          "state": "open",
+          "task_id": "EVID-b7e99903d5384ff5"
+        },
+        {
+          "claim_id": "C114",
+          "cost_id": "COST-114-2",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Receipt and merchant settlement evidence",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Employee / Finance",
+          "reason": "Requires matching itemized receipt and settled merchant transaction",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C114-v1"
+          ],
+          "state": "open",
+          "task_id": "EVID-ead51af719022da6"
+        },
+        {
+          "claim_id": "C22",
+          "cost_id": "COST-22",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Finance FX rate",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing exact Finance FX rate at settled merchant payment date",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C22-v1",
+            "REC-R-COST-22",
+            "M-COST-22"
+          ],
+          "state": "open",
+          "task_id": "EVID-f9692e1b4cba1490"
+        },
+        {
+          "claim_id": "C112",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-188a091ede8e0e94"
+        },
+        {
+          "claim_id": "C113",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-1acc5c73e6dd25c2"
+        },
+        {
+          "claim_id": "C26",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-303cab870d2043f3"
+        },
+        {
+          "claim_id": "C118",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-6120319ebabb3047"
+        },
+        {
+          "claim_id": "C09",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
+          "revision": 1,
+          "source_ids": [
+            "D-C09-1-claim-administration-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-6b41b1b19164e2a6"
+        },
+        {
+          "claim_id": "C12",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-8a396c218cf41fd8"
+        },
+        {
+          "claim_id": "C15",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-8d206e59a96c40a4"
+        },
+        {
+          "claim_id": "C25",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-a6cb2e8b5816885f"
+        },
+        {
+          "claim_id": "C10",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-dee9ef0ea4f2b5de"
+        },
+        {
+          "claim_id": "C119",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C119-1-claim-administration-1",
+            "D-C119-1-claim-budget_owner-1",
+            "D-C119-1-claim-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-ee2bc0f9d10328e7"
+        },
+        {
+          "claim_id": "C21",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
+          "revision": 1,
+          "source_ids": [
+            "D-C21-1-claim-administration-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-f5ecf42d39586e31"
+        }
+      ],
+      "resolved": [],
+      "scope": "Independent tasks may close while other costs on the same claim remain open.",
+      "stage": 1,
+      "still_open": []
+    },
+    {
+      "batch_id": "batch-02-finance-and-cancellations",
+      "open_task_count": 23,
+      "opened": [
+        {
+          "claim_id": "C16",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C16-1-claim-administration-1",
+            "D-C16-1-claim-budget_owner-1",
+            "D-C16-1-claim-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-05c0d483889f2637"
+        },
+        {
+          "claim_id": "C20",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C20-1-claim-administration-1",
+            "D-C20-1-claim-budget_owner-1",
+            "D-C20-1-claim-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-2160943c35299269"
+        },
+        {
+          "claim_id": "C120",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C120-1-claim-administration-1",
+            "D-C120-1-claim-budget_owner-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-3fca578057435a50"
+        },
+        {
+          "claim_id": "C18",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C18-1-claim-administration-1",
+            "D-C18-1-claim-budget_owner-1",
+            "D-C18-1-claim-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-b7de8c5d928282cb"
+        },
+        {
+          "claim_id": "C121",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C121-1-claim-administration-1",
+            "D-C121-1-claim-budget_owner-1",
+            "D-C121-1-claim-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-c7e6651a8370889a"
+        }
+      ],
+      "resolved": [],
+      "scope": "Independent tasks may close while other costs on the same claim remain open.",
+      "stage": 2,
+      "still_open": [
+        {
+          "claim_id": "C117",
+          "cost_id": "COST-117-1",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Source evidence for cost eligibility",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Travel Administration / Finance",
+          "reason": "Unknown category requires Finance decision",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C117-v1",
+            "REC-R-COST-117-1",
+            "M-COST-117-1"
+          ],
+          "state": "open",
+          "task_id": "EVID-060db79fa9fbee4a"
+        },
+        {
+          "claim_id": "C116",
+          "cost_id": "COST-116-1",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Applicable destination cap",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing matching destination/day/night Finance cap",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C116-v1",
+            "REC-R-COST-116-1",
+            "M-COST-116-1"
+          ],
+          "state": "open",
+          "task_id": "EVID-3348a2c34cdfe270"
+        },
+        {
+          "claim_id": "C08",
+          "cost_id": "COST-08",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Receipt and merchant settlement evidence",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Employee / Finance",
+          "reason": "Requires matching itemized receipt and settled merchant transaction",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C08-v1"
+          ],
+          "state": "open",
+          "task_id": "EVID-63d68867edf389c9"
+        },
+        {
+          "claim_id": "C23",
+          "cost_id": "COST-23",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Applicable destination cap",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing matching destination/day/night Finance cap",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C23-v1",
+            "REC-R-COST-23",
+            "M-COST-23"
+          ],
+          "state": "open",
+          "task_id": "EVID-8cb9e0957165a526"
+        },
+        {
+          "claim_id": "C116",
+          "cost_id": "COST-116-2",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Finance FX rate",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing exact Finance FX rate at settled merchant payment date",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C116-v1",
+            "REC-R-COST-116-2",
+            "M-COST-116-2"
+          ],
+          "state": "open",
+          "task_id": "EVID-b7e99903d5384ff5"
+        },
+        {
+          "claim_id": "C114",
+          "cost_id": "COST-114-2",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Receipt and merchant settlement evidence",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Employee / Finance",
+          "reason": "Requires matching itemized receipt and settled merchant transaction",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C114-v1"
+          ],
+          "state": "open",
+          "task_id": "EVID-ead51af719022da6"
+        },
+        {
+          "claim_id": "C22",
+          "cost_id": "COST-22",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Finance FX rate",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing exact Finance FX rate at settled merchant payment date",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C22-v1",
+            "REC-R-COST-22",
+            "M-COST-22"
+          ],
+          "state": "open",
+          "task_id": "EVID-f9692e1b4cba1490"
+        },
+        {
+          "claim_id": "C112",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-188a091ede8e0e94"
+        },
+        {
+          "claim_id": "C113",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-1acc5c73e6dd25c2"
+        },
+        {
+          "claim_id": "C26",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-303cab870d2043f3"
+        },
+        {
+          "claim_id": "C118",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-6120319ebabb3047"
+        },
+        {
+          "claim_id": "C09",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
+          "revision": 1,
+          "source_ids": [
+            "D-C09-1-claim-administration-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-6b41b1b19164e2a6"
+        },
+        {
+          "claim_id": "C12",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-8a396c218cf41fd8"
+        },
+        {
+          "claim_id": "C15",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-8d206e59a96c40a4"
+        },
+        {
+          "claim_id": "C25",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-a6cb2e8b5816885f"
+        },
+        {
+          "claim_id": "C10",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-dee9ef0ea4f2b5de"
+        },
+        {
+          "claim_id": "C119",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C119-1-claim-administration-1",
+            "D-C119-1-claim-budget_owner-1",
+            "D-C119-1-claim-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-ee2bc0f9d10328e7"
+        },
+        {
+          "claim_id": "C21",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
+          "revision": 1,
+          "source_ids": [
+            "D-C21-1-claim-administration-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-f5ecf42d39586e31"
+        }
+      ]
+    },
+    {
+      "batch_id": "batch-03-claim-revisions",
+      "open_task_count": 19,
+      "opened": [
+        {
+          "claim_id": "C19",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 2,
+          "source_ids": [
+            "D-C19-2-claim-administration-3",
+            "D-C19-2-claim-budget_owner-3",
+            "D-C19-2-claim-supervisor-3"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-6286230815e1eb39"
+        }
+      ],
+      "resolved": [
+        {
+          "claim_id": "C16",
+          "closed_in_batch": "batch-03-claim-revisions",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C16-1-claim-administration-1",
+            "D-C16-1-claim-budget_owner-1",
+            "D-C16-1-claim-supervisor-1"
+          ],
+          "state": "resolved-by-subsequent-evidence",
+          "task_id": "REVIEW-05c0d483889f2637"
+        },
+        {
+          "claim_id": "C20",
+          "closed_in_batch": "batch-03-claim-revisions",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C20-1-claim-administration-1",
+            "D-C20-1-claim-budget_owner-1",
+            "D-C20-1-claim-supervisor-1"
+          ],
+          "state": "resolved-by-subsequent-evidence",
+          "task_id": "REVIEW-2160943c35299269"
+        },
+        {
+          "claim_id": "C120",
+          "closed_in_batch": "batch-03-claim-revisions",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C120-1-claim-administration-1",
+            "D-C120-1-claim-budget_owner-supervisor-1"
+          ],
+          "state": "resolved-by-subsequent-evidence",
+          "task_id": "REVIEW-3fca578057435a50"
+        },
+        {
+          "claim_id": "C09",
+          "closed_in_batch": "batch-03-claim-revisions",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
+          "revision": 1,
+          "source_ids": [
+            "D-C09-1-claim-administration-1"
+          ],
+          "state": "resolved-by-subsequent-evidence",
+          "task_id": "REVIEW-6b41b1b19164e2a6"
+        },
+        {
+          "claim_id": "C12",
+          "closed_in_batch": "batch-03-claim-revisions",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "resolved-by-subsequent-evidence",
+          "task_id": "REVIEW-8a396c218cf41fd8"
+        }
+      ],
+      "scope": "Independent tasks may close while other costs on the same claim remain open.",
+      "stage": 3,
+      "still_open": [
+        {
+          "claim_id": "C117",
+          "cost_id": "COST-117-1",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Source evidence for cost eligibility",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Travel Administration / Finance",
+          "reason": "Unknown category requires Finance decision",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C117-v1",
+            "REC-R-COST-117-1",
+            "M-COST-117-1"
+          ],
+          "state": "open",
+          "task_id": "EVID-060db79fa9fbee4a"
+        },
+        {
+          "claim_id": "C116",
+          "cost_id": "COST-116-1",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Applicable destination cap",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing matching destination/day/night Finance cap",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C116-v1",
+            "REC-R-COST-116-1",
+            "M-COST-116-1"
+          ],
+          "state": "open",
+          "task_id": "EVID-3348a2c34cdfe270"
+        },
+        {
+          "claim_id": "C08",
+          "cost_id": "COST-08",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Receipt and merchant settlement evidence",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Employee / Finance",
+          "reason": "Requires matching itemized receipt and settled merchant transaction",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C08-v1"
+          ],
+          "state": "open",
+          "task_id": "EVID-63d68867edf389c9"
+        },
+        {
+          "claim_id": "C23",
+          "cost_id": "COST-23",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Applicable destination cap",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing matching destination/day/night Finance cap",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C23-v1",
+            "REC-R-COST-23",
+            "M-COST-23"
+          ],
+          "state": "open",
+          "task_id": "EVID-8cb9e0957165a526"
+        },
+        {
+          "claim_id": "C116",
+          "cost_id": "COST-116-2",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Finance FX rate",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing exact Finance FX rate at settled merchant payment date",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C116-v1",
+            "REC-R-COST-116-2",
+            "M-COST-116-2"
+          ],
+          "state": "open",
+          "task_id": "EVID-b7e99903d5384ff5"
+        },
+        {
+          "claim_id": "C114",
+          "cost_id": "COST-114-2",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Receipt and merchant settlement evidence",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Employee / Finance",
+          "reason": "Requires matching itemized receipt and settled merchant transaction",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C114-v1"
+          ],
+          "state": "open",
+          "task_id": "EVID-ead51af719022da6"
+        },
+        {
+          "claim_id": "C22",
+          "cost_id": "COST-22",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Finance FX rate",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing exact Finance FX rate at settled merchant payment date",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C22-v1",
+            "REC-R-COST-22",
+            "M-COST-22"
+          ],
+          "state": "open",
+          "task_id": "EVID-f9692e1b4cba1490"
+        },
+        {
+          "claim_id": "C112",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-188a091ede8e0e94"
+        },
+        {
+          "claim_id": "C113",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-1acc5c73e6dd25c2"
+        },
+        {
+          "claim_id": "C26",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-303cab870d2043f3"
+        },
+        {
+          "claim_id": "C118",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-6120319ebabb3047"
+        },
+        {
+          "claim_id": "C15",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-8d206e59a96c40a4"
+        },
+        {
+          "claim_id": "C25",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-a6cb2e8b5816885f"
+        },
+        {
+          "claim_id": "C18",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 2,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-b7de8c5d928282cb"
+        },
+        {
+          "claim_id": "C121",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 2,
+          "source_ids": [
+            "D-C121-2-claim-administration-3",
+            "D-C121-2-claim-budget_owner-3",
+            "D-C121-2-claim-supervisor-3"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-c7e6651a8370889a"
+        },
+        {
+          "claim_id": "C10",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-dee9ef0ea4f2b5de"
+        },
+        {
+          "claim_id": "C119",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C119-1-claim-administration-1",
+            "D-C119-1-claim-budget_owner-1",
+            "D-C119-1-claim-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-ee2bc0f9d10328e7"
+        },
+        {
+          "claim_id": "C21",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
+          "revision": 1,
+          "source_ids": [
+            "D-C21-1-claim-administration-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-f5ecf42d39586e31"
+        }
+      ]
+    },
+    {
+      "batch_id": "batch-04-final-resolutions",
+      "open_task_count": 17,
+      "opened": [],
+      "resolved": [
+        {
+          "claim_id": "C19",
+          "closed_in_batch": "batch-04-final-resolutions",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 2,
+          "source_ids": [
+            "D-C19-2-claim-administration-3",
+            "D-C19-2-claim-budget_owner-3",
+            "D-C19-2-claim-supervisor-3"
+          ],
+          "state": "resolved-by-subsequent-evidence",
+          "task_id": "REVIEW-6286230815e1eb39"
+        },
+        {
+          "claim_id": "C121",
+          "closed_in_batch": "batch-04-final-resolutions",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 2,
+          "source_ids": [
+            "D-C121-2-claim-administration-3",
+            "D-C121-2-claim-budget_owner-3",
+            "D-C121-2-claim-supervisor-3"
+          ],
+          "state": "resolved-by-subsequent-evidence",
+          "task_id": "REVIEW-c7e6651a8370889a"
+        }
+      ],
+      "scope": "Independent tasks may close while other costs on the same claim remain open.",
+      "stage": 4,
+      "still_open": [
+        {
+          "claim_id": "C117",
+          "cost_id": "COST-117-1",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Source evidence for cost eligibility",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Travel Administration / Finance",
+          "reason": "Unknown category requires Finance decision",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C117-v1",
+            "REC-R-COST-117-1",
+            "M-COST-117-1"
+          ],
+          "state": "open",
+          "task_id": "EVID-060db79fa9fbee4a"
+        },
+        {
+          "claim_id": "C116",
+          "cost_id": "COST-116-1",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Applicable destination cap",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing matching destination/day/night Finance cap",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C116-v1",
+            "REC-R-COST-116-1",
+            "M-COST-116-1"
+          ],
+          "state": "open",
+          "task_id": "EVID-3348a2c34cdfe270"
+        },
+        {
+          "claim_id": "C08",
+          "cost_id": "COST-08",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Receipt and merchant settlement evidence",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Employee / Finance",
+          "reason": "Requires matching itemized receipt and settled merchant transaction",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C08-v1"
+          ],
+          "state": "open",
+          "task_id": "EVID-63d68867edf389c9"
+        },
+        {
+          "claim_id": "C23",
+          "cost_id": "COST-23",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Applicable destination cap",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing matching destination/day/night Finance cap",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C23-v1",
+            "REC-R-COST-23",
+            "M-COST-23"
+          ],
+          "state": "open",
+          "task_id": "EVID-8cb9e0957165a526"
+        },
+        {
+          "claim_id": "C116",
+          "cost_id": "COST-116-2",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Finance FX rate",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing exact Finance FX rate at settled merchant payment date",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C116-v1",
+            "REC-R-COST-116-2",
+            "M-COST-116-2"
+          ],
+          "state": "open",
+          "task_id": "EVID-b7e99903d5384ff5"
+        },
+        {
+          "claim_id": "C114",
+          "cost_id": "COST-114-2",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Receipt and merchant settlement evidence",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Employee / Finance",
+          "reason": "Requires matching itemized receipt and settled merchant transaction",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C114-v1"
+          ],
+          "state": "open",
+          "task_id": "EVID-ead51af719022da6"
+        },
+        {
+          "claim_id": "C22",
+          "cost_id": "COST-22",
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Finance FX rate",
+          "note": "This is an internal proposed task, not a message sent to an employee.",
+          "owner": "Finance",
+          "reason": "Missing exact Finance FX rate at settled merchant payment date",
+          "revision": 1,
+          "source_ids": [
+            "CLAIM-C22-v1",
+            "REC-R-COST-22",
+            "M-COST-22"
+          ],
+          "state": "open",
+          "task_id": "EVID-f9692e1b4cba1490"
+        },
+        {
+          "claim_id": "C112",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-188a091ede8e0e94"
+        },
+        {
+          "claim_id": "C113",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-1acc5c73e6dd25c2"
+        },
+        {
+          "claim_id": "C26",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-303cab870d2043f3"
+        },
+        {
+          "claim_id": "C118",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-6120319ebabb3047"
+        },
+        {
+          "claim_id": "C15",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-8d206e59a96c40a4"
+        },
+        {
+          "claim_id": "C25",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-a6cb2e8b5816885f"
+        },
+        {
+          "claim_id": "C18",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 2,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-b7de8c5d928282cb"
+        },
+        {
+          "claim_id": "C10",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Finance",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [],
+          "state": "open",
+          "task_id": "REVIEW-dee9ef0ea4f2b5de"
+        },
+        {
+          "claim_id": "C119",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+          "revision": 1,
+          "source_ids": [
+            "D-C119-1-claim-administration-1",
+            "D-C119-1-claim-budget_owner-1",
+            "D-C119-1-claim-supervisor-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-ee2bc0f9d10328e7"
+        },
+        {
+          "claim_id": "C21",
+          "cost_id": null,
+          "dispatch_status": "not-dispatched",
+          "evidence_needed": "Human review or Finance reconciliation",
+          "note": "Owner to review source events; no approval or payment inferred.",
+          "owner": "Travel Administration",
+          "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
+          "revision": 1,
+          "source_ids": [
+            "D-C21-1-claim-administration-1"
+          ],
+          "state": "open",
+          "task_id": "REVIEW-f5ecf42d39586e31"
+        }
+      ]
+    }
+  ],
+  "current_open_tasks": [
+    {
+      "claim_id": "C08",
+      "cost_id": "COST-08",
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Receipt and merchant settlement evidence",
+      "note": "This is an internal proposed task, not a message sent to an employee.",
+      "owner": "Employee / Finance",
+      "reason": "Requires matching itemized receipt and settled merchant transaction",
+      "revision": 1,
+      "source_ids": [
+        "CLAIM-C08-v1"
+      ],
+      "state": "open",
+      "task_id": "EVID-63d68867edf389c9"
+    },
+    {
+      "claim_id": "C10",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Finance",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 1,
+      "source_ids": [],
+      "state": "open",
+      "task_id": "REVIEW-dee9ef0ea4f2b5de"
+    },
+    {
+      "claim_id": "C112",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Travel Administration",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 1,
+      "source_ids": [],
+      "state": "open",
+      "task_id": "REVIEW-188a091ede8e0e94"
+    },
+    {
+      "claim_id": "C113",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Travel Administration",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 1,
+      "source_ids": [],
+      "state": "open",
+      "task_id": "REVIEW-1acc5c73e6dd25c2"
+    },
+    {
+      "claim_id": "C114",
+      "cost_id": "COST-114-2",
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Receipt and merchant settlement evidence",
+      "note": "This is an internal proposed task, not a message sent to an employee.",
+      "owner": "Employee / Finance",
+      "reason": "Requires matching itemized receipt and settled merchant transaction",
+      "revision": 1,
+      "source_ids": [
+        "CLAIM-C114-v1"
+      ],
+      "state": "open",
+      "task_id": "EVID-ead51af719022da6"
+    },
+    {
+      "claim_id": "C116",
+      "cost_id": "COST-116-1",
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Applicable destination cap",
+      "note": "This is an internal proposed task, not a message sent to an employee.",
+      "owner": "Finance",
+      "reason": "Missing matching destination/day/night Finance cap",
+      "revision": 1,
+      "source_ids": [
+        "CLAIM-C116-v1",
+        "REC-R-COST-116-1",
+        "M-COST-116-1"
+      ],
+      "state": "open",
+      "task_id": "EVID-3348a2c34cdfe270"
+    },
+    {
+      "claim_id": "C116",
+      "cost_id": "COST-116-2",
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Finance FX rate",
+      "note": "This is an internal proposed task, not a message sent to an employee.",
+      "owner": "Finance",
+      "reason": "Missing exact Finance FX rate at settled merchant payment date",
+      "revision": 1,
+      "source_ids": [
+        "CLAIM-C116-v1",
+        "REC-R-COST-116-2",
+        "M-COST-116-2"
+      ],
+      "state": "open",
+      "task_id": "EVID-b7e99903d5384ff5"
+    },
+    {
+      "claim_id": "C117",
+      "cost_id": "COST-117-1",
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Source evidence for cost eligibility",
+      "note": "This is an internal proposed task, not a message sent to an employee.",
+      "owner": "Travel Administration / Finance",
+      "reason": "Unknown category requires Finance decision",
+      "revision": 1,
+      "source_ids": [
+        "CLAIM-C117-v1",
+        "REC-R-COST-117-1",
+        "M-COST-117-1"
+      ],
+      "state": "open",
+      "task_id": "EVID-060db79fa9fbee4a"
+    },
+    {
+      "claim_id": "C118",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Travel Administration",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 1,
+      "source_ids": [],
+      "state": "open",
+      "task_id": "REVIEW-6120319ebabb3047"
+    },
+    {
+      "claim_id": "C119",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Travel Administration",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 1,
+      "source_ids": [
+        "D-C119-1-claim-administration-1",
+        "D-C119-1-claim-budget_owner-1",
+        "D-C119-1-claim-supervisor-1"
+      ],
+      "state": "open",
+      "task_id": "REVIEW-ee2bc0f9d10328e7"
+    },
+    {
+      "claim_id": "C15",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Travel Administration",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 1,
+      "source_ids": [],
+      "state": "open",
+      "task_id": "REVIEW-8d206e59a96c40a4"
+    },
+    {
+      "claim_id": "C18",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Travel Administration",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 2,
+      "source_ids": [],
+      "state": "open",
+      "task_id": "REVIEW-b7de8c5d928282cb"
+    },
+    {
+      "claim_id": "C21",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Travel Administration",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests; reviewer returned: budget-owner",
+      "revision": 1,
+      "source_ids": [
+        "D-C21-1-claim-administration-1"
+      ],
+      "state": "open",
+      "task_id": "REVIEW-f5ecf42d39586e31"
+    },
+    {
+      "claim_id": "C22",
+      "cost_id": "COST-22",
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Finance FX rate",
+      "note": "This is an internal proposed task, not a message sent to an employee.",
+      "owner": "Finance",
+      "reason": "Missing exact Finance FX rate at settled merchant payment date",
+      "revision": 1,
+      "source_ids": [
+        "CLAIM-C22-v1",
+        "REC-R-COST-22",
+        "M-COST-22"
+      ],
+      "state": "open",
+      "task_id": "EVID-f9692e1b4cba1490"
+    },
+    {
+      "claim_id": "C23",
+      "cost_id": "COST-23",
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Applicable destination cap",
+      "note": "This is an internal proposed task, not a message sent to an employee.",
+      "owner": "Finance",
+      "reason": "Missing matching destination/day/night Finance cap",
+      "revision": 1,
+      "source_ids": [
+        "CLAIM-C23-v1",
+        "REC-R-COST-23",
+        "M-COST-23"
+      ],
+      "state": "open",
+      "task_id": "EVID-8cb9e0957165a526"
+    },
+    {
+      "claim_id": "C25",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Finance",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 1,
+      "source_ids": [],
+      "state": "open",
+      "task_id": "REVIEW-a6cb2e8b5816885f"
+    },
+    {
+      "claim_id": "C26",
+      "cost_id": null,
+      "dispatch_status": "not-dispatched",
+      "evidence_needed": "Human review or Finance reconciliation",
+      "note": "Owner to review source events; no approval or payment inferred.",
+      "owner": "Travel Administration",
+      "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
+      "revision": 1,
+      "source_ids": [],
+      "state": "open",
+      "task_id": "REVIEW-303cab870d2043f3"
+    }
+  ],
+  "notes": "Task proposals only. Never assume any outreach or financial action was executed.",
+  "run_id": "challenge-d-attempt3-prep"
+}

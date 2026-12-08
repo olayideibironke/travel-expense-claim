@@ -1,0 +1,69 @@
+{
+  "case_clock": null,
+  "case_clock_note": "The current source manifest has no separately declared official case clock; not inferred from execution time.",
+  "parent_run_id": "travel-claim-revision-2026-12",
+  "run_id": "challenge-d-attempt3-prep",
+  "source_version": "POL-2026.2",
+  "sources": [
+    {
+      "error": null,
+      "observed_sha256": "2523486296ed65dc6286ac2ddc89739e6f4ecbb0d0b31311081cbe5d0901a261",
+      "original_drive_id": null,
+      "original_sha256": null,
+      "path": "source-inputs/Alderbridge_Travel_Reimbursement_Policy.pdf",
+      "read_status": "local",
+      "source_id": "policy",
+      "source_version": null
+    },
+    {
+      "error": null,
+      "observed_sha256": "428f87b8547861cf0d17cd9b6c429a0de9fbc495537b4aec0f5a1f20644670c1",
+      "original_drive_id": null,
+      "original_sha256": null,
+      "path": "interviews/project-d-travel-expense-claim-20261125-2207.md",
+      "read_status": "local",
+      "source_id": "interview",
+      "source_version": null
+    },
+    {
+      "error": null,
+      "observed_sha256": "1df357eb18795024c5a3546a3978b52351aaa04169f561bc1b708c78c1d6d560",
+      "original_drive_id": "13sRj6s_kMeP1hsYGstWWmfkb6SCN1YOS",
+      "original_sha256": "b42a28754b1877363e1a25ed4fa1f3865915f44ec9995f7ed15fc9b6eefb08b7",
+      "path": "case-data/initial-claims.json",
+      "read_status": "parsed-normalized-export",
+      "source_id": "initial-claims",
+      "source_version": "b42a28754b1877363e1a25ed4fa1f3865915f44ec9995f7ed15fc9b6eefb08b7"
+    },
+    {
+      "error": null,
+      "observed_sha256": "6495e8c66ffd00b2584383276d3e62865544bb1c7d5936a23432ec0258713b94",
+      "original_drive_id": "16829RwrGrMCK9oq5TnWuytFewGk_8xQP",
+      "original_sha256": "03c15787d18e2928457cd0164b573dc03a3baade0ed26a391ba79c73a568da3b",
+      "path": "case-data/claim-updates.json",
+      "read_status": "parsed-normalized-export",
+      "source_id": "claim-updates",
+      "source_version": "03c15787d18e2928457cd0164b573dc03a3baade0ed26a391ba79c73a568da3b"
+    },
+    {
+      "error": null,
+      "observed_sha256": "703eac74cf3c02c1d21b5979928b2bf623eb7b981935fc6a02ad1e5d17091751",
+      "original_drive_id": "1Ynn1VLH-faRIy91xy95rOWwCBhy5mjjM",
+      "original_sha256": "4c3dc47f187ccc5cdd0112e18afaadd3b6363bbb4d96793205ef8f3d4c06fcc8",
+      "path": "case-data/receipts.json",
+      "read_status": "parsed-normalized-export",
+      "source_id": "receipts",
+      "source_version": "4c3dc47f187ccc5cdd0112e18afaadd3b6363bbb4d96793205ef8f3d4c06fcc8"
+    },
+    {
+      "error": null,
+      "observed_sha256": "935b28f73de8d40985719b4a86784b71886465554880624c132cc62c05521f4c",
+      "original_drive_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg",
+      "original_sha256": null,
+      "path": "case-data/registers.json",
+      "read_status": "parsed-normalized-export",
+      "source_id": "registers",
+      "source_version": "2026-10-22T07:22:12.046Z"
+    }
+  ]
+}
