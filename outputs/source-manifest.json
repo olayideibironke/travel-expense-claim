@@ -4,25 +4,25 @@
       "admitted_record_count": 1042,
       "batch_id": "batch-01-initial-claims",
       "path": "outputs/01-batch-01-initial-claims.json",
-      "sha256": "fe73ad8e6b8eaac4dc7f50caa6a727294b5bd4dff12bd662d2fa0aac3c98a5af"
+      "sha256": "5ebf6f09121805d7f181062ac6321fb1c03145d2ab493a8419c24b139016699f"
     },
     {
       "admitted_record_count": 1146,
       "batch_id": "batch-02-finance-and-cancellations",
       "path": "outputs/02-batch-02-finance-and-cancellations.json",
-      "sha256": "1a100db997994c0961493f743698928638b23a2c55333b561297d98ebb1a5f0e"
+      "sha256": "12c0a7cc9f2753c07927754513ac6b090b197f2389b5c642cafe82d0c4401303"
     },
     {
       "admitted_record_count": 1179,
       "batch_id": "batch-03-claim-revisions",
       "path": "outputs/03-batch-03-claim-revisions.json",
-      "sha256": "fa3ebf2ee454d354bbbae79a71bbaa075ebb0e4c28aa8e38a692114e00cb0521"
+      "sha256": "dd7bf0a2154193fb15209686c55f31f12e7cb52df77a7d65460d54e8ab012196"
     },
     {
       "admitted_record_count": 1192,
       "batch_id": "batch-04-final-resolutions",
       "path": "outputs/04-batch-04-final-resolutions.json",
-      "sha256": "f9ba5b6b866477d43840154df0a887396fef48c036a8e4719c3455672890c9ab"
+      "sha256": "06e2fd9077e15117ba61c6044e2d332e77a6d0102477c90165f8c9428d7b8d67"
     }
   ],
   "generated_by": "src/process_claims.py",
@@ -70,7 +70,7 @@
       "original_sha256": "03c15787d18e2928457cd0164b573dc03a3baade0ed26a391ba79c73a568da3b",
       "original_title": "Project D — Claim Updates.pdf",
       "path": "case-data/claim-updates.json",
-      "sha256": "71baed8287d12d54a260d7b48ed55d7a03c455244b55ebb09e2161aa80b34a83",
+      "sha256": "6495e8c66ffd00b2584383276d3e62865544bb1c7d5936a23432ec0258713b94",
       "source_id": "claim-updates"
     },
     {

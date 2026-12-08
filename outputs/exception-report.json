@@ -11,7 +11,7 @@
       "cancellation_id": "TC121",
       "confirmed_at": "2026-09-12T10:00:00Z",
       "effective_at": "2026-09-12T10:00:00Z",
-      "financial_status": "unresolved",
+      "financial_status": "resolved",
       "issue_record_ids": [],
       "next_owner": "Finance",
       "original_request_ids": [
@@ -50,64 +50,54 @@
     },
     {
       "admitted_cancellation_event_ids": [
-        "TC018-requested"
+        "TC018-requested",
+        "TC018-confirmed"
       ],
       "affected_claim_ids": [],
       "cancellation_id": "TC018",
-      "confirmed_at": null,
-      "effective_at": null,
-      "financial_status": "unresolved",
+      "confirmed_at": "2026-09-12T10:00:00Z",
+      "effective_at": "2026-09-12T10:00:00Z",
+      "financial_status": "no-financial-effect",
       "issue_record_ids": [],
-      "next_owner": "Travel Administration",
+      "next_owner": "Finance",
       "original_request_ids": [],
       "permit_id": null,
       "permit_revision": null,
-      "reason": "Initiation recorded; no Finance reversal inferred",
+      "reason": "Cancellation confirmed; Finance resolution separately required",
       "requested_at": "2026-09-12T09:00:00Z",
-      "status": "requested",
+      "status": "confirmed",
       "target_type": "trip",
       "trip_id": "T18",
       "trip_revision": 1
     },
     {
       "admitted_cancellation_event_ids": [
-        "TC019-requested"
+        "TC019-requested",
+        "TC019-confirmed"
       ],
       "affected_claim_ids": [
         "C19"
       ],
       "cancellation_id": "TC019",
-      "confirmed_at": null,
-      "effective_at": null,
-      "financial_status": "unresolved",
+      "confirmed_at": "2026-09-13T09:00:00Z",
+      "effective_at": "2026-09-13T09:00:00Z",
+      "financial_status": "resolved",
       "issue_record_ids": [],
-      "next_owner": "Travel Administration",
+      "next_owner": "Finance",
       "original_request_ids": [
         "REQ-C19"
       ],
       "permit_id": null,
       "permit_revision": null,
-      "reason": "Initiation recorded; no Finance reversal inferred",
+      "reason": "Cancellation confirmed; Finance resolution separately required",
       "requested_at": "2026-09-13T08:00:00Z",
-      "status": "requested",
+      "status": "confirmed",
       "target_type": "trip",
       "trip_id": "T19",
       "trip_revision": 1
     }
   ],
   "issues": [
-    {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC018",
-      "resolution_needed": "Provide original initiation"
-    },
-    {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC019",
-      "resolution_needed": "Provide original initiation"
-    },
     {
       "owner": "Source owner",
       "reason": "Repeated event delivery; event ignored",
@@ -158,39 +148,9 @@
     },
     {
       "owner": "Finance",
-      "reason": "Finance net settlement is not equal to current entitlement",
-      "record_id": "C12",
-      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Confirmed cancellation affects claimed trip/permit",
-      "record_id": "C121",
-      "resolution_needed": "Resolve retained, refunded or recoverable cost against cancellation"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Finance net settlement is not equal to current entitlement",
-      "record_id": "C121",
-      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Confirmed cancelled trip has observed paid reimbursement",
-      "record_id": "C121",
-      "resolution_needed": "Determine recovery/refund; do not reverse automatically"
-    },
-    {
-      "owner": "Finance",
       "reason": "Observed payment lacks current version approvals",
       "record_id": "C18",
       "resolution_needed": "Investigate payment or secure revised review"
-    },
-    {
-      "owner": "Finance",
-      "reason": "Finance net settlement is not equal to current entitlement",
-      "record_id": "C19",
-      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
     },
     {
       "owner": "Employee / Finance",
@@ -205,12 +165,6 @@
       "resolution_needed": "Resolve each line's exact source evidence and identity"
     },
     {
-      "owner": "Employee / Finance",
-      "reason": "One or more expenses cannot be verified",
-      "record_id": "C24",
-      "resolution_needed": "Resolve each line's exact source evidence and identity"
-    },
-    {
       "owner": "Finance",
       "reason": "International trip lacks proven advance permission",
       "record_id": "C25",
@@ -218,5 +172,5 @@
     }
   ],
   "run_id": "travel-claim-revision-2026-12",
-  "unresolved_claim_count": 21
+  "unresolved_claim_count": 17
 }

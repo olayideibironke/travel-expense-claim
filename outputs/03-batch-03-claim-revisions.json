@@ -1,106 +1,215 @@
 {
   "admitted_event_ids": [
     "F-C01-1",
+    "F-C01-accepted",
     "F-C02-1",
+    "F-C02-accepted",
     "F-C03-1",
+    "F-C03-accepted",
     "F-C04-1",
+    "F-C04-accepted",
     "F-C05-1",
+    "F-C05-accepted",
     "F-C06-1",
+    "F-C06-accepted",
     "F-C07-1",
+    "F-C07-accepted",
+    "F-C09-accepted",
     "F-C100-1",
+    "F-C100-accepted",
     "F-C101-1",
+    "F-C101-accepted",
     "F-C102-1",
+    "F-C102-accepted",
     "F-C103-1",
+    "F-C103-accepted",
     "F-C104-1",
+    "F-C104-accepted",
     "F-C105-1",
+    "F-C105-accepted",
     "F-C106-1",
+    "F-C106-accepted",
     "F-C107-1",
+    "F-C107-accepted",
     "F-C108-1",
+    "F-C108-accepted",
     "F-C109-1",
+    "F-C109-accepted",
     "F-C11-1",
+    "F-C11-accepted",
     "F-C110-1",
+    "F-C110-accepted",
     "F-C111-1",
+    "F-C111-accepted",
     "F-C115-1",
+    "F-C115-accepted",
+    "F-C12-accepted",
     "F-C120-1",
     "F-C120-2",
+    "F-C120-accepted",
+    "F-C121-accepted",
     "F-C16-1",
     "F-C16-2",
+    "F-C16-accepted",
+    "F-C17-1",
+    "F-C17-2",
+    "F-C17-accepted",
+    "F-C18-1",
+    "F-C18-2",
+    "F-C18-accepted",
     "F-C19-1",
+    "F-C19-2",
+    "F-C19-accepted",
     "F-C20-1",
     "F-C20-2",
+    "F-C20-accepted",
+    "F-C24-accepted",
     "F-C27-1",
+    "F-C27-accepted",
     "F-C28-1",
+    "F-C28-accepted",
     "F-C29-1",
+    "F-C29-accepted",
     "F-C30-1",
+    "F-C30-accepted",
     "F-C31-1",
+    "F-C31-accepted",
     "F-C32-1",
+    "F-C32-accepted",
     "F-C33-1",
+    "F-C33-accepted",
     "F-C34-1",
+    "F-C34-accepted",
     "F-C35-1",
+    "F-C35-accepted",
     "F-C36-1",
+    "F-C36-accepted",
     "F-C37-1",
+    "F-C37-accepted",
     "F-C38-1",
+    "F-C38-accepted",
     "F-C39-1",
+    "F-C39-accepted",
     "F-C40-1",
+    "F-C40-accepted",
     "F-C41-1",
+    "F-C41-accepted",
     "F-C42-1",
+    "F-C42-accepted",
     "F-C43-1",
+    "F-C43-accepted",
     "F-C44-1",
+    "F-C44-accepted",
     "F-C45-1",
+    "F-C45-accepted",
     "F-C46-1",
+    "F-C46-accepted",
     "F-C47-1",
+    "F-C47-accepted",
     "F-C48-1",
+    "F-C48-accepted",
     "F-C49-1",
+    "F-C49-accepted",
     "F-C50-1",
+    "F-C50-accepted",
     "F-C51-1",
+    "F-C51-accepted",
     "F-C52-1",
+    "F-C52-accepted",
     "F-C53-1",
+    "F-C53-accepted",
     "F-C54-1",
+    "F-C54-accepted",
     "F-C55-1",
+    "F-C55-accepted",
     "F-C56-1",
+    "F-C56-accepted",
     "F-C57-1",
+    "F-C57-accepted",
     "F-C58-1",
+    "F-C58-accepted",
     "F-C59-1",
+    "F-C59-accepted",
     "F-C60-1",
+    "F-C60-accepted",
     "F-C61-1",
+    "F-C61-accepted",
     "F-C62-1",
+    "F-C62-accepted",
     "F-C63-1",
+    "F-C63-accepted",
     "F-C64-1",
+    "F-C64-accepted",
     "F-C65-1",
+    "F-C65-accepted",
     "F-C66-1",
+    "F-C66-accepted",
     "F-C67-1",
+    "F-C67-accepted",
     "F-C68-1",
+    "F-C68-accepted",
     "F-C69-1",
+    "F-C69-accepted",
     "F-C70-1",
+    "F-C70-accepted",
     "F-C71-1",
+    "F-C71-accepted",
     "F-C72-1",
+    "F-C72-accepted",
     "F-C73-1",
+    "F-C73-accepted",
     "F-C74-1",
+    "F-C74-accepted",
     "F-C75-1",
+    "F-C75-accepted",
     "F-C76-1",
+    "F-C76-accepted",
     "F-C77-1",
+    "F-C77-accepted",
     "F-C78-1",
+    "F-C78-accepted",
     "F-C79-1",
+    "F-C79-accepted",
     "F-C80-1",
+    "F-C80-accepted",
     "F-C81-1",
+    "F-C81-accepted",
     "F-C82-1",
+    "F-C82-accepted",
     "F-C83-1",
+    "F-C83-accepted",
     "F-C84-1",
+    "F-C84-accepted",
     "F-C85-1",
+    "F-C85-accepted",
     "F-C86-1",
+    "F-C86-accepted",
     "F-C87-1",
+    "F-C87-accepted",
     "F-C88-1",
+    "F-C88-accepted",
     "F-C89-1",
+    "F-C89-accepted",
     "F-C90-1",
+    "F-C90-accepted",
     "F-C91-1",
+    "F-C91-accepted",
     "F-C92-1",
+    "F-C92-accepted",
     "F-C93-1",
+    "F-C93-accepted",
     "F-C94-1",
+    "F-C94-accepted",
     "F-C95-1",
+    "F-C95-accepted",
     "F-C96-1",
+    "F-C96-accepted",
     "F-C97-1",
+    "F-C97-accepted",
     "F-C98-1",
-    "F-C99-1"
+    "F-C98-accepted",
+    "F-C99-1",
+    "F-C99-accepted"
   ],
   "batch_id": "batch-03-claim-revisions",
   "claims": [
@@ -178,7 +287,7 @@
         {
           "allowed_cents": null,
           "cost_id": "COST-03",
-          "reason": "Same original expense appears across multiple current claims; Finance must prevent duplicate reimbursement",
+          "reason": "Expense appears in multiple current claims without a verified related-claim reference",
           "source_ids": [
             "CLAIM-C03-v1",
             "REC-R-COST-03",
@@ -1091,8 +1200,8 @@
       "trip_revision": 1
     },
     {
-      "allowed_cents": 0,
-      "balance_cents": 0,
+      "allowed_cents": 7000,
+      "balance_cents": 7000,
       "claim_id": "C12",
       "decision_ids": [
         "D-C12-2-claim-administration-3",
@@ -1101,15 +1210,15 @@
       ],
       "lines": [
         {
-          "allowed_cents": 0,
+          "allowed_cents": 7000,
           "cost_id": "COST-12",
-          "reason": "First submission after the two-calendar-month policy deadline",
+          "reason": "Matched itemized receipt and merchant settlement; limits and FX verified",
           "source_ids": [
             "CLAIM-C12-v2",
             "REC-R-COST-12",
             "M-COST-12"
           ],
-          "status": "excluded"
+          "status": "supported"
         }
       ],
       "next_owner": null,
@@ -1162,8 +1271,8 @@
       "trip_revision": 1
     },
     {
-      "allowed_cents": 3000,
-      "balance_cents": 3000,
+      "allowed_cents": 2000,
+      "balance_cents": 2000,
       "claim_id": "C121",
       "decision_ids": [
         "D-C121-2-claim-administration-3",
@@ -1172,7 +1281,7 @@
       ],
       "lines": [
         {
-          "allowed_cents": 3000,
+          "allowed_cents": 2000,
           "cost_id": "COST-121",
           "reason": "Matched itemized receipt and merchant settlement; limits and FX verified",
           "source_ids": [
@@ -1358,8 +1467,8 @@
       "trip_revision": 1
     },
     {
-      "allowed_cents": 10000,
-      "balance_cents": 0,
+      "allowed_cents": 8000,
+      "balance_cents": -2000,
       "claim_id": "C19",
       "decision_ids": [
         "D-C19-2-claim-administration-3",
@@ -1368,7 +1477,7 @@
       ],
       "lines": [
         {
-          "allowed_cents": 10000,
+          "allowed_cents": 8000,
           "cost_id": "COST-19",
           "reason": "Matched itemized receipt and merchant settlement; limits and FX verified",
           "source_ids": [
@@ -1379,11 +1488,11 @@
           "status": "supported"
         }
       ],
-      "next_owner": null,
+      "next_owner": "Finance",
       "paid_cents": 10000,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 2,
-      "status": "closed-reimbursed",
+      "status": "held",
       "trip_id": "T19",
       "trip_revision": 1
     },
@@ -1498,8 +1607,8 @@
       "trip_revision": 1
     },
     {
-      "allowed_cents": null,
-      "balance_cents": null,
+      "allowed_cents": 5000,
+      "balance_cents": 5000,
       "claim_id": "C24",
       "decision_ids": [
         "D-C24-1-claim-administration-3",
@@ -1508,15 +1617,15 @@
       ],
       "lines": [
         {
-          "allowed_cents": null,
+          "allowed_cents": 0,
           "cost_id": "COST-03",
-          "reason": "Same original expense appears across multiple current claims; Finance must prevent duplicate reimbursement",
+          "reason": "Already claimed under explicitly linked earlier claim; do not reimburse twice",
           "source_ids": [
             "CLAIM-C24-v1",
             "REC-R-COST-03",
             "M-COST-03"
           ],
-          "status": "unresolved"
+          "status": "excluded"
         },
         {
           "allowed_cents": 5000,
@@ -1530,11 +1639,11 @@
           "status": "supported"
         }
       ],
-      "next_owner": "Travel Administration",
+      "next_owner": null,
       "paid_cents": 0,
       "reason": "Confirmed source reconciliation only; approvals and Finance events are separate from requests",
       "revision": 1,
-      "status": "held",
+      "status": "ready",
       "trip_id": "T03",
       "trip_revision": 1
     },
@@ -4611,18 +4720,6 @@
   ],
   "issues": [
     {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC018",
-      "resolution_needed": "Provide original initiation"
-    },
-    {
-      "owner": "Travel Administration",
-      "reason": "Orphan confirmation without initiation",
-      "record_id": "TC019",
-      "resolution_needed": "Provide original initiation"
-    },
-    {
       "owner": "Employee / Finance",
       "reason": "One or more expenses cannot be verified",
       "record_id": "C03",
@@ -4661,8 +4758,20 @@
     {
       "owner": "Finance",
       "reason": "Confirmed cancellation affects claimed trip/permit",
-      "record_id": "C121",
+      "record_id": "C19",
       "resolution_needed": "Resolve retained, refunded or recoverable cost against cancellation"
+    },
+    {
+      "owner": "Finance",
+      "reason": "Finance net settlement is not equal to current entitlement",
+      "record_id": "C19",
+      "resolution_needed": "Reconcile partial payment, adjustment, refund or overpayment"
+    },
+    {
+      "owner": "Finance",
+      "reason": "Confirmed cancelled trip has observed paid reimbursement",
+      "record_id": "C19",
+      "resolution_needed": "Determine recovery/refund; do not reverse automatically"
     },
     {
       "owner": "Employee / Finance",
@@ -4677,12 +4786,6 @@
       "resolution_needed": "Resolve each line's exact source evidence and identity"
     },
     {
-      "owner": "Employee / Finance",
-      "reason": "One or more expenses cannot be verified",
-      "record_id": "C24",
-      "resolution_needed": "Resolve each line's exact source evidence and identity"
-    },
-    {
       "owner": "Finance",
       "reason": "International trip lacks proven advance permission",
       "record_id": "C25",
@@ -4691,7 +4794,7 @@
   ],
   "predecessor": {
     "path": "outputs/02-batch-02-finance-and-cancellations.json",
-    "sha256": "1a100db997994c0961493f743698928638b23a2c55333b561297d98ebb1a5f0e"
+    "sha256": "12c0a7cc9f2753c07927754513ac6b090b197f2389b5c642cafe82d0c4401303"
   },
   "requests": [
     {
@@ -4990,7 +5093,7 @@
       "status": "settled"
     },
     {
-      "amount_cents": 0,
+      "amount_cents": 7000,
       "claim_id": "C12",
       "currency": "EUR",
       "decision_ids": [
@@ -5017,7 +5120,7 @@
       "status": "settled"
     },
     {
-      "amount_cents": 3000,
+      "amount_cents": 2000,
       "claim_id": "C121",
       "currency": "EUR",
       "decision_ids": [
@@ -5059,7 +5162,7 @@
       "status": "accepted"
     },
     {
-      "amount_cents": 10000,
+      "amount_cents": 8000,
       "claim_id": "C19",
       "currency": "EUR",
       "decision_ids": [
@@ -5070,7 +5173,7 @@
       "payee": "EMP-01",
       "request_id": "REQ-C19",
       "revision": 2,
-      "status": "settled"
+      "status": "held"
     },
     {
       "amount_cents": 10000,
@@ -5085,6 +5188,20 @@
       "request_id": "REQ-C20",
       "revision": 1,
       "status": "settled"
+    },
+    {
+      "amount_cents": 5000,
+      "claim_id": "C24",
+      "currency": "EUR",
+      "decision_ids": [
+        "D-C24-1-claim-administration-3",
+        "D-C24-1-claim-budget_owner-3",
+        "D-C24-1-claim-supervisor-3"
+      ],
+      "payee": "EMP-01",
+      "request_id": "REQ-C24",
+      "revision": 1,
+      "status": "accepted"
     },
     {
       "amount_cents": 3500,
@@ -7222,8 +7339,8 @@
     "F-C97-1",
     "F-C98-1",
     "F-C99-1",
-    "TC018-confirmed",
     "TC018-requested",
+    "TC018-confirmed",
     "TC121-confirmed",
     "TC122-confirmed",
     "CLAIM-C09-v2",
@@ -7257,8 +7374,8 @@
     "F-C19-2",
     "F-C20-2",
     "F-C24-accepted",
-    "TC019-confirmed",
-    "TC019-requested"
+    "TC019-requested",
+    "TC019-confirmed"
   ],
   "source_records": [
     {
@@ -15257,16 +15374,16 @@
     },
     {
       "arrival_batch": 2,
-      "id": "TC018-confirmed",
+      "id": "TC018-requested",
       "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 11",
+      "locator": "'Travel cancellations'!row 10",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
       "arrival_batch": 2,
-      "id": "TC018-requested",
+      "id": "TC018-confirmed",
       "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 10",
+      "locator": "'Travel cancellations'!row 11",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -15502,16 +15619,16 @@
     },
     {
       "arrival_batch": 3,
-      "id": "TC019-confirmed",
+      "id": "TC019-requested",
       "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 13",
+      "locator": "'Travel cancellations'!row 12",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
       "arrival_batch": 3,
-      "id": "TC019-requested",
+      "id": "TC019-confirmed",
       "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 12",
+      "locator": "'Travel cancellations'!row 13",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     }
   ],
@@ -15566,46 +15683,48 @@
     },
     {
       "admitted_cancellation_event_ids": [
-        "TC018-requested"
+        "TC018-requested",
+        "TC018-confirmed"
       ],
       "affected_claim_ids": [],
       "cancellation_id": "TC018",
-      "confirmed_at": null,
-      "effective_at": null,
-      "financial_status": "unresolved",
+      "confirmed_at": "2026-09-12T10:00:00Z",
+      "effective_at": "2026-09-12T10:00:00Z",
+      "financial_status": "no-financial-effect",
       "issue_record_ids": [],
-      "next_owner": "Travel Administration",
+      "next_owner": "Finance",
       "original_request_ids": [],
       "permit_id": null,
       "permit_revision": null,
-      "reason": "Initiation recorded; no Finance reversal inferred",
+      "reason": "Cancellation confirmed; Finance resolution separately required",
       "requested_at": "2026-09-12T09:00:00Z",
-      "status": "requested",
+      "status": "confirmed",
       "target_type": "trip",
       "trip_id": "T18",
       "trip_revision": 1
     },
     {
       "admitted_cancellation_event_ids": [
-        "TC019-requested"
+        "TC019-requested",
+        "TC019-confirmed"
       ],
       "affected_claim_ids": [
         "C19"
       ],
       "cancellation_id": "TC019",
-      "confirmed_at": null,
-      "effective_at": null,
+      "confirmed_at": "2026-09-13T09:00:00Z",
+      "effective_at": "2026-09-13T09:00:00Z",
       "financial_status": "unresolved",
       "issue_record_ids": [],
-      "next_owner": "Travel Administration",
+      "next_owner": "Finance",
       "original_request_ids": [
         "REQ-C19"
       ],
       "permit_id": null,
       "permit_revision": null,
-      "reason": "Initiation recorded; no Finance reversal inferred",
+      "reason": "Cancellation confirmed; Finance resolution separately required",
       "requested_at": "2026-09-13T08:00:00Z",
-      "status": "requested",
+      "status": "confirmed",
       "target_type": "trip",
       "trip_id": "T19",
       "trip_revision": 1

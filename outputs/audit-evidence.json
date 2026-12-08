@@ -8009,16 +8009,16 @@
     },
     {
       "arrival_batch": 2,
-      "id": "TC018-confirmed",
+      "id": "TC018-requested",
       "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 11",
+      "locator": "'Travel cancellations'!row 10",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
       "arrival_batch": 2,
-      "id": "TC018-requested",
+      "id": "TC018-confirmed",
       "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 10",
+      "locator": "'Travel cancellations'!row 11",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
@@ -8254,16 +8254,16 @@
     },
     {
       "arrival_batch": 3,
-      "id": "TC019-confirmed",
+      "id": "TC019-requested",
       "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 13",
+      "locator": "'Travel cancellations'!row 12",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
       "arrival_batch": 3,
-      "id": "TC019-requested",
+      "id": "TC019-confirmed",
       "kind": "cancellation",
-      "locator": "'Travel cancellations'!row 12",
+      "locator": "'Travel cancellations'!row 13",
       "source_id": "1338nvKD6rgAdLgGRhYCMMlQyDNLK0sE8pvFWrZAaaxg"
     },
     {
