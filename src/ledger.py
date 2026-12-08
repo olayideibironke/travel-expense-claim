@@ -370,8 +370,9 @@ class Ledger:
                 issues.append(issue(cid, "Confirmed cancellation affects claimed trip/permit",
                                     "Finance", "Resolve retained, refunded or recoverable cost against cancellation"))
             req = "REQ-" + cid
-            matching = [e for e in self.finance if e.get("claim_id") == cid and
-                        e.get("request_id") in (req, req+"-v"+str(rev))]
+            matching = [e for e in self.finance
+                        if e.get("claim_id") in (None, cid)
+                        and e.get("request_id") in (req, req+"-v"+str(rev))]
             net = 0
             for event in matching:
                 if event["event_type"] not in ("settled", "refund"):
