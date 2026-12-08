@@ -126,3 +126,74 @@ Do not modify `interviews/project-d-travel-expense-claim-20261125-2207.md`
 or `snapshot.schema.json`. Use complete-file replacements for code changes.
 Recheck the latest GitHub Actions run and assessor-facing outputs before
 unsubmitting/resubmitting the same repository link.
+
+
+## Tacitt assessment follow-up — isolated, unsubmitted attempt preparation
+
+The **existing graded Attempt 2 of 2** remains at **73.3/100**, while Tacitt's
+passing score is 80. The facilitator has not yet confirmed whether a further
+assessment attempt is available. **Do not unsubmit Classroom or replace the
+graded main branch.** This `challenge-d-attempt3-prep` branch is an independent,
+reviewable preparation only.
+
+Tacitt's published handoff contract requires a Skill entrypoint at
+`skills/travel-expense-claim/SKILL.md` and a run-specific artifact directory.
+That structure is prepared by the following commands, without rewriting the
+submitted main branch:
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python -m src.process_claims
+python -m src.process_claims --validate
+python -m src.assessment_handoff --run-id challenge-d-attempt3-prep
+```
+
+Run the same final command twice to verify byte-for-byte idempotence.
+For newly changed inputs, choose a **new run ID**; never replace a sealed
+batch. The preparation outputs live at:
+
+```text
+skills/travel-expense-claim/SKILL.md
+artifacts/runs/challenge-d-attempt3-prep/sources.json
+artifacts/runs/challenge-d-attempt3-prep/batches/batch-01-initial-claims.json
+artifacts/runs/challenge-d-attempt3-prep/batches/batch-02-finance-and-cancellations.json
+artifacts/runs/challenge-d-attempt3-prep/batches/batch-03-claim-revisions.json
+artifacts/runs/challenge-d-attempt3-prep/batches/batch-04-final-resolutions.json
+artifacts/runs/challenge-d-attempt3-prep/claims.csv
+artifacts/runs/challenge-d-attempt3-prep/report.md
+artifacts/runs/challenge-d-attempt3-prep/tasks.json
+```
+
+### Continuation, missing evidence and failure semantics
+
+The existing `src.process_claims` replays source-located original exercise
+events in four documented arrival stages. Each stage is schema-validated and
+carries a SHA-256 predecessor reference. Status categories are:
+
+- **Supported:** source files were read and every required artifact validates;
+  individual claims can still need human work.
+- **Partial:** the source batch was consumed but some claims remain held or
+  pending and separately owned repair tasks are identified.
+- **Blocked:** a source could not be consumed, so no new successful batch
+  state should be claimed; preserve the last seal and record the failure.
+- **Deferred:** the claim is waiting on a permitted human decision rather
+  than having an engine execution failure.
+
+The preparation handoff organizes missing evidence at **cost-item level**,
+not just claim level. For example, a source FX rate can arrive while a
+different cost's receipt is still absent: only the FX-related task resolves.
+The task queue is internal, stable across replay, and **does not send
+notifications, grant approvals or instruct Finance to pay**. It publishes
+opened, retained and resolved task views at every batch.
+
+The resulting run-scoped `sources.json` reports hashes and source status,
+`claims.csv` uses the assessor's required current-register columns,
+and `report.md` reconciles known allowed, net settled and balances in
+EUR cents, including unknown-vs-zero and the repair queue.
+
+The original materials remain immutable: do not edit
+`interviews/project-d-travel-expense-claim-20261125-2207.md`,
+`snapshot.schema.json` or the policy source PDF. Any future Tacitt
+private comment must refer to authentic existing Entire.io capture
+checkpoints—not a reconstructed capture record.
