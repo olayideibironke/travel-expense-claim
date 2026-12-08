@@ -259,7 +259,23 @@ class Ledger:
         for cid, versions in sorted(self.claim_versions.items()):
             claim = versions[max(versions)]
             trip = self.trips.get(claim.get("trip_id"))
-            lines = [self._line(claim, c, trip) for c in claim.get("costs", [])]
+            # Preserve earliest recorded submission for a cost across claim
+            # revisions; a later correction never resets the filing clock.
+            normalized_costs = []
+            for cost in claim.get("costs", []):
+                cost = dict(cost)
+                if not cost.get("first_submitted_at"):
+                    dates = []
+                    for historic in versions.values():
+                        for old in historic.get("costs", []):
+                            if old.get("cost_id") == cost.get("cost_id"):
+                                value = old.get("first_submitted_at") or historic.get("submitted_at")
+                                if value:
+                                    dates.append(str(value))
+                    if dates:
+                        cost["first_submitted_at"] = min(dates)
+                normalized_costs.append(cost)
+            lines = [self._line(claim, c, trip) for c in normalized_costs]
             if not lines:
                 issues.append(issue(cid, "Claim has no expense lines", "Employee", "Submit itemized costs"))
             unresolved = [x for x in lines if x["status"] == "unresolved"]
@@ -274,7 +290,12 @@ class Ledger:
             if is_international and not permit:
                 issues.append(issue(cid, "International travel requires advance permission or Finance exception",
                                     "Finance", "Supply version-scoped Finance eligibility exception"))
-            reviews = [r for r in self.approvals[cid] if r.get("revision") == rev and r.get("decision") == "approved"]
+            reviews = [
+                r for r in self.approvals[cid]
+                if r.get("revision") == rev
+                and r.get("trip_revision") == triprev
+                and r.get("decision") == "approved"
+            ]
             decision_ids = [r["event_id"] for r in reviews]
             accepted = {r.get("role") for r in reviews}
             needed = set(REVIEW_ORDER[:2])
@@ -317,6 +338,10 @@ class Ledger:
             if prior_finance:
                 issues.append(issue(cid, "Finance history exists on a superseded claim revision",
                                     "Finance", "Reconcile older requests before accepting a revised obligation"))
+                status = "held"
+            if paid < 0:
+                issues.append(issue(cid, "Finance refunds exceed documented settlements",
+                                    "Finance", "Resolve net-negative payment ledger"))
                 status = "held"
             if paid > 0 and not current_approvals:
                 issues.append(issue(cid, "Observed Finance payment without current revision approvals",
